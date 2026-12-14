@@ -77,4 +77,4 @@ The project owner retains responsibility for project direction and major scope d
 
 The README is the project entry point and must remain aligned with the current approved scope, status and document links. Significant changes to goals, architecture, roadmap or decisions must update the relevant canonical document and, when they affect the overview, this README in the same Pull Request.
 
-**Project repository:** https://github.com/KitvisetLabs/AI-Social-Universe-
+**Project repository:** https://github.com/KitvisetLabs/AI-Social-Universe
