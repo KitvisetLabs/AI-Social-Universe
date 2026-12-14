@@ -7,7 +7,7 @@ Thank you for helping build an open, federated Human–AI ecosystem.
 1. Read [README.md](README.md), [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md), [Roadmap](ROADMAP.md) and [Governance](GOVERNANCE.md).
 2. Search existing Issues and Pull Requests to avoid duplicate work.
 3. For broad proposals, open a Discussion or Issue before implementation.
-4. Check the repository's license status. Until a license is explicitly selected, do not assume public visibility grants reuse or redistribution rights.
+4. The repository is licensed under [Apache License 2.0](LICENSE). You may use, modify, fork, distribute and commercially exploit the project without a license fee or royalty, subject to the license terms. Preserve required notices and include a copy of the license when redistributing.
 
 ## Contribution paths
 
