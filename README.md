@@ -47,9 +47,13 @@ This repository currently records the project charter and target architecture. T
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
-## Governance and licensing status
+## License
 
-The project owner retains responsibility for project direction and major scope decisions. Contributions are reviewed transparently through version control and Pull Requests. The final repository license, trademark policy, contribution rights and any future dual-licensing model remain **explicit decisions to be made**; contributors must not assume that public visibility alone grants permission to relicense or commercially redistribute code.
+The project is released under the **Apache License 2.0 (Apache-2.0)**. Everyone may use, copy, modify, build upon, distribute, sublicense and use the project commercially without paying a license fee or royalty, subject to the license terms. Forks and derivative products may be distributed under different terms, including proprietary terms, provided the Apache-2.0 conditions for the original work are met. See [LICENSE](LICENSE).
+
+The license does not grant rights to the AI Social Universe name, logos or other trademarks. Third-party components, datasets, models, media and external assets may have separate licenses and must be checked individually.
+
+The project owner retains responsibility for project direction and major scope decisions. Contributions submitted for inclusion are covered by Apache-2.0 under its contribution terms unless a separate written agreement applies.
 
 ## Repository map
 
