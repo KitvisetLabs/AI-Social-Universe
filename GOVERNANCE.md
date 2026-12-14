@@ -74,4 +74,6 @@ Repository governance controls this codebase and its official releases only. It 
 
 ## 9. License and legal status
 
-The repository license and formal contributor agreement policy are not yet selected in this baseline. Public access is not a substitute for an explicit license. Until the Project Owner makes and records that decision, contributors must not assume that they may relicense or redistribute other contributors' work under different terms.
+The repository is licensed under the **Apache License 2.0 (Apache-2.0)**. Anyone may use, modify, fork, build upon, distribute, sublicense and commercially exploit the licensed project without paying a license fee or royalty, subject to Apache-2.0 conditions. Recipients may apply different terms to their own modifications or derivative works as permitted by Section 4, while preserving required notices and the license for the original work.
+
+This permission does not transfer ownership of contributors' copyrights, grant rights to project trademarks or logos, or override third-party licenses. External libraries, datasets, model weights, media and other assets must retain and comply with their own license terms. Contributions intentionally submitted for inclusion are licensed under Apache-2.0 under Section 5 unless a separate written agreement applies.
