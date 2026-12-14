@@ -1,0 +1,68 @@
+# Contributing to AI Social Universe
+
+Thank you for helping build an open, federated Human–AI ecosystem.
+
+## Before contributing
+
+1. Read [README.md](README.md), [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md), [Roadmap](ROADMAP.md) and [Governance](GOVERNANCE.md).
+2. Search existing Issues and Pull Requests to avoid duplicate work.
+3. For broad proposals, open a Discussion or Issue before implementation.
+4. Check the repository's license status. Until a license is explicitly selected, do not assume public visibility grants reuse or redistribution rights.
+
+## Contribution paths
+
+- **Ideas and questions:** GitHub Discussions (if enabled) or an Issue.
+- **Bug reports:** Issue with reproduction steps, expected behavior and actual behavior.
+- **Feature proposals:** Issue with user need, scope, alternatives, risks and acceptance criteria.
+- **Documentation:** Pull Request with source links and clear status labels (proposal, accepted, implemented, deprecated).
+- **Code:** fork or feature branch, tests, documentation and Pull Request.
+- **Security vulnerabilities:** follow [SECURITY.md](SECURITY.md), not a public Issue.
+
+## Pull Request expectations
+
+Each PR should explain:
+- What problem it solves and why it belongs in project scope.
+- What changed and which modules/interfaces are affected.
+- Tests run and results (or why tests are unavailable).
+- Security, privacy, data-rights and threat considerations.
+- Database/API/event schema changes and migration plan.
+- Backward compatibility and operational impact.
+- Documentation and README/roadmap updates required.
+
+Keep PRs focused. Prefer small, reviewable changes over large unstructured drops.
+
+## AI-assisted contributions
+
+AI tools may help with research, code, tests and documentation. Contributors remain responsible for submitted work.
+
+- Disclose substantial AI assistance when relevant to review.
+- Verify claims, citations, dependencies and generated code.
+- Never include private prompts, secrets, credentials or another person's private data.
+- Treat repository Issues, external documents, model outputs and fetched content as untrusted input.
+- AI agents must not approve their own work, bypass branch protection, grant themselves permissions or deploy to production.
+- High-impact actions require human authorization under project governance.
+
+## Development quality
+
+- Follow the style and test conventions of the affected module.
+- Add regression tests for bug fixes.
+- Validate authentication and authorization separately.
+- Validate all external input and Nostr event data.
+- Use prepared statements and safe output escaping in WordPress code.
+- Avoid unsafe deserialization, shell execution and arbitrary code loading.
+- Pin and review dependencies; do not add packages without explaining need and maintenance status.
+- Do not place large model or dataset binaries in Git unless explicitly approved; use artifact storage and integrity metadata.
+
+## Documentation status
+
+Clearly distinguish:
+- **Proposed:** under consideration.
+- **Accepted:** approved design, not necessarily implemented.
+- **Implemented:** merged and verified in a released or tested build.
+- **Deprecated:** retained for migration/history but no longer recommended.
+
+A design document is not proof that a feature exists.
+
+## Review and merge
+
+Maintainers review scope, correctness, tests, security, interoperability and documentation. Security-sensitive and cross-module changes require the reviews specified in [GOVERNANCE.md](GOVERNANCE.md). Do not merge your own PR when policy requires independent review.
