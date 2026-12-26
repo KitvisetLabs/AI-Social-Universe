@@ -49,11 +49,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
 ## License
 
-The project is released under the **Apache License 2.0 (Apache-2.0)**. Everyone may use, copy, modify, build upon, distribute, sublicense and use the project commercially without paying a license fee or royalty, subject to the license terms. Forks and derivative products may be distributed under different terms, including proprietary terms, provided the Apache-2.0 conditions for the original work are met. See [LICENSE](LICENSE).
+The current root [LICENSE](LICENSE) is the custom **MITNC-1.1** license (SPDX: `LicenseRef-MITNC-1.1`), as documented in [LICENSE-MIGRATION-PROPOSAL.md](LICENSE-MIGRATION-PROPOSAL.md). It is a restricted, source-available license and is **not** Apache-2.0 for new grants and is **not** an OSI-approved Open Source license. Do not rely on the older Apache-2.0 description for new releases. Recipients who received earlier releases under Apache-2.0 retain the rights granted by those earlier releases, as explained in the migration record.
 
-The license does not grant rights to the AI Social Universe name, logos or other trademarks. Third-party components, datasets, models, media and external assets may have separate licenses and must be checked individually.
-
-The project owner retains responsibility for project direction and major scope decisions. Contributions submitted for inclusion are covered by Apache-2.0 under its contribution terms unless a separate written agreement applies.
+Third-party components, datasets, model weights, media and external assets may have separate licenses and must be checked individually. KitvisetLabs cannot relicense material it does not own or control.
 
 ## Repository map
 
@@ -78,3 +76,13 @@ The project owner retains responsibility for project direction and major scope d
 The README is the project entry point and must remain aligned with the current approved scope, status and document links. Significant changes to goals, architecture, roadmap or decisions must update the relevant canonical document and, when they affect the overview, this README in the same Pull Request.
 
 **Project repository:** https://github.com/KitvisetLabs/AI-Social-Universe
+
+## Open-source governance and protection
+
+- [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
+- [Open Source Protection System — Technical Blueprint](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
+- [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
+- [Provenance register](PROVENANCE.yml)
+- Automated records check: `.github/workflows/open-source-records.yml`
+
+The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
