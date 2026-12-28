@@ -49,9 +49,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
 ## License
 
-The current root [LICENSE](LICENSE) is the custom **MITNC-1.1** license (SPDX: `LicenseRef-MITNC-1.1`), as documented in [LICENSE-MIGRATION-PROPOSAL.md](LICENSE-MIGRATION-PROPOSAL.md). It is a restricted, source-available license and is **not** Apache-2.0 for new grants and is **not** an OSI-approved Open Source license. Do not rely on the older Apache-2.0 description for new releases. Recipients who received earlier releases under Apache-2.0 retain the rights granted by those earlier releases, as explained in the migration record.
+Original project materials that the relevant rights holder is authorized to license are provided under the **Apache License 2.0** (SPDX: `Apache-2.0`). This permits use, modification, redistribution, sublicensing and commercial use, subject to the license terms. There is no exclusion for Anthropic/Claude or any other AI provider.
 
-Third-party components, datasets, model weights, media and external assets may have separate licenses and must be checked individually. KitvisetLabs cannot relicense material it does not own or control.
+Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution; a root license is not a substitute for verifying rights in each asset. Apache-2.0 does not grant rights to project trademarks.
 
 ## Repository map
 
