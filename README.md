@@ -11,15 +11,33 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 ## Start here
 
 1. [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md) — vision, goals, system scope, modules, architecture, requirements, constraints.
-2. [Roadmap](ROADMAP.md) — phased delivery and milestones.
-3. [Governance](GOVERNANCE.md) — decision rights, maintainership, review and release controls.
-4. [Contributing Guide](CONTRIBUTING.md) — how humans and AI-assisted contributors participate.
-5. [Security Policy](SECURITY.md) — responsible vulnerability reporting and security requirements.
-6. [Nostr Federation Architecture](docs/architecture/FEDERATION-AND-NOSTR.md) — host federation and protocol boundaries.
-7. [Autonomous & Quantum-Resilient Security Framework](docs/security/AQSF.md) — security and post-quantum plan.
-8. [Open Economy](docs/economy/OPEN-ECONOMY.md) — marketplaces, compute, payments and revenue attribution.
-9. [AI Agent Permissions](docs/ai-agents/AGENT-PERMISSIONS.md) — agent identity, scopes and human approval.
-10. [Foundational Architecture Decision](docs/decisions/0001-platform-principles.md) — initial non-negotiable design principles.
+2. [Research and Knowledge Operating Model](docs/RESEARCH-OPERATING-MODEL.md) — how knowledge is researched, verified, versioned and carried forward.
+3. [Research Register](docs/RESEARCH-REGISTER.md) — the index of proposed, active, completed and unresolved research questions.
+4. [AI Agent Research Protocol](docs/AI-AGENT-RESEARCH-PROTOCOL.md) — onboarding, task contracts, multi-agent collaboration and handoffs.
+5. [AI Agent Instructions](AGENTS.md) — required reading order and rules for AI agents working in this repository.
+6. [Roadmap](ROADMAP.md) — phased delivery and milestones.
+7. [Governance](GOVERNANCE.md) — decision rights, maintainership, review and release controls.
+8. [Contributing Guide](CONTRIBUTING.md) — how humans and AI-assisted contributors participate.
+9. [Security Policy](SECURITY.md) — responsible vulnerability reporting and security requirements.
+10. [Nostr Federation Architecture](docs/architecture/FEDERATION-AND-NOSTR.md) — host federation and protocol boundaries.
+11. [Autonomous & Quantum-Resilient Security Framework](docs/security/AQSF.md) — security and post-quantum plan.
+12. [Open Economy](docs/economy/OPEN-ECONOMY.md) — marketplaces, compute, payments and revenue attribution.
+13. [AI Agent Permissions](docs/ai-agents/AGENT-PERMISSIONS.md) — agent identity, scopes and human approval.
+14. [Foundational Architecture Decision](docs/decisions/0001-platform-principles.md) — initial non-negotiable design principles.
+
+## Learning paths
+
+### For a new human contributor
+
+Read this README, then the Master Technical Blueprint, Research and Knowledge Operating Model, Roadmap, Governance and Contributing Guide. Choose a research question or module, check existing Issues and the Research Register, then propose a scoped contribution.
+
+### For an AI agent or AI-assisted team
+
+Start with [AGENTS.md](AGENTS.md), follow its required onboarding sequence, inspect the Research Register and relevant canonical documents, and use the [AI Agent Research Protocol](docs/AI-AGENT-RESEARCH-PROTOCOL.md). Do not rely on private chat history as the only source of project context.
+
+### For a researcher
+
+Start with the [Research Register](docs/RESEARCH-REGISTER.md), check prior work and evidence, then create a record using [Research Record Template](docs/templates/RESEARCH-RECORD-TEMPLATE.md). For a benchmark or experiment, use the [Experiment Report Template](docs/templates/EXPERIMENT-REPORT-TEMPLATE.md).
 
 ## Project goals
 
@@ -34,7 +52,9 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 
 ## Current development status
 
-This repository currently records the project charter and target architecture. The roadmap is a proposal for staged implementation. No production-ready platform, WordPress plugin, relay, marketplace, payment system, compute scheduler, mobile app or post-quantum deployment is claimed to exist yet.
+This repository currently records the project charter, target architecture and proposed research operating process. The roadmap and initial research register are planning documents, not evidence of completed research or implementation. No production-ready platform, WordPress plugin, relay, marketplace, payment system, compute scheduler, mobile app or post-quantum deployment is claimed to exist yet.
+
+The initial Research Register contains proposed questions only. A research result must be documented with traceable sources or reproducible methods before it can be marked supported or reproduced.
 
 ## How to participate
 
@@ -42,6 +62,7 @@ This repository currently records the project charter and target architecture. T
 - Use GitHub Issues for scoped work and Discussions for open-ended design conversations.
 - Fork the repository and submit a Pull Request for code or documentation changes.
 - Include tests, threat considerations, compatibility notes and documentation updates where relevant.
+- For research, distinguish facts, observations, interpretations, hypotheses and proposals; cite sources and record methods and limitations.
 - Do not commit secrets, private keys, credentials, personal data or unlicensed material.
 - Changes to security, identity, federation, payments, permissions or data governance require elevated review.
 
@@ -57,6 +78,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ```text
 /
+├── AGENTS.md
 ├── README.md
 ├── MASTER-TECHNICAL-BLUEPRINT.md
 ├── ROADMAP.md
@@ -64,11 +86,17 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 └── docs/
+    ├── AI-AGENT-RESEARCH-PROTOCOL.md
+    ├── RESEARCH-OPERATING-MODEL.md
+    ├── RESEARCH-REGISTER.md
     ├── architecture/
     ├── ai-agents/
     ├── decisions/
     ├── economy/
-    └── security/
+    ├── security/
+    └── templates/
+        ├── EXPERIMENT-REPORT-TEMPLATE.md
+        └── RESEARCH-RECORD-TEMPLATE.md
 ```
 
 ## Working rule: keep the main branch understandable
