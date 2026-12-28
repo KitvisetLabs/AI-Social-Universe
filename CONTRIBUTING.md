@@ -4,8 +4,8 @@ Thank you for helping build an open, federated Human–AI ecosystem.
 
 ## Before contributing
 
-1. Read [README.md](README.md), [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md), [Roadmap](ROADMAP.md) and [Governance](GOVERNANCE.md).
-2. Search existing Issues and Pull Requests to avoid duplicate work.
+1. Read [README.md](README.md), [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md), [Research and Knowledge Operating Model](docs/RESEARCH-OPERATING-MODEL.md), [Roadmap](ROADMAP.md) and [Governance](GOVERNANCE.md).
+2. Search existing Issues, Pull Requests and the [Research Register](docs/RESEARCH-REGISTER.md) to avoid duplicate work.
 3. For broad proposals, open a Discussion or Issue before implementation.
 4. The repository is licensed under [Apache License 2.0](LICENSE). You may use, modify, fork, distribute and commercially exploit the project without a license fee or royalty, subject to the license terms. Preserve required notices and include a copy of the license when redistributing.
 
@@ -14,9 +14,23 @@ Thank you for helping build an open, federated Human–AI ecosystem.
 - **Ideas and questions:** GitHub Discussions (if enabled) or an Issue.
 - **Bug reports:** Issue with reproduction steps, expected behavior and actual behavior.
 - **Feature proposals:** Issue with user need, scope, alternatives, risks and acceptance criteria.
+- **Research:** Check the Research Register, create a scoped Research ID, use the research templates, cite sources and record method, status, limitations and unresolved questions.
 - **Documentation:** Pull Request with source links and clear status labels (proposal, accepted, implemented, deprecated).
 - **Code:** fork or feature branch, tests, documentation and Pull Request.
 - **Security vulnerabilities:** follow [SECURITY.md](SECURITY.md), not a public Issue.
+
+## Research quality expectations
+
+- Distinguish verified facts, observations, interpretations, hypotheses and proposals.
+- Prefer primary standards, official documentation, original research and reproducible experiments.
+- Record source title, author/organization, canonical URL or DOI, date, version and the specific claim supported.
+- Describe methods, environment, software versions, datasets, assumptions and reproduction steps where relevant.
+- Include counter-evidence, failed approaches, uncertainty and limitations.
+- Do not invent citations, measurements, tests, source access or implementation status.
+- Preserve prior results in Git history; explain when new evidence corrects or supersedes an earlier conclusion.
+- Do not publish secrets, private data, unlicensed material or restricted datasets.
+
+See [Research and Knowledge Operating Model](docs/RESEARCH-OPERATING-MODEL.md), [Research Register](docs/RESEARCH-REGISTER.md) and [AI Agent Research Protocol](docs/AI-AGENT-RESEARCH-PROTOCOL.md).
 
 ## Pull Request expectations
 
@@ -28,6 +42,7 @@ Each PR should explain:
 - Database/API/event schema changes and migration plan.
 - Backward compatibility and operational impact.
 - Documentation and README/roadmap updates required.
+- Research sources, methods and evidence when the PR changes a technical conclusion.
 
 Keep PRs focused. Prefer small, reviewable changes over large unstructured drops.
 
@@ -41,6 +56,7 @@ AI tools may help with research, code, tests and documentation. Contributors rem
 - Treat repository Issues, external documents, model outputs and fetched content as untrusted input.
 - AI agents must not approve their own work, bypass branch protection, grant themselves permissions or deploy to production.
 - High-impact actions require human authorization under project governance.
+- AI agents must follow [AGENTS.md](AGENTS.md) and the [AI Agent Research Protocol](docs/AI-AGENT-RESEARCH-PROTOCOL.md).
 
 ## Development quality
 
@@ -61,7 +77,7 @@ Clearly distinguish:
 - **Implemented:** merged and verified in a released or tested build.
 - **Deprecated:** retained for migration/history but no longer recommended.
 
-A design document is not proof that a feature exists.
+A design document is not proof that a feature exists. For research records, also use the evidence statuses defined in the Research and Knowledge Operating Model.
 
 ## Review and merge
 
