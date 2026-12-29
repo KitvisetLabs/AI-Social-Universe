@@ -266,3 +266,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_page_tie_boundary_review.py
           python -m unittest discover -s scripts -p 'test_nostr_page_tie_boundary_review.py' -v
+      - name: Check nostr page progress scope review
+        run: |
+          python scripts/analyze_nostr_page_progress_scope_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_page_progress_scope_review.py' -v
