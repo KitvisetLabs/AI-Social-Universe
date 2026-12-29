@@ -21,3 +21,6 @@ The repository's third-party inventory and provenance records must be completed 
 - Official text: https://www.apache.org/licenses/LICENSE-2.0
 - SPDX identifier: Apache-2.0
 - Apache-2.0 is an OSI-approved open-source license.
+
+## Historical status
+The superseded MITNC-1.1 use-restricted custom terms were not OSI-approved Open Source. This is historical, not a restriction on the current Apache-2.0 grant; preserve earlier valid grants and third-party rights.

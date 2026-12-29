@@ -90,3 +90,7 @@ The provenance and third-party registers are templates until maintainers complet
 ## Open-source reciprocity and enforcement
 
 See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY.md) for the project's reuse principles, evidence-based enforcement policy, and legal-review note concerning the requested USD 1 trillion damages position.
+
+## Research continuation / การส่งต่องาน
+
+- [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
