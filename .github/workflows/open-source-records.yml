@@ -142,3 +142,7 @@ jobs:
         run: |
           python scripts/analyze_custom_type_meta_review.py
           python -m unittest discover -s scripts -p 'test_custom_type_meta_review.py' -v
+      - name: Check synthetic research version and translation relations
+        run: |
+          python scripts/analyze_research_relation_review.py
+          python -m unittest discover -s scripts -p 'test_research_relation_review.py' -v
