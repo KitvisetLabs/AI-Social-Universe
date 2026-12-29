@@ -1,0 +1,49 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "partial_existing",
+      "old": true,
+      "cut": 12,
+      "expect": {
+        "exists": true,
+        "exact": false,
+        "current": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "partial_new",
+      "old": false,
+      "cut": 12,
+      "expect": {
+        "exists": true,
+        "exact": false,
+        "current": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "full_then_error",
+      "old": true,
+      "cut": 35,
+      "expect": {
+        "exists": true,
+        "exact": true,
+        "current": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "complete",
+      "old": true,
+      "cut": null,
+      "expect": {
+        "exists": true,
+        "exact": true,
+        "current": true,
+        "authority": false
+      }
+    }
+  ]
+}

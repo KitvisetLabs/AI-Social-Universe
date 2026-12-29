@@ -676,3 +676,9 @@ Reproduce `python scripts/analyze_nostr_neutral_receipt_unexpected_failure.py`, 
 R123 tests no new receipt upon unexpected internal failure. R124 tests actual temporary file stale output from previous successful neutral hold: current unexpected validation OSError leaves prior bytes unchanged, so file existence/identical minimal bytes cannot certify current run. Independently scoped current observation stays separate and never published as authority. No deletion or production remediation: local fixtures only. M04/M17 and all 17-module R06 gates remain. Python Software Foundation [pathlib docs](https://docs.python.org/3/library/pathlib.html), PSF license, reviewed 2026-12-30; original fixture Apache-2.0. Conditional evidence and nonpunitive hold, no identity or actual service.
 
 Reproduce `python scripts/analyze_nostr_neutral_receipt_stale_output.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stale_output.py' -v`; [fixture](./nostr_neutral_receipt_stale_output_fixture.json).
+
+## AISU-R125 — partial publication invalidates neutral receipt bytes
+
+R124 showed stale bytes can survive internal validation failure. This packet tests a distinct publication fault: simulated interrupted write to an existing local synthetic file actually truncates the prior minimal receipt; exact byte check fails even though output exists. Internal current flag stays false; no public status/retry/authority implied. No live service, no durability guarantee. Python Software Foundation [file write semantics](https://docs.python.org/3/library/io.html), PSF license, reviewed 2026-12-30; original Apache-2.0 fixture. M04/M17 and all 17 modules R06 qualified review remain. Conditional evidence, no punishment.
+
+Reproduce `python scripts/analyze_nostr_neutral_receipt_partial_write.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_partial_write.py' -v`; [fixture](./nostr_neutral_receipt_partial_write_fixture.json).
