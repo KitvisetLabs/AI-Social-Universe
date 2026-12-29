@@ -1,0 +1,95 @@
+{
+  "actual_origin": null,
+  "cases": [
+    {
+      "id": "distinct",
+      "producer": "producer",
+      "observer": "independent",
+      "tick": 14,
+      "floor": 14,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "same_origin",
+      "producer": "producer",
+      "observer": "producer",
+      "tick": 14,
+      "floor": 14,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "reversed",
+      "producer": "independent",
+      "observer": "producer",
+      "tick": 14,
+      "floor": 14,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "producer": "producer",
+      "observer": null,
+      "tick": 14,
+      "floor": 14,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "clock_floor",
+      "producer": "producer",
+      "observer": "independent",
+      "tick": 14,
+      "floor": 15,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "producer": "producer",
+      "observer": "independent",
+      "tick": 14,
+      "floor": 14,
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
