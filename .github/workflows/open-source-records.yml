@@ -68,3 +68,8 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_bip340_public_vectors.py' -v
       - name: Verify event binding with actual public BIP340 negative controls
         run: python -m unittest discover -s scripts -p 'test_nostr_event_binding.py' -v
+      - name: Compare NIP-01 canonical bytes across Node and Python
+        run: |
+          node --version
+          python scripts/analyze_nip01_canonical_utf8.py
+          python -m unittest discover -s scripts -p 'test_nip01_canonical_utf8.py' -v
