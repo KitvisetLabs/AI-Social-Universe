@@ -1,0 +1,116 @@
+{
+  "actual_scope": null,
+  "cases": [
+    {
+      "id": "exact",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "wrong purpose",
+      "scope": [
+        "train",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong recipient",
+      "scope": [
+        "sequential",
+        "other",
+        "offline"
+      ],
+      "current": true,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong endpoint",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "relay"
+      ],
+      "current": true,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "scope": null,
+      "current": true,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong type",
+      "scope": "sequential",
+      "current": true,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "no current",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": null,
+      "source": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

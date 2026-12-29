@@ -394,3 +394,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_sequential_review_neutral_projection.py
           python -m unittest discover -s scripts -p 'test_nostr_sequential_review_neutral_projection.py' -v
+      - name: Check nostr review exact tuple zero read
+        run: |
+          python scripts/analyze_nostr_review_exact_tuple_zero_read.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_exact_tuple_zero_read.py' -v
