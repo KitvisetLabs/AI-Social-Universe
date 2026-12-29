@@ -486,3 +486,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_restore_terminal_identity_recheck.py
           python -m unittest discover -s scripts -p 'test_nostr_restore_terminal_identity_recheck.py' -v
+      - name: Check nostr terminal same bytes inode replacement
+        run: |
+          python scripts/analyze_nostr_terminal_same_bytes_inode_replacement.py
+          python -m unittest discover -s scripts -p 'test_nostr_terminal_same_bytes_inode_replacement.py' -v
