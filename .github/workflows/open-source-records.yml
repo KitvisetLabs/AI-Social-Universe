@@ -298,3 +298,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_neutral_independent_permit_review.py
           python -m unittest discover -s scripts -p 'test_nostr_neutral_independent_permit_review.py' -v
+      - name: Check nostr local review challenge replay
+        run: |
+          python scripts/analyze_nostr_local_review_challenge_replay.py
+          python -m unittest discover -s scripts -p 'test_nostr_local_review_challenge_replay.py' -v

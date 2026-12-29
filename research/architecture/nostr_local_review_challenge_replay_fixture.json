@@ -1,0 +1,93 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/42.md",
+  "kind": "synthetic",
+  "actual_authority": null,
+  "cases": [
+    {
+      "id": "fresh",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "saved": "a",
+      "expected": "a",
+      "anchor": true,
+      "permit": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "replay",
+      "seen": [
+        "a",
+        "a"
+      ],
+      "saved": "a",
+      "expected": "a",
+      "anchor": true,
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "scope",
+      "seen": [
+        "a"
+      ],
+      "saved": "a",
+      "expected": "b",
+      "anchor": true,
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown",
+      "seen": [
+        "a"
+      ],
+      "saved": "a",
+      "expected": "a",
+      "anchor": null,
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked",
+      "seen": [
+        "a"
+      ],
+      "saved": "a",
+      "expected": "a",
+      "anchor": true,
+      "permit": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "first only",
+      "seen": [
+        "a"
+      ],
+      "saved": "a",
+      "expected": "a",
+      "anchor": true,
+      "permit": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    }
+  ]
+}
