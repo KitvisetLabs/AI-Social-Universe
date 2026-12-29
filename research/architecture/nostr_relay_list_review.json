@@ -1,0 +1,64 @@
+{
+  "id": "AISU-R36",
+  "classification": "synthetic relay list metadata, no networking or actual recipients",
+  "source": {
+    "creator": "NIPs contributors",
+    "commit": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/65.md",
+    "rights": "public domain per pinned README",
+    "accessed": "2026-12-29",
+    "status": "draft optional"
+  },
+  "lists": {
+    "author": [
+      [
+        "r",
+        "wss://alpha.invalid",
+        "write"
+      ],
+      [
+        "r",
+        "wss://beta.invalid"
+      ],
+      [
+        "r",
+        "wss://gamma.invalid",
+        "read"
+      ]
+    ],
+    "mention": [
+      [
+        "r",
+        "wss://delta.invalid",
+        "read"
+      ],
+      [
+        "r",
+        "wss://beta.invalid"
+      ],
+      [
+        "r",
+        "wss://epsilon.invalid",
+        "write"
+      ]
+    ]
+  },
+  "expected": {
+    "author_write": [
+      "wss://alpha.invalid",
+      "wss://beta.invalid"
+    ],
+    "author_read": [
+      "wss://beta.invalid",
+      "wss://gamma.invalid"
+    ],
+    "union_public_metadata": [
+      "wss://alpha.invalid",
+      "wss://beta.invalid",
+      "wss://delta.invalid"
+    ]
+  },
+  "actual_network": null,
+  "actual_event": null,
+  "actual_relay_delivery": null
+}
