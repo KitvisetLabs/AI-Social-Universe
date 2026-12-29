@@ -1,0 +1,89 @@
+{
+  "actual_origins": null,
+  "cases": [
+    {
+      "id": "matching",
+      "source": "source",
+      "peer": "witness",
+      "permit": true,
+      "mutate": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "role swap",
+      "source": "witness",
+      "peer": "source",
+      "permit": true,
+      "mutate": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "same role",
+      "source": "source",
+      "peer": "source",
+      "permit": true,
+      "mutate": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown",
+      "source": "source",
+      "peer": null,
+      "permit": true,
+      "mutate": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "permit denied",
+      "source": "source",
+      "peer": "witness",
+      "permit": false,
+      "mutate": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "mutated",
+      "source": "source",
+      "peer": "witness",
+      "permit": true,
+      "mutate": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

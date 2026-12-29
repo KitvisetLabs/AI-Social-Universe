@@ -366,3 +366,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_independent_peer_recheck.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_independent_peer_recheck.py' -v
+      - name: Check nostr diagnostic peer role content binding
+        run: |
+          python scripts/analyze_nostr_diagnostic_peer_role_content_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_peer_role_content_binding.py' -v
