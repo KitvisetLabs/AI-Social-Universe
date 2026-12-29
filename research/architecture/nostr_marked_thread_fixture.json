@@ -1,0 +1,184 @@
+{
+  "id": "AISU-R11",
+  "status": "offline canonical marked-reference shape only",
+  "sources": [
+    {
+      "creator": "nostr-protocol NIPs contributors",
+      "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/10.md",
+      "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+      "license": "Public domain per pinned README License https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; independent fixture",
+      "accessed": "2026-12-29",
+      "point": "Marked e tags; directly reply to root uses one root marker; nested replies root and direct parent; kind 1 only; positional deprecated"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/02ca52988e158a5213d4a554bcb65b2c6ea14f63/research/architecture/wordpress_comment_graph_fixture.json",
+      "version": "02ca52988e158a5213d4a554bcb65b2c6ea14f63",
+      "license": "Apache-2.0 authorized originals",
+      "accessed": "2026-12-29",
+      "point": "Host-local comment graph prerequisites; no event mapping proven"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Relationship dependencies as analogy; not protocol or technical proof"
+  },
+  "cases": [
+    {
+      "id": "direct",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000001",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ]
+      ],
+      "expect": "shape_matches"
+    },
+    {
+      "id": "nested",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000002",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ],
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000002",
+          "",
+          "reply"
+        ]
+      ],
+      "expect": "shape_matches"
+    },
+    {
+      "id": "missing_direct_parent",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000002",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "wrong_parent",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000002",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ],
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000003",
+          "",
+          "reply"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "positional",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000002",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001"
+        ],
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000002"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "other_kind",
+      "post_kind": 0,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000001",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "duplicate_root_marker",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": "0000000000000000000000000000000000000000000000000000000000000002",
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ],
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ],
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000002",
+          "",
+          "reply"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "unmapped_parent",
+      "post_kind": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000001",
+      "parent": null,
+      "marked": [
+        [
+          "e",
+          "0000000000000000000000000000000000000000000000000000000000000001",
+          "",
+          "root"
+        ]
+      ],
+      "expect": "hold"
+    }
+  ]
+}

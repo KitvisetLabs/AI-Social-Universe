@@ -56,3 +56,7 @@ jobs:
         run: |
           python scripts/analyze_wordpress_comment_graph.py
           python -m unittest discover -s scripts -p 'test_wordpress_comment_graph.py' -v
+      - name: Check synthetic NIP-10 marked thread subset
+        run: |
+          python scripts/analyze_nostr_marked_thread.py
+          python -m unittest discover -s scripts -p 'test_nostr_marked_thread.py' -v
