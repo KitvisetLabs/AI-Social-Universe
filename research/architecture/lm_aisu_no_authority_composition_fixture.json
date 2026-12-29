@@ -1,0 +1,43 @@
+{
+  "source": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/core-r04/fixture_store_status.py",
+  "status": "synthetic_controls",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "both_local",
+      "ledger": "local_consistent",
+      "publication": "both_shapes",
+      "expect": "review_only_no_authority"
+    },
+    {
+      "id": "empty_shape",
+      "ledger": "local_empty",
+      "publication": "both_shapes",
+      "expect": "hold_no_authority"
+    },
+    {
+      "id": "stale_challenge",
+      "ledger": "local_consistent",
+      "publication": "stale_auth",
+      "expect": "hold_no_authority"
+    },
+    {
+      "id": "identity_misclaim",
+      "ledger": "identity_claim",
+      "publication": "both_shapes",
+      "expect": "hold_no_authority"
+    },
+    {
+      "id": "retry_misclaim",
+      "ledger": "retry_claim",
+      "publication": "both_shapes",
+      "expect": "hold_no_authority"
+    },
+    {
+      "id": "raw_count",
+      "ledger": "accidental_raw_count",
+      "publication": "both_shapes",
+      "expect": "hold_no_authority"
+    }
+  ]
+}
