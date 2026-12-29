@@ -294,3 +294,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_checkpoint_corollback_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_checkpoint_corollback_boundary.py' -v
+      - name: Check nostr neutral independent permit review
+        run: |
+          python scripts/analyze_nostr_neutral_independent_permit_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_independent_permit_review.py' -v

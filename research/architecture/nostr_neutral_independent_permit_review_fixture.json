@@ -1,0 +1,67 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "both_positive",
+      "checkpoint": "current_local",
+      "status": "positive",
+      "permit": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "rollback",
+      "checkpoint": "corollback",
+      "status": "positive",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown_anchor",
+      "checkpoint": "no_independent_floor",
+      "status": "positive",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "late_revoke",
+      "checkpoint": "current_local",
+      "status": "positive",
+      "permit": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown_permit",
+      "checkpoint": "current_local",
+      "status": "positive",
+      "permit": null,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "neutral_prior_hold",
+      "checkpoint": "current_local",
+      "status": "replay",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}
