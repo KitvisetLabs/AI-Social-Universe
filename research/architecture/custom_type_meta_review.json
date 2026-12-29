@@ -1,0 +1,127 @@
+{
+  "id": "AISU-R32",
+  "status": "synthetic_wordpress_custom_type_metadata_review",
+  "sources": [
+    {
+      "creator": "WordPress documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/extending-the-rest-api/adding-rest-api-support-for-custom-content-types/",
+      "version": "REST API Handbook living docs",
+      "rights": "CC0 docs, code GPLv2+ per https://make.wordpress.org/docs/licensing/; no snippets copied",
+      "accessed": "2026-12-29",
+      "point": "show_in_rest custom post type and route naming"
+    },
+    {
+      "creator": "WordPress core contributors",
+      "url": "https://developer.wordpress.org/reference/functions/register_meta/",
+      "version": "core reference, subtype support introduced WP4.9.8; array schema required",
+      "rights": "GPLv2+ core code, cited only",
+      "accessed": "2026-12-29",
+      "point": "custom-fields support, object_subtype, field exposure and array item schema"
+    },
+    {
+      "creator": "WordPress documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/extending-the-rest-api/modifying-responses/",
+      "version": "REST API Handbook living docs",
+      "rights": "CC0 docs, GPLv2+ snippets not copied",
+      "accessed": "2026-12-29",
+      "point": "registered meta can expose both read and write surfaces, scope each subtype"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Check conditions and counterexample; not empirical proof"
+  },
+  "module_ids": [
+    "M01",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M09",
+    "M11",
+    "M16",
+    "M17"
+  ],
+  "actual": {
+    "host": null,
+    "plugin": null,
+    "post_type": null,
+    "field": null,
+    "auth": null,
+    "field_data": null,
+    "export": null
+  },
+  "base": {
+    "type_rest": true,
+    "support_custom_fields": true,
+    "meta_rest": true,
+    "subtype": "toy_lesson",
+    "target_type": "toy_lesson",
+    "field_type": "array",
+    "array_schema_marked": true,
+    "public_intent": true,
+    "actual_permission_review_marked": true
+  },
+  "cases": [
+    [
+      "all-marked",
+      {},
+      "config_markers_only_not_publication"
+    ],
+    [
+      "type-not-rest",
+      {
+        "type_rest": false
+      },
+      "hold"
+    ],
+    [
+      "custom-fields-missing",
+      {
+        "support_custom_fields": false
+      },
+      "hold"
+    ],
+    [
+      "wrong-subtype",
+      {
+        "subtype": "toy_other"
+      },
+      "hold"
+    ],
+    [
+      "meta-not-rest",
+      {
+        "meta_rest": false
+      },
+      "hold"
+    ],
+    [
+      "array-schema-missing",
+      {
+        "array_schema_marked": false
+      },
+      "hold"
+    ],
+    [
+      "private-field",
+      {
+        "public_intent": false
+      },
+      "hold"
+    ],
+    [
+      "permission-unknown",
+      {
+        "actual_permission_review_marked": null
+      },
+      "hold"
+    ]
+  ],
+  "limits": "Toy local checklist flags, not WordPress registration, config validation across all API versions, security, permission implementation or actual public authorization; missing subtype may be valid generic WordPress registration but this local project fixture holds. Exposure not generally authorized. No posts, metadata, code or plugins deployed.",
+  "next": "Authorized local WordPress/PHP and plugin review, intentional per-type public/private fields, verified schema and capability/read/write boundaries, privacy and federation gates. All 17 R06 gates remain."
+}

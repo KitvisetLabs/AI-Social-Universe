@@ -138,3 +138,7 @@ jobs:
         run: |
           python scripts/analyze_credential_evidence_review.py
           python -m unittest discover -s scripts -p 'test_credential_evidence_review.py' -v
+      - name: Check custom metadata exposure and permissions markers
+        run: |
+          python scripts/analyze_custom_type_meta_review.py
+          python -m unittest discover -s scripts -p 'test_custom_type_meta_review.py' -v
