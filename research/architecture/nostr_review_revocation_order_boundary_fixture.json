@@ -1,0 +1,77 @@
+{
+  "actual_revocation": null,
+  "cases": [
+    {
+      "id": "matched",
+      "permitversion": "b",
+      "permit": true,
+      "scope": true,
+      "anchor": "b",
+      "revoked": "a",
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked same",
+      "permitversion": "b",
+      "permit": true,
+      "scope": true,
+      "anchor": "b",
+      "revoked": "b",
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked newer",
+      "permitversion": "b",
+      "permit": true,
+      "scope": true,
+      "anchor": "b",
+      "revoked": "c",
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown revocation",
+      "permitversion": "b",
+      "permit": true,
+      "scope": true,
+      "anchor": "b",
+      "revoked": null,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "stale permit",
+      "permitversion": "a",
+      "permit": true,
+      "scope": true,
+      "anchor": "b",
+      "revoked": "a",
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "scope unknown",
+      "permitversion": "b",
+      "permit": true,
+      "scope": null,
+      "anchor": "b",
+      "revoked": "a",
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}
