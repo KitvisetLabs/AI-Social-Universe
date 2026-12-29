@@ -700,3 +700,9 @@ Reproduce `python scripts/analyze_nostr_neutral_receipt_stage_collision.py`, `py
 R127 shared stage conflict detected at initial read. This fixture makes actual local staged bytes change after initial matched read, and independently expected terminal bytes reject publishing; same bytes rewritten by common writer still match, origin not established. Synthetic local observation only, no production concurrency, identity or authorization. Python Software Foundation [pathlib](https://docs.python.org/3/library/pathlib.html), PSF license, accessed 2026-12-30; original Apache-2.0. All R06 modules and M04/M17 qualified review; conditional observation, nonpunitive hold.
 
 Reproduce `python scripts/analyze_nostr_neutral_receipt_stage_terminal.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_terminal.py' -v`; [fixture](./nostr_neutral_receipt_stage_terminal_fixture.json).
+
+## AISU-R129 — equal stage bytes after pathname replacement
+
+R128 same bytes at initial and terminal read do not establish origin. Test staged synthetic file replaced by separate equal-byte file, actual opened descriptor identity vs terminal path identity yields mismatch; reject current publication for this substitution. Same inode rewrite remains undetectable by this narrower check and origin never verified. Python Software Foundation [os.fstat](https://docs.python.org/3/library/os.html#os.fstat), PSF license reviewed 2026-12-30; original Apache-2.0. No live service, native auth, filesystem security guarantee or identity. R06 and M04/M17 review remain, conditional nonpunitive hold.
+
+Reproduce `python scripts/analyze_nostr_neutral_receipt_stage_inode.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_inode.py' -v`; [fixture](./nostr_neutral_receipt_stage_inode_fixture.json).

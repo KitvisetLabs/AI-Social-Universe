@@ -1,0 +1,38 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "normal",
+      "mode": "none",
+      "expect": {
+        "same_bytes": true,
+        "same_file": true,
+        "published": true,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "replacement",
+      "mode": "replace",
+      "expect": {
+        "same_bytes": true,
+        "same_file": false,
+        "published": false,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "rewrite",
+      "mode": "rewrite",
+      "expect": {
+        "same_bytes": true,
+        "same_file": true,
+        "published": true,
+        "origin_verified": false,
+        "authority": false
+      }
+    }
+  ]
+}

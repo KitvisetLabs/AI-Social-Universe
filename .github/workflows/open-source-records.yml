@@ -526,3 +526,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_neutral_receipt_stage_terminal.py
           python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_terminal.py' -v
+      - name: Check nostr neutral receipt stage inode
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_stage_inode.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_inode.py' -v
