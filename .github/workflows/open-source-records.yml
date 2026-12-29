@@ -150,3 +150,7 @@ jobs:
         run: |
           python scripts/analyze_openapi_contract_review.py
           python -m unittest discover -s scripts -p 'test_openapi_contract_review.py' -v
+      - name: Check wp plugin release evidence
+        run: |
+          python scripts/analyze_wp_plugin_release_evidence.py
+          python -m unittest discover -s scripts -p 'test_wp_plugin_release_evidence.py' -v

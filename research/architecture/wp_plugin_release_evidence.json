@@ -1,0 +1,123 @@
+{
+  "id": "AISU-R35",
+  "classification": "synthetic local package metadata and actual PHP comparator",
+  "sources": [
+    {
+      "creator": "WordPress contributors",
+      "url": "https://developer.wordpress.org/plugins/wordpress-org/how-your-readme-txt-works/",
+      "version": "handbook accessed 2026-12-29; requirements since WP 5.8",
+      "rights": "documentation terms https://make.wordpress.org/docs/licensing/"
+    },
+    {
+      "creator": "WordPress contributors",
+      "url": "https://developer.wordpress.org/reference/functions/validate_plugin_requirements/",
+      "version": "live reference accessed 2026-12-29",
+      "rights": "WP core GPLv2 or later; no source copied"
+    },
+    {
+      "creator": "WordPress contributors",
+      "url": "https://developer.wordpress.org/plugins/plugin-basics/header-requirements/",
+      "version": "live handbook accessed 2026-12-29",
+      "rights": "documentation terms as above"
+    },
+    {
+      "creator": "PHP Documentation Group",
+      "url": "https://www.php.net/manual/en/function.version-compare.php",
+      "version": "live PHP manual 2026-12-29",
+      "rights": "PHP documentation CC BY 3.0; no source copied"
+    }
+  ],
+  "cases": [
+    [
+      "consistent",
+      "1.10.0",
+      "1.10.0",
+      "6.8",
+      "8.2",
+      "6.9",
+      "8.3",
+      true,
+      "marked-only"
+    ],
+    [
+      "wrong-file-version",
+      "1.10.0",
+      "1.9.0",
+      "6.8",
+      "8.2",
+      "6.9",
+      "8.3",
+      true,
+      "hold"
+    ],
+    [
+      "newer-wp-required",
+      "1.10.0",
+      "1.10.0",
+      "6.10",
+      "8.2",
+      "6.9",
+      "8.3",
+      true,
+      "hold"
+    ],
+    [
+      "newer-php-required",
+      "1.10.0",
+      "1.10.0",
+      "6.8",
+      "8.4",
+      "6.9",
+      "8.3",
+      true,
+      "hold"
+    ],
+    [
+      "dependency-inactive",
+      "1.10.0",
+      "1.10.0",
+      "6.8",
+      "8.2",
+      "6.9",
+      "8.3",
+      false,
+      "hold"
+    ],
+    [
+      "dependency-unknown",
+      "1.10.0",
+      "1.10.0",
+      "6.8",
+      "8.2",
+      "6.9",
+      "8.3",
+      null,
+      "hold"
+    ],
+    [
+      "missing-main-requirement",
+      "1.10.0",
+      "1.10.0",
+      null,
+      "8.2",
+      "6.9",
+      "8.3",
+      true,
+      "hold"
+    ],
+    [
+      "trunk-tag",
+      "trunk",
+      "1.10.0",
+      "6.8",
+      "8.2",
+      "6.9",
+      "8.3",
+      true,
+      "hold"
+    ]
+  ],
+  "actual_WP_installation": null,
+  "actual_plugin": null,
+  "actual_runtime_compatibility": null
+}
