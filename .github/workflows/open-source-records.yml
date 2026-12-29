@@ -358,3 +358,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_file_recheck_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_file_recheck_boundary.py' -v
+      - name: Check nostr diagnostic final scope recheck
+        run: |
+          python scripts/analyze_nostr_diagnostic_final_scope_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_final_scope_recheck.py' -v
