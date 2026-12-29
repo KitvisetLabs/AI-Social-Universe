@@ -262,3 +262,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_eose_scope_hint_review.py
           python -m unittest discover -s scripts -p 'test_nostr_eose_scope_hint_review.py' -v
+      - name: Check nostr page tie boundary review
+        run: |
+          python scripts/analyze_nostr_page_tie_boundary_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_page_tie_boundary_review.py' -v
