@@ -1,0 +1,135 @@
+{
+  "actual_source": null,
+  "cases": [
+    {
+      "id": "sequential adverse",
+      "purpose": "sequential",
+      "states": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness": "w2",
+      "source": true,
+      "expect": {
+        "read_count": 2,
+        "observation": "sequential_only",
+        "joint_verified": false,
+        "authority": false,
+        "status": "review_only"
+      }
+    },
+    {
+      "id": "simultaneous adverse",
+      "purpose": "simultaneous",
+      "states": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "witness": "w2",
+      "source": true,
+      "expect": {
+        "read_count": 0,
+        "observation": "sequential_only",
+        "joint_verified": false,
+        "authority": false,
+        "status": "hold"
+      }
+    },
+    {
+      "id": "sequential valid",
+      "purpose": "sequential",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "witness": "w2",
+      "source": true,
+      "expect": {
+        "read_count": 2,
+        "observation": "sequential_only",
+        "joint_verified": false,
+        "authority": false,
+        "status": "review_only"
+      }
+    },
+    {
+      "id": "wrong window",
+      "purpose": "sequential",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "witness": "w1",
+      "source": true,
+      "expect": {
+        "read_count": 0,
+        "observation": "sequential_only",
+        "joint_verified": false,
+        "authority": false,
+        "status": "hold"
+      }
+    },
+    {
+      "id": "unknown source",
+      "purpose": "sequential",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "witness": "w2",
+      "source": null,
+      "expect": {
+        "read_count": 0,
+        "observation": "sequential_only",
+        "joint_verified": false,
+        "authority": false,
+        "status": "hold"
+      }
+    },
+    {
+      "id": "missing purpose",
+      "purpose": null,
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "witness": "w2",
+      "source": true,
+      "expect": {
+        "read_count": 0,
+        "observation": "sequential_only",
+        "joint_verified": false,
+        "authority": false,
+        "status": "hold"
+      }
+    }
+  ]
+}

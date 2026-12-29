@@ -386,3 +386,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_window_overlap_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_window_overlap_boundary.py' -v
+      - name: Check nostr diagnostic sequential purpose scope
+        run: |
+          python scripts/analyze_nostr_diagnostic_sequential_purpose_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_sequential_purpose_scope.py' -v
