@@ -210,3 +210,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_protected_repost_review.py
           python -m unittest discover -s scripts -p 'test_nostr_protected_repost_review.py' -v
+      - name: Check nostr public bech32 review
+        run: |
+          python scripts/analyze_nostr_public_bech32_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_public_bech32_review.py' -v
