@@ -1,0 +1,95 @@
+{
+  "actual_clock": null,
+  "cases": [
+    {
+      "id": "exact",
+      "caller": 14,
+      "initial": 14,
+      "terminal": 14,
+      "floor": 14,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "co_rollback",
+      "caller": 14,
+      "initial": 14,
+      "terminal": 14,
+      "floor": 15,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "newer_not_implemented",
+      "caller": 15,
+      "initial": 15,
+      "terminal": 15,
+      "floor": 15,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "newer_terminal",
+      "caller": 14,
+      "initial": 14,
+      "terminal": 15,
+      "floor": 15,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unavailable",
+      "caller": 14,
+      "initial": 14,
+      "terminal": 14,
+      "floor": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "caller": 14,
+      "initial": 14,
+      "terminal": 14,
+      "floor": 14,
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
