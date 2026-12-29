@@ -234,3 +234,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_count_overlap_review.py
           python -m unittest discover -s scripts -p 'test_nostr_count_overlap_review.py' -v
+      - name: Check lm aisu aggregate status boundary
+        run: |
+          python scripts/analyze_lm_aisu_aggregate_status_boundary.py
+          python -m unittest discover -s scripts -p 'test_lm_aisu_aggregate_status_boundary.py' -v
