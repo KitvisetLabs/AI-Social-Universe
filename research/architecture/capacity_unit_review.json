@@ -1,0 +1,98 @@
+{
+  "id": "AISU-R22",
+  "status": "synthetic_hardware_compute_unit_preflight",
+  "sources": [
+    {
+      "creator": "NIST Physical Measurement Laboratory; IEC TC25",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "version": "NIST explanatory page; cites IEC 60027-2 second edition 2000-11",
+      "rights": "US federal source factual definitions; page also contains IEEE copyrighted historical context not reproduced; IEC rights separate",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani (translator), Ayya Vimala (preparation)",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified; reference and interpretive analogy only",
+    "accessed": "2026-12-29",
+    "use": "Separate dependencies, explicit conditions, and negative controls; not technical evidence"
+  },
+  "module_ids": [
+    "M08",
+    "M09",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16"
+  ],
+  "actual": {
+    "device": null,
+    "available_bytes": null,
+    "benchmark": null,
+    "price": null,
+    "reserved_bytes": null,
+    "workload": null
+  },
+  "cases": [
+    {
+      "id": "decimal",
+      "size": 16,
+      "unit": "GB",
+      "need_bytes": 17000000000,
+      "expected_bytes": 16000000000,
+      "expected": "below_toy_request"
+    },
+    {
+      "id": "binary",
+      "size": 16,
+      "unit": "GiB",
+      "need_bytes": 17000000000,
+      "expected_bytes": 17179869184,
+      "expected": "nominal_only_meets_toy_request"
+    },
+    {
+      "id": "decimal-MB",
+      "size": 1,
+      "unit": "MB",
+      "need_bytes": 1048576,
+      "expected_bytes": 1000000,
+      "expected": "below_toy_request"
+    },
+    {
+      "id": "binary-MiB",
+      "size": 1,
+      "unit": "MiB",
+      "need_bytes": 1048576,
+      "expected_bytes": 1048576,
+      "expected": "nominal_only_meets_toy_request"
+    },
+    {
+      "id": "missing",
+      "size": 16,
+      "unit": null,
+      "need_bytes": 1,
+      "expected_bytes": null,
+      "expected": "hold"
+    },
+    {
+      "id": "ambiguous-case",
+      "size": 16,
+      "unit": "gb",
+      "need_bytes": 1,
+      "expected_bytes": null,
+      "expected": "hold"
+    },
+    {
+      "id": "bit-v-byte",
+      "size": 16,
+      "unit": "Gbit",
+      "need_bytes": 1,
+      "expected_bytes": null,
+      "expected": "hold"
+    }
+  ],
+  "limits": "Integer nominal byte capacity only, no bit-rate, overhead, usable memory/storage, topology, performance, availability, price, allocation, transaction or entitlement. Exact unit spelling matters. Unknown or unsupported holds; not an allocation algorithm.",
+  "next": "M13/M14 qualify device/driver/version, independently measured available bytes and workload memory compute overhead, repeated verified benchmarks and terms; M08/M15/M16 review actual compatibility; M12 price/entitlement gate separate; all R06 17 modules remain"
+}
