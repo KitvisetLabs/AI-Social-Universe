@@ -694,3 +694,9 @@ Reproduce `python scripts/analyze_nostr_neutral_receipt_staged_replace.py`, `pyt
 R126 staged replacement preserves old destination before replace, but shared staging path can be overwritten in a distinct synthetic interleaving. Test two local attempts with different exact synthetic marker bytes; after second overwrites staging, first observation fails expected stage bytes and no receipt publishes. Independent local stage paths distinguish attempts, but real concurrency, crash durability and identity not verified. Only neutral two-field bytes, never authorization. Python Software Foundation [pathlib](https://docs.python.org/3/library/pathlib.html) PSF license, 2026-12-30; original Apache-2.0. R06 all 17 module boundaries and M04/M17 qualified review; conditional evidence and nonpunitive hold.
 
 Reproduce `python scripts/analyze_nostr_neutral_receipt_stage_collision.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_collision.py' -v`; [fixture](./nostr_neutral_receipt_stage_collision_fixture.json).
+
+## AISU-R128 — terminal stage change after initial observation
+
+R127 shared stage conflict detected at initial read. This fixture makes actual local staged bytes change after initial matched read, and independently expected terminal bytes reject publishing; same bytes rewritten by common writer still match, origin not established. Synthetic local observation only, no production concurrency, identity or authorization. Python Software Foundation [pathlib](https://docs.python.org/3/library/pathlib.html), PSF license, accessed 2026-12-30; original Apache-2.0. All R06 modules and M04/M17 qualified review; conditional observation, nonpunitive hold.
+
+Reproduce `python scripts/analyze_nostr_neutral_receipt_stage_terminal.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_terminal.py' -v`; [fixture](./nostr_neutral_receipt_stage_terminal_fixture.json).
