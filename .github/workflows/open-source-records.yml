@@ -246,3 +246,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_relay_monitor_disagreement.py
           python -m unittest discover -s scripts -p 'test_nostr_relay_monitor_disagreement.py' -v
+      - name: Check cross project role pin review
+        run: |
+          python scripts/analyze_cross_project_role_pin_review.py
+          python -m unittest discover -s scripts -p 'test_cross_project_role_pin_review.py' -v
