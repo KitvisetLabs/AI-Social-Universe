@@ -1,0 +1,57 @@
+{
+  "source": "https://github.com/bitcoin/bips/blob/79c931ea252c154f3afee2e2ca2c174f329e97cc/bip-0340/test-vectors.csv",
+  "status": "public_vector_and_synthetic_composition",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "valid_vector_finish",
+      "vector": 0,
+      "page": "finish_same",
+      "expect": [
+        true,
+        "relay_scope_claim_only",
+        false
+      ]
+    },
+    {
+      "id": "bad_vector_finish",
+      "vector": 5,
+      "page": "finish_same",
+      "expect": [
+        false,
+        "relay_scope_claim_only",
+        false
+      ]
+    },
+    {
+      "id": "valid_vector_wrong_scope",
+      "vector": 0,
+      "page": "finish_wrong",
+      "expect": [
+        true,
+        "hold",
+        false
+      ]
+    },
+    {
+      "id": "bad_vector_wrong_scope",
+      "vector": 5,
+      "page": "finish_wrong",
+      "expect": [
+        false,
+        "hold",
+        false
+      ]
+    },
+    {
+      "id": "valid_vector_auth_hint",
+      "vector": 1,
+      "page": "auth_finish",
+      "expect": [
+        true,
+        "hold",
+        false
+      ]
+    }
+  ]
+}
