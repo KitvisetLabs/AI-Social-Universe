@@ -118,3 +118,7 @@ jobs:
         run: |
           python scripts/analyze_relay_size_review.py
           python -m unittest discover -s scripts -p 'test_relay_size_review.py' -v
+      - name: Check synthetic deletion request status without erasure claims
+        run: |
+          python scripts/analyze_deletion_replica_review.py
+          python -m unittest discover -s scripts -p 'test_deletion_replica_review.py' -v

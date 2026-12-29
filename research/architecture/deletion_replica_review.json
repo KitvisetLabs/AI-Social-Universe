@@ -1,0 +1,109 @@
+{
+  "id": "AISU-R27",
+  "status": "synthetic_replica_deletion_status_preflight",
+  "source": {
+    "creator": "nostr-protocol NIP contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/09.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "rights": "public domain per https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; no examples/code copied",
+    "accessed": "2026-12-29",
+    "point": "Optional draft kind5 deletion request references e/a; client validates identical pubkey before hiding, no guarantee all replicas erase; deletion request against deletion request has no effect"
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Conditions and independent negative controls, not technical evidence"
+  },
+  "module_ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M07",
+    "M09",
+    "M10",
+    "M11",
+    "M17"
+  ],
+  "actual": {
+    "message": null,
+    "requester": null,
+    "signature_validation": null,
+    "replicas": null,
+    "actual_deletion": null,
+    "retention_terms": null
+  },
+  "cases": [
+    {
+      "id": "same-author-one-observed-copy",
+      "author_marked": true,
+      "target_kind": 1,
+      "signature_marked": true,
+      "observed_copies": [
+        "not_seen",
+        "seen"
+      ],
+      "expected": "request_shape_marked_no_erasure_claim"
+    },
+    {
+      "id": "same-author-no-observed-copy",
+      "author_marked": true,
+      "target_kind": 1,
+      "signature_marked": true,
+      "observed_copies": [
+        "not_seen",
+        "not_seen"
+      ],
+      "expected": "request_shape_marked_no_erasure_claim"
+    },
+    {
+      "id": "same-author-unknown-replica",
+      "author_marked": true,
+      "target_kind": 1,
+      "signature_marked": true,
+      "observed_copies": [
+        "not_seen",
+        null
+      ],
+      "expected": "request_shape_marked_no_erasure_claim"
+    },
+    {
+      "id": "different-author",
+      "author_marked": false,
+      "target_kind": 1,
+      "signature_marked": true,
+      "observed_copies": [
+        "not_seen",
+        "seen"
+      ],
+      "expected": "hold"
+    },
+    {
+      "id": "signature-unknown",
+      "author_marked": true,
+      "target_kind": 1,
+      "signature_marked": null,
+      "observed_copies": [
+        "not_seen",
+        "seen"
+      ],
+      "expected": "hold"
+    },
+    {
+      "id": "request-of-request",
+      "author_marked": true,
+      "target_kind": 5,
+      "signature_marked": true,
+      "observed_copies": [
+        "not_seen",
+        "seen"
+      ],
+      "expected": "hold"
+    }
+  ],
+  "limits": "Fabricated marker records for e-linked regular events only; no actual signature verification, pubkey comparison, deletion, hidden posts, relay network, private data, user request or rights change. Observed not_seen does not prove storage erased, especially other replicas/backups. a-linked/addressable cutoff not implemented.",
+  "next": "Qualified reviewer independently verify genuine authorized request/signature and actual host/relay/retention status, a-tag cutoff and rights; distinguish user-visible status from verified deleted data. All R06 gates remain."
+}
