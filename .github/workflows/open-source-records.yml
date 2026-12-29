@@ -422,3 +422,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_scope_before_clock_observations.py
           python -m unittest discover -s scripts -p 'test_nostr_scope_before_clock_observations.py' -v
+      - name: Check nostr strict review context bytes
+        run: |
+          python scripts/analyze_nostr_strict_review_context_bytes.py
+          python -m unittest discover -s scripts -p 'test_nostr_strict_review_context_bytes.py' -v
