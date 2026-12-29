@@ -616,3 +616,9 @@ Reproduce `python scripts/analyze_nostr_origin_receipt_review_context_digest.py`
 R113 binds both actual synthetic receipt records to review-2 but has no independent version label. R114 creates temporary JSON origin/review/version records, SHA256 each checked against separately expected v2 receipts. Equal old v1, future v3 unsupported, one old, missing or revoked zero prior invocation. [Python hashlib](https://docs.python.org/3.12/library/hashlib.html) PSF docs API use 30Dec2026. Six local fixture cases with mock prior; not actual cryptographic authorization, live nonce, source authenticity or consent/access. All17 R06 M04/M17 review.
 
 Reproduce `python scripts/analyze_nostr_versioned_origin_review_receipt.py`, `python -m unittest discover -s scripts -p 'test_nostr_versioned_origin_review_receipt.py' -v`; [fixture](./nostr_versioned_origin_review_receipt_fixture.json).
+
+## R115 — Independent terminal version marker defeats matching stale receipts
+
+R114 original v2 receipt pair could agree with an independently stale expected value. Actual three temp version marker records now include separately stipulated terminal floor in addition to producer/observer; old matching v2 versus terminal v3 holds, new matching v3 unsupported by prior exact v2 also holds; missing/revoked/mismatch zero prior. [Python pathlib](https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.read_bytes) PSF docs API use 30Dec2026. Six original local cases and mock prior assertion; a supplied floor field isn't independent real authority, no actual monotonic witness, signature, privacy or access. All17 R06 M04/M17 qualified review.
+
+Reproduce `python scripts/analyze_nostr_versioned_review_terminal_floor_scope.py`, `python -m unittest discover -s scripts -p 'test_nostr_versioned_review_terminal_floor_scope.py' -v`; [fixture](./nostr_versioned_review_terminal_floor_scope_fixture.json).

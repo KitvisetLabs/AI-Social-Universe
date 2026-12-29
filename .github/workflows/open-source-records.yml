@@ -470,3 +470,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_versioned_origin_review_receipt.py
           python -m unittest discover -s scripts -p 'test_nostr_versioned_origin_review_receipt.py' -v
+      - name: Check nostr versioned review terminal floor scope
+        run: |
+          python scripts/analyze_nostr_versioned_review_terminal_floor_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_versioned_review_terminal_floor_scope.py' -v

@@ -1,0 +1,89 @@
+{
+  "actual_floor": null,
+  "cases": [
+    {
+      "id": "exact",
+      "producer": "v2",
+      "observer": "v2",
+      "floor": "v2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "co_rollback",
+      "producer": "v2",
+      "observer": "v2",
+      "floor": "v3",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "all_future",
+      "producer": "v3",
+      "observer": "v3",
+      "floor": "v3",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "observer_old",
+      "producer": "v2",
+      "observer": "v1",
+      "floor": "v2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "missing_floor",
+      "producer": "v2",
+      "observer": "v2",
+      "floor": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "producer": "v2",
+      "observer": "v2",
+      "floor": "v2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
