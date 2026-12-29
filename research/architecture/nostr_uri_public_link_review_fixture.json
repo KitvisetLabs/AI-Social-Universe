@@ -1,0 +1,47 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/21.md",
+  "status": "synthetic_html_public_examples",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "public_author",
+      "html": "<link rel=\"author\" href=\"nostr:npub1sn0wdenkukak0d9dfczzeacvhkrgz92ak56egt7vdgzn8pv2wfqqhrjdv9\">",
+      "expect": "public_shape_only"
+    },
+    {
+      "id": "public_me",
+      "html": "<link rel=\"me\" href=\"nostr:nprofile1qqsrhuxx8l9ex335q7he0f09aej04zpazpl0ne2cgukyawd24mayt8gpp4mhxue69uhhytnc9e3k7mgpz4mhxue69uhkg6nzv9ejuumpv34kytnrdaksjlyr9p\">",
+      "expect": "public_shape_only"
+    },
+    {
+      "id": "web_href",
+      "html": "<link rel=\"me\" href=\"https://example.invalid/\">",
+      "expect": "hold"
+    },
+    {
+      "id": "private_placeholder",
+      "html": "<link rel=\"me\" href=\"nostr:nsec1invalid\">",
+      "expect": "hold"
+    },
+    {
+      "id": "mixed_links",
+      "html": "<link rel=\"author\" href=\"nostr:npub1sn0wdenkukak0d9dfczzeacvhkrgz92ak56egt7vdgzn8pv2wfqqhrjdv9\"><link rel=\"me\" href=\"nostr:nprofile1qqsrhuxx8l9ex335q7he0f09aej04zpazpl0ne2cgukyawd24mayt8gpp4mhxue69uhhytnc9e3k7mgpz4mhxue69uhkg6nzv9ejuumpv34kytnrdaksjlyr9p\">",
+      "expect": "hold"
+    },
+    {
+      "id": "wrong_relation",
+      "html": "<link rel=\"alternate\" href=\"nostr:npub1sn0wdenkukak0d9dfczzeacvhkrgz92ak56egt7vdgzn8pv2wfqqhrjdv9\">",
+      "expect": "hold"
+    },
+    {
+      "id": "duplicate_href",
+      "html": "<link rel=\"author\" href=\"nostr:npub1sn0wdenkukak0d9dfczzeacvhkrgz92ak56egt7vdgzn8pv2wfqqhrjdv9\" href=\"https://example.invalid/\">",
+      "expect": "hold"
+    },
+    {
+      "id": "encoded_scheme",
+      "html": "<link rel=\"me\" href=\"nostr%3Anpub1sn0wdenkukak0d9dfczzeacvhkrgz92ak56egt7vdgzn8pv2wfqqhrjdv9\">",
+      "expect": "hold"
+    }
+  ]
+}

@@ -218,3 +218,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_public_tlv_mutation_review.py
           python -m unittest discover -s scripts -p 'test_nostr_public_tlv_mutation_review.py' -v
+      - name: Check nostr uri public link review
+        run: |
+          python scripts/analyze_nostr_uri_public_link_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_uri_public_link_review.py' -v
