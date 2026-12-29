@@ -1,0 +1,194 @@
+{
+  "id": "AISU-R05",
+  "status": "offline_synthetic_shape_comparison_not_auth_or_export",
+  "sources": [
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/reference/posts/",
+      "version": "living documentation retrieved 2026-12-29",
+      "license": "CC0 for general docs; GPLv2 or later for code snippets (https://make.wordpress.org/docs/licensing/); no upstream code copied",
+      "accessed": "2026-12-29",
+      "point": "id/status/content schema and context; built-in posts route"
+    },
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/reference/",
+      "version": "living documentation retrieved 2026-12-29",
+      "license": "CC0 for general docs; GPLv2 or later for code snippets (https://make.wordpress.org/docs/licensing/); no upstream code copied",
+      "accessed": "2026-12-29",
+      "point": "independent per-site REST APIs"
+    },
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/using-the-rest-api/authentication/",
+      "version": "living documentation retrieved 2026-12-29",
+      "license": "CC0 for general docs; GPLv2 or later for code snippets (https://make.wordpress.org/docs/licensing/); no upstream code copied",
+      "accessed": "2026-12-29",
+      "point": "authentication requires actual platform context; absent in fixture"
+    },
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/apis/security/nonces/",
+      "version": "living documentation retrieved 2026-12-29",
+      "license": "CC0 for general docs; GPLv2 or later for code snippets (https://make.wordpress.org/docs/licensing/); no upstream code copied",
+      "accessed": "2026-12-29",
+      "point": "nonces are not authorization"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/23a17c27557fa1c7835e88c22d57a0738e29ad8e/research/architecture/module_registry.json",
+      "version": "23a17c27557fa1c7835e88c22d57a0738e29ad8e",
+      "license": "Apache-2.0 authorized original material; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "M01/M02/M11 and I01 proposed host and federation boundary"
+    }
+  ],
+  "cases": [
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 42,
+        "status": "publish",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "public_shape_only"
+    },
+    {
+      "host": "fixture-b",
+      "post": {
+        "id": 42,
+        "status": "publish",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "public_shape_only"
+    },
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 43,
+        "status": "draft",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 44,
+        "status": "private",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-b",
+      "post": {
+        "id": 45,
+        "status": "future",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-b",
+      "post": {
+        "id": 46,
+        "status": "pending",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 47,
+        "status": "publish",
+        "content": {
+          "protected": true
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 48,
+        "status": "publish",
+        "content": {}
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 49,
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-b",
+      "post": {
+        "id": 50,
+        "status": "custom",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-b",
+      "post": {
+        "id": 51,
+        "status": "publish",
+        "content": {
+          "protected": "false"
+        }
+      },
+      "expected": "hold"
+    },
+    {
+      "host": "fixture-b",
+      "post": {
+        "id": true,
+        "status": "publish",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "invalid"
+    },
+    {
+      "host": "fixture-a",
+      "post": {
+        "id": 42,
+        "status": "publish",
+        "content": {
+          "protected": false
+        }
+      },
+      "expected": "public_shape_only"
+    }
+  ],
+  "expected": {
+    "public_shape_only": 3,
+    "hold": 9,
+    "invalid": 1,
+    "unique_public_shape_keys": 2
+  }
+}

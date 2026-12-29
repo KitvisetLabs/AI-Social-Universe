@@ -32,3 +32,7 @@ jobs:
         run: |
           python scripts/analyze_interface_review.py
           python -m unittest discover -s scripts -p 'test_interface_review.py' -v
+      - name: Test synthetic WordPress host-local identity and record shape
+        run: |
+          python scripts/analyze_wordpress_host_shape.py
+          python -m unittest discover -s scripts -p 'test_wordpress_host_shape.py' -v
