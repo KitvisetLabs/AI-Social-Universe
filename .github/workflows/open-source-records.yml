@@ -126,3 +126,7 @@ jobs:
         run: |
           python scripts/analyze_pagination_consistency_review.py
           python -m unittest discover -s scripts -p 'test_pagination_consistency_review.py' -v
+      - name: Check synthetic revision parent and host provenance gates
+        run: |
+          python scripts/analyze_revision_provenance_review.py
+          python -m unittest discover -s scripts -p 'test_revision_provenance_review.py' -v
