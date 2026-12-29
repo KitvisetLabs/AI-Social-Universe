@@ -1,0 +1,63 @@
+{
+  "source": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/accec2aee991e2ea60758c53cdef222f8ed2dd95/research/financial-concepts/CORE_R59_WALLET_VERSIONED_NEUTRAL_PANEL_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "positive",
+      "case": "fresh_match",
+      "expect": {
+        "status": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "replay",
+      "case": "replay",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "stale",
+      "case": "stale",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "future",
+      "case": "future",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "scope",
+      "case": "wrong_scope",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "mutated",
+      "case": "changed_bytes",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown_case",
+      "case": "unknown",
+      "expect": {
+        "status": "unavailable",
+        "authority": false
+      }
+    }
+  ]
+}
