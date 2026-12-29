@@ -498,3 +498,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_neutral_public_receipt_minimal_bytes.py
           python -m unittest discover -s scripts -p 'test_nostr_neutral_public_receipt_minimal_bytes.py' -v
+      - name: Check nostr neutral receipt failure scope
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_failure_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_failure_scope.py' -v

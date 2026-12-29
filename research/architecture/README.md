@@ -658,3 +658,9 @@ Reproduce `python scripts/analyze_nostr_neutral_hold_cannot_authorize_punitive_a
 R120 returns neutral hold and private diagnostic count internally. New public projection serializes only exact two keys status/authority, actual temporary receipt bytes tested identical for accepted local test and revoked/wrong-purpose/coercive requests; no private count or raw data. [Python json.dumps](https://docs.python.org/3.12/library/json.html#json.dumps), PSF API use 30Dec2026. Mock adversarial prior returns extra fields and authority true; projection still emits fixed bytes rather than exposing unsafe input. This public receipt is deliberately not real authorization, no denial/punitive action, identity, live data or deployment; all17 R06 M04/M17 review.
 
 Reproduce `python scripts/analyze_nostr_neutral_public_receipt_minimal_bytes.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_public_receipt_minimal_bytes.py' -v`; [fixture](./nostr_neutral_public_receipt_minimal_bytes_fixture.json).
+
+## R122 — Actual fixture error content is not public or a retry authorization
+
+R121 minimal public receipt while prior succeeds; new fixture isolates a specifically stipulated local ValueError failure, writes exact neutral JSON bytes without error reason or retry authority. Mock prior failure carries sensitive synthetic marker; no public leak. [Python JSON](https://docs.python.org/3.12/library/json.html#json.dumps), PSF docs API use 30Dec2026. Two deterministic paths, real temporary output, no actual sensitive record, not swallowing arbitrary system errors or a production failure policy; neutral hold cannot authorize punitive service denial, funds, retries, real identity/access. All17 R06 M04/M17 qualified review.
+
+Reproduce `python scripts/analyze_nostr_neutral_receipt_failure_scope.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_failure_scope.py' -v`; [fixture](./nostr_neutral_receipt_failure_scope_fixture.json).

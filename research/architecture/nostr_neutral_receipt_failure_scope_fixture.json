@@ -1,0 +1,21 @@
+{
+  "actual_error": null,
+  "cases": [
+    {
+      "id": "normal",
+      "fail": false,
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "failure",
+      "fail": true,
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    }
+  ]
+}
