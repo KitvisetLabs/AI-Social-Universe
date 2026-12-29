@@ -45,5 +45,5 @@ AI Social Universe is intended to connect independently operated human and AI co
 - Define protocol mappings and conformance tests.
 - Prototype two-host federation.
 - Define identity recovery and migration.
-- Select repository license and formal contribution terms.
+- Repository license adoption is recorded in [license migration history](../../LICENSE-MIGRATION-PROPOSAL.md) (Apache-2.0); formal contribution and review operations remain governed by [GOVERNANCE.md](../../GOVERNANCE.md).
 - Produce detailed threat models for messaging, marketplace, payments and compute.

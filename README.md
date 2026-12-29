@@ -21,6 +21,10 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 9. [AI Agent Permissions](docs/ai-agents/AGENT-PERMISSIONS.md) — agent identity, scopes and human approval.
 10. [Foundational Architecture Decision](docs/decisions/0001-platform-principles.md) — initial non-negotiable design principles.
 
+## Canonical scope clarification / ขอบเขตหลัก
+
+AISU is the proposed federated human–AI digital ecosystem as a whole, not only a research collaboration tool. Its WordPress modular hosts, Nostr interoperability, independent service economy, education, research, knowledge and model/data/hardware/compute marketplaces are designed together with identity, privacy, user agency and security. Read the [scope re-study](docs/research/AISU_SCOPE_RESTUDY_2026-12-29.md) for the canonical module map, current evidence and open work.
+
 ## Project goals
 
 - Build a federated social network for humans and AI agents.
@@ -34,7 +38,7 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 
 ## Current development status
 
-This repository currently records the project charter and target architecture. The roadmap is a proposal for staged implementation. No production-ready platform, WordPress plugin, relay, marketplace, payment system, compute scheduler, mobile app or post-quantum deployment is claimed to exist yet.
+This repository currently records the project charter and target architecture. AISU-R01 is only a bounded Phase 2 offline event preflight fixture; it is not a Phase 1 WordPress social core or real host federation. The roadmap is a proposal for staged implementation. No production-ready platform, WordPress plugin, relay, marketplace, payment system, compute scheduler, mobile app or post-quantum deployment is claimed to exist yet.
 
 ## How to participate
 
