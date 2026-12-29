@@ -1,0 +1,78 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/40.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "before",
+      "now": 100,
+      "expiration": [
+        "101"
+      ],
+      "supports": true,
+      "expect": "unexpired_shape"
+    },
+    {
+      "id": "boundary",
+      "now": 100,
+      "expiration": [
+        "100"
+      ],
+      "supports": true,
+      "expect": "ignore_expired"
+    },
+    {
+      "id": "after",
+      "now": 100,
+      "expiration": [
+        "99"
+      ],
+      "supports": true,
+      "expect": "ignore_expired"
+    },
+    {
+      "id": "unsupported",
+      "now": 100,
+      "expiration": [
+        "101"
+      ],
+      "supports": false,
+      "expect": "hold_unsupported"
+    },
+    {
+      "id": "unknown_support",
+      "now": 100,
+      "expiration": [
+        "101"
+      ],
+      "supports": null,
+      "expect": "hold_unsupported"
+    },
+    {
+      "id": "duplicate",
+      "now": 100,
+      "expiration": [
+        "101",
+        "102"
+      ],
+      "supports": true,
+      "expect": "hold_format"
+    },
+    {
+      "id": "decimal",
+      "now": 100,
+      "expiration": [
+        "101.5"
+      ],
+      "supports": true,
+      "expect": "hold_format"
+    },
+    {
+      "id": "not_expiring",
+      "now": 100,
+      "expiration": [],
+      "supports": true,
+      "expect": "no_expiration_marker"
+    }
+  ]
+}
