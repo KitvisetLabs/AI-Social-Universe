@@ -270,3 +270,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_page_progress_scope_review.py
           python -m unittest discover -s scripts -p 'test_nostr_page_progress_scope_review.py' -v
+      - name: Check nostr eose progress composition
+        run: |
+          python scripts/analyze_nostr_eose_progress_composition.py
+          python -m unittest discover -s scripts -p 'test_nostr_eose_progress_composition.py' -v
