@@ -82,3 +82,7 @@ jobs:
         run: |
           python scripts/analyze_provenance_review.py
           python -m unittest discover -s scripts -p 'test_provenance_review.py' -v
+      - name: Check independent synthetic knowledge-use constraints
+        run: |
+          python scripts/analyze_knowledge_use_review.py
+          python -m unittest discover -s scripts -p 'test_knowledge_use_review.py' -v

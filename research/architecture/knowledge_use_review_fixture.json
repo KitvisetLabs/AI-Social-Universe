@@ -1,0 +1,147 @@
+{
+  "id": "AISU-R18",
+  "status": "synthetic knowledge-use constraint review, no actual authorization",
+  "sources": [
+    {
+      "creator": "W3C Permissions & Obligations Expression WG; editors Renato Iannella and Serena Villata",
+      "url": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/",
+      "version": "ODRL Information Model 2.2 Recommendation 15 February 2018; accessed 2026-12-29",
+      "rights": "W3C permissive document license terms apply; concept reference only, no ontology or examples copied",
+      "point": "Asset, action, party, duty, constraints as separate policy concepts; not ODRL conformance."
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/23a17c27557fa1c7835e88c22d57a0738e29ad8e/research/architecture/module_registry.json",
+      "version": "23a17c27557fa1c7835e88c22d57a0738e29ad8e",
+      "rights": "Apache-2.0 original authorized material",
+      "accessed": "2026-12-29",
+      "point": "M04/07/08 scoped source access, separate training, budget limits; R06 review gates retained"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Independent enabling conditions and deficient evidence, not personal judgment or authorization."
+  },
+  "cases": [
+    {
+      "id": "read_marked",
+      "action": "read",
+      "read": true,
+      "train": false,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "checklist_marked_only"
+    },
+    {
+      "id": "train_not_granted",
+      "action": "train",
+      "read": true,
+      "train": false,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "hold"
+    },
+    {
+      "id": "train_marked",
+      "action": "train",
+      "read": true,
+      "train": true,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "checklist_marked_only"
+    },
+    {
+      "id": "export_not_granted",
+      "action": "export",
+      "read": true,
+      "train": true,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "hold"
+    },
+    {
+      "id": "rights_missing",
+      "action": "read",
+      "read": true,
+      "train": false,
+      "share": false,
+      "source_rights_marked": null,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "hold"
+    },
+    {
+      "id": "cap_missing",
+      "action": "train",
+      "read": true,
+      "train": true,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": false,
+      "within_budget": true,
+      "expected": "hold"
+    },
+    {
+      "id": "over_cap",
+      "action": "read",
+      "read": true,
+      "train": false,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": false,
+      "expected": "hold"
+    },
+    {
+      "id": "unknown_action",
+      "action": "other",
+      "read": true,
+      "train": true,
+      "share": true,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "hold"
+    },
+    {
+      "id": "train_without_read",
+      "action": "train",
+      "read": false,
+      "train": true,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "hold"
+    },
+    {
+      "id": "boolean_string",
+      "action": "read",
+      "read": "true",
+      "train": false,
+      "share": false,
+      "source_rights_marked": true,
+      "budget_known": true,
+      "within_budget": true,
+      "expected": "hold"
+    }
+  ]
+}
