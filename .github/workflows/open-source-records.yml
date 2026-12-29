@@ -73,3 +73,8 @@ jobs:
           node --version
           python scripts/analyze_nip01_canonical_utf8.py
           python -m unittest discover -s scripts -p 'test_nip01_canonical_utf8.py' -v
+      - name: Compare PHP and canonical NIP-01 serialization controls
+        run: |
+          php --version
+          python scripts/analyze_php_nip01_utf8.py
+          python -m unittest discover -s scripts -p 'test_php_nip01_utf8.py' -v

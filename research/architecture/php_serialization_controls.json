@@ -1,0 +1,72 @@
+{
+  "id": "AISU-R16",
+  "status": "offline PHP encoding comparison, no WordPress installation or auth",
+  "sources": [
+    {
+      "creator": "PHP Documentation Group",
+      "url": "https://www.php.net/manual/en/function.json-encode.php",
+      "version": "living manual accessed 2026-12-29",
+      "license": "PHP manual CC BY 3.0 or later, https://www.php.net/manual/en/copyright.php; original code, no examples copied",
+      "point": "json_encode flags, UTF-8, errors"
+    },
+    {
+      "creator": "PHP Documentation Group",
+      "url": "https://www.php.net/manual/en/json.constants.php",
+      "version": "living manual accessed 2026-12-29",
+      "license": "CC BY 3.0 or later; no copied code",
+      "point": "JSON_UNESCAPED_UNICODE, JSON_UNESCAPED_SLASHES, JSON_UNESCAPED_LINE_TERMINATORS, JSON_THROW_ON_ERROR"
+    },
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/reference/functions/wp_json_encode/",
+      "version": "living reference accessed 2026-12-29",
+      "license": "Docs CC0; snippets GPLv2+; no copied code",
+      "point": "Wrapper accepts flags default 0, not used in this fixture"
+    },
+    {
+      "creator": "KitvisetLabs/NIPs contributors",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/c4e716d9df9d22d6c999cc95b4f554827beee262/research/architecture/canonical_utf8_fixture.json",
+      "version": "c4e716d9df9d22d6c999cc95b4f554827beee262",
+      "license": "Apache-2.0 authorized originals; NIP-01 pinned public domain",
+      "accessed": "2026-12-29",
+      "point": "Prior Python/Node seven cases"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Explicit runtime option dependencies and negative tests; not protocol proof"
+  },
+  "extra_case": {
+    "id": "slash",
+    "event": {
+      "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+      "created_at": 1700000000,
+      "kind": 1,
+      "tags": [
+        [
+          "t",
+          "synthetic"
+        ]
+      ],
+      "content": "a/b"
+    }
+  },
+  "expected_default_mismatch": [
+    "emoji",
+    "nfc",
+    "nfd",
+    "slash",
+    "thai",
+    "unicode_separators"
+  ]
+}
