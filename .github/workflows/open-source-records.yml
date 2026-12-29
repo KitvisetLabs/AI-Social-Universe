@@ -258,3 +258,7 @@ jobs:
         run: |
           python scripts/analyze_cross_project_scoped_dedupe_review.py
           python -m unittest discover -s scripts -p 'test_cross_project_scoped_dedupe_review.py' -v
+      - name: Check nostr eose scope hint review
+        run: |
+          python scripts/analyze_nostr_eose_scope_hint_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_eose_scope_hint_review.py' -v
