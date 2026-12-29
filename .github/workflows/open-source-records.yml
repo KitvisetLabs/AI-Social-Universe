@@ -186,3 +186,7 @@ jobs:
         run: |
           python scripts/analyze_lm003_rights_gate_crosswalk.py
           python -m unittest discover -s scripts -p 'test_lm003_rights_gate_crosswalk.py' -v
+      - name: Check lm017 economic proxy domain
+        run: |
+          python scripts/analyze_lm017_economic_proxy_domain.py
+          python -m unittest discover -s scripts -p 'test_lm017_economic_proxy_domain.py' -v
