@@ -302,3 +302,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_local_review_challenge_replay.py
           python -m unittest discover -s scripts -p 'test_nostr_local_review_challenge_replay.py' -v
+      - name: Check nostr local review ordered history
+        run: |
+          python scripts/analyze_nostr_local_review_ordered_history.py
+          python -m unittest discover -s scripts -p 'test_nostr_local_review_ordered_history.py' -v
