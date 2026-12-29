@@ -474,3 +474,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_versioned_review_terminal_floor_scope.py
           python -m unittest discover -s scripts -p 'test_nostr_versioned_review_terminal_floor_scope.py' -v
+      - name: Check nostr version marker restore scope
+        run: |
+          python scripts/analyze_nostr_version_marker_restore_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_version_marker_restore_scope.py' -v
