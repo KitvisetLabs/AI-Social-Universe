@@ -462,3 +462,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_receiver_origin_receipt_digest_binding.py
           python -m unittest discover -s scripts -p 'test_nostr_receiver_origin_receipt_digest_binding.py' -v
+      - name: Check nostr origin receipt review context digest
+        run: |
+          python scripts/analyze_nostr_origin_receipt_review_context_digest.py
+          python -m unittest discover -s scripts -p 'test_nostr_origin_receipt_review_context_digest.py' -v

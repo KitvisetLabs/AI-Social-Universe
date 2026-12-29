@@ -604,3 +604,9 @@ Reproduce `python scripts/analyze_nostr_receiver_role_common_writer_boundary.py`
 R111 common writer ambiguity now explicit receipt binding in synthetic context: actual two temp JSON receipts encode origin, writer label and tick14; compare each SHA256 against separate stipulated expected role/writer byte record. Wrong role, same writer, swapped roles/writers, missing or revoked fail before R111. [Python hashlib](https://docs.python.org/3.12/library/hashlib.html), PSF docs API use 30Dec2026. Six fixture cases and mock prior never invoked on adverse. Both files are created by same harness regardless of labels: digest equality only integrity against fixed fixture, no real independent writer, signature, access/consent or deployment. All17 R06 M04/M17 qualified review.
 
 Reproduce `python scripts/analyze_nostr_receiver_origin_receipt_digest_binding.py`, `python -m unittest discover -s scripts -p 'test_nostr_receiver_origin_receipt_digest_binding.py' -v`; [fixture](./nostr_receiver_origin_receipt_digest_binding_fixture.json).
+
+## R113 — Bind both origin receipts to the separately expected review context
+
+R112 role/writer receipt digest does not include request identity. New actual synthetic temp JSON receipts bind exact independently stipulated review-2 to both origin records; correct roles and origin ticks but equal old review-1 or mismatched context hold. Six cases, [Python hashlib](https://docs.python.org/3.12/library/hashlib.html) PSF docs API reference 30Dec2026, mock ensures no prior clock/data on negative. The review ID is toy and fixed expected constant, not a real one-use nonce, authenticated request, consent/authority, actual network or data access; all17 R06 M04/M17 review.
+
+Reproduce `python scripts/analyze_nostr_origin_receipt_review_context_digest.py`, `python -m unittest discover -s scripts -p 'test_nostr_origin_receipt_review_context_digest.py' -v`; [fixture](./nostr_origin_receipt_review_context_digest_fixture.json).
