@@ -178,3 +178,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_asset_comment_scope_review.py
           python -m unittest discover -s scripts -p 'test_nostr_asset_comment_scope_review.py' -v
+      - name: Check combined asset and discussion evidence gates
+        run: |
+          python scripts/analyze_wp_asset_discussion_composition.py
+          python -m unittest discover -s scripts -p 'test_wp_asset_discussion_composition.py' -v
