@@ -1,0 +1,149 @@
+{
+  "actual_joint_window": null,
+  "cases": [
+    {
+      "id": "overlap",
+      "source": [
+        1,
+        4
+      ],
+      "peer": [
+        3,
+        5
+      ],
+      "witness": true,
+      "joint": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "disjoint",
+      "source": [
+        1,
+        2
+      ],
+      "peer": [
+        3,
+        4
+      ],
+      "witness": true,
+      "joint": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "touch",
+      "source": [
+        1,
+        3
+      ],
+      "peer": [
+        3,
+        5
+      ],
+      "witness": true,
+      "joint": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown",
+      "source": [
+        1,
+        4
+      ],
+      "peer": null,
+      "witness": true,
+      "joint": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "not witnessed",
+      "source": [
+        1,
+        4
+      ],
+      "peer": [
+        3,
+        5
+      ],
+      "witness": null,
+      "joint": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "adverse pair",
+      "source": [
+        1,
+        4
+      ],
+      "peer": [
+        3,
+        5
+      ],
+      "witness": true,
+      "joint": false,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "denied",
+      "source": [
+        1,
+        4
+      ],
+      "peer": [
+        3,
+        5
+      ],
+      "witness": true,
+      "joint": true,
+      "permit": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}
