@@ -514,3 +514,9 @@ Reproduce `python scripts/analyze_nostr_review_exact_tuple_zero_read.py`, `pytho
 Actual R96 exact-scope predicate imported. Six synthetic initial/final tuple + current permission tests: changed endpoint or purpose, missing final, stale initial, revoked all deny before any local review invocation. Mock regression fails if negative branch calls R96. [W3C ODRL 2.2](https://www.w3.org/TR/2018/REC-odrl-model-20180215/) policy target/action/assignee concepts reference only, rights per publisher; no actual permission or secure race-free enforcement. Public hold unchanged, private count solely test-harness. No actual data, access, deployment or authorization; all17 R06 and M04/M17 qualified review.
 
 Reproduce `python scripts/analyze_nostr_review_final_tuple_zero_read.py`, `python -m unittest discover -s scripts -p 'test_nostr_review_final_tuple_zero_read.py' -v`; [fixture](./nostr_review_final_tuple_zero_read_fixture.json).
+
+## R98 — Independent expected source, exact initial and final tuple
+
+Actual R97 imported only after independently stipulated source marker at both observations equals expected w2; source was previously hardcoded true after tuple recognition, so tuple alone was insufficient. [R22 cross-project register](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/11cac7d2c844c275abdeb84f3d129ec2607acf25/research/integration/CROSS_PROJECT_INTEGRATION_R22.md), project-owned Apache where authorized, read29Dec2026. Six synthetic negative and positive tests, mock ensures zero invocation on all rejected cases; actual negative data-read only local temp harness, no real identity/source trust, permission, atomic verification or access, deployment or authority. All17 R06 and M04/M17 qualified review.
+
+Reproduce `python scripts/analyze_nostr_exact_tuple_source_recheck.py`, `python -m unittest discover -s scripts -p 'test_nostr_exact_tuple_source_recheck.py' -v`; [fixture](./nostr_exact_tuple_source_recheck_fixture.json).

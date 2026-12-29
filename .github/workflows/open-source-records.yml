@@ -402,3 +402,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_review_final_tuple_zero_read.py
           python -m unittest discover -s scripts -p 'test_nostr_review_final_tuple_zero_read.py' -v
+      - name: Check nostr exact tuple source recheck
+        run: |
+          python scripts/analyze_nostr_exact_tuple_source_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_exact_tuple_source_recheck.py' -v
