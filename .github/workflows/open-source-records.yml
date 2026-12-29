@@ -482,3 +482,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_restore_independent_marker_identity.py
           python -m unittest discover -s scripts -p 'test_nostr_restore_independent_marker_identity.py' -v
+      - name: Check nostr restore terminal identity recheck
+        run: |
+          python scripts/analyze_nostr_restore_terminal_identity_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_restore_terminal_identity_recheck.py' -v

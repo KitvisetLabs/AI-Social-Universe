@@ -1,0 +1,41 @@
+{
+  "actual_identity": null,
+  "cases": [
+    {
+      "id": "stable",
+      "alias_after": false,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "alias_after",
+      "alias_after": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "alias_after": false,
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
