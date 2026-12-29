@@ -36,3 +36,7 @@ jobs:
         run: |
           python scripts/analyze_wordpress_host_shape.py
           python -m unittest discover -s scripts -p 'test_wordpress_host_shape.py' -v
+      - name: Validate Abhidhamma research crosswalk and artificial fee comparison
+        run: |
+          python scripts/analyze_abhidhamma_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_abhidhamma_crosswalk.py' -v
