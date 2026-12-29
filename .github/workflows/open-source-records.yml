@@ -338,3 +338,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_minimum_disclosure_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_minimum_disclosure_boundary.py' -v
+      - name: Check nostr diagnostic purpose scope boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_purpose_scope_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_purpose_scope_boundary.py' -v
