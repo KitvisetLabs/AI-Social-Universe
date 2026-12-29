@@ -314,3 +314,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_review_revocation_order_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_review_revocation_order_boundary.py' -v
+      - name: Check nostr review revocation persistence
+        run: |
+          python scripts/analyze_nostr_review_revocation_persistence.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_revocation_persistence.py' -v

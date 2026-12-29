@@ -1,0 +1,71 @@
+{
+  "actual_persistence": null,
+  "cases": [
+    {
+      "id": "current",
+      "local_rev": "a",
+      "external_rev": "a",
+      "permit": true,
+      "final": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "restart forgets",
+      "local_rev": "a",
+      "external_rev": "b",
+      "permit": true,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "same revocation",
+      "local_rev": "b",
+      "external_rev": "b",
+      "permit": true,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown persistence",
+      "local_rev": "a",
+      "external_rev": null,
+      "permit": true,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown final",
+      "local_rev": "a",
+      "external_rev": "a",
+      "permit": true,
+      "final": null,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "negative final",
+      "local_rev": "a",
+      "external_rev": "a",
+      "permit": true,
+      "final": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}
