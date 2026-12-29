@@ -490,3 +490,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_terminal_same_bytes_inode_replacement.py
           python -m unittest discover -s scripts -p 'test_nostr_terminal_same_bytes_inode_replacement.py' -v
+      - name: Check nostr neutral hold cannot authorize punitive action
+        run: |
+          python scripts/analyze_nostr_neutral_hold_cannot_authorize_punitive_action.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_hold_cannot_authorize_punitive_action.py' -v

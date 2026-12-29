@@ -1,0 +1,83 @@
+{
+  "actual_rights": null,
+  "cases": [
+    {
+      "id": "review",
+      "current": true,
+      "noncoercive": true,
+      "review_purpose": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "unknown",
+      "current": null,
+      "noncoercive": true,
+      "review_purpose": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "current": false,
+      "noncoercive": true,
+      "review_purpose": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "coercive",
+      "current": true,
+      "noncoercive": false,
+      "review_purpose": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown_rights",
+      "current": true,
+      "noncoercive": null,
+      "review_purpose": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong_purpose",
+      "current": true,
+      "noncoercive": true,
+      "review_purpose": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
