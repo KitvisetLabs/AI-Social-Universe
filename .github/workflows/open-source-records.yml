@@ -64,3 +64,5 @@ jobs:
         run: |
           python scripts/analyze_wp_nostr_mapping.py
           python -m unittest discover -s scripts -p 'test_wp_nostr_mapping.py' -v
+      - name: Verify official BIP340 public test vectors using demonstration code only
+        run: python -m unittest discover -s scripts -p 'test_bip340_public_vectors.py' -v
