@@ -1,0 +1,132 @@
+{
+  "actual_access": null,
+  "source": "LMH R89",
+  "cases": [
+    {
+      "id": "matching",
+      "first": "w2",
+      "last": "w2",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "old matching",
+      "first": "w1",
+      "last": "w1",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "changed",
+      "first": "w2",
+      "last": "w3",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "near match",
+      "first": "w2\n",
+      "last": "w2\n",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "first": null,
+      "last": "w2",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong purpose",
+      "first": "w2",
+      "last": "w2",
+      "scope": [
+        "training",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "first": "w2",
+      "last": "w2",
+      "scope": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

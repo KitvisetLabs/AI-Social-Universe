@@ -406,3 +406,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_exact_tuple_source_recheck.py
           python -m unittest discover -s scripts -p 'test_nostr_exact_tuple_source_recheck.py' -v
+      - name: Check nostr review marker bytes scope
+        run: |
+          python scripts/analyze_nostr_review_marker_bytes_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_marker_bytes_scope.py' -v
