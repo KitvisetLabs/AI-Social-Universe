@@ -206,3 +206,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_protected_event_review.py
           python -m unittest discover -s scripts -p 'test_nostr_protected_event_review.py' -v
+      - name: Check nostr protected repost review
+        run: |
+          python scripts/analyze_nostr_protected_repost_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_protected_repost_review.py' -v
