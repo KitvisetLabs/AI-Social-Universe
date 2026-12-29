@@ -1,0 +1,123 @@
+{
+  "actual_scope": null,
+  "cases": [
+    {
+      "id": "valid",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "wrong_initial",
+      "initial": [
+        "training",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong_final",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "relay"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "missing_final",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown_initial",
+      "initial": null,
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
