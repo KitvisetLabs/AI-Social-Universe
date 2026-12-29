@@ -1,0 +1,200 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/99.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "active",
+      "kind": 30402,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "USD"
+        ],
+        [
+          "status",
+          "active"
+        ]
+      ],
+      "expect": "listing_shape_only"
+    },
+    {
+      "id": "draft",
+      "kind": 30403,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "USD"
+        ],
+        [
+          "status",
+          "active"
+        ]
+      ],
+      "expect": "draft_hold"
+    },
+    {
+      "id": "sold",
+      "kind": 30402,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "USD"
+        ],
+        [
+          "status",
+          "sold"
+        ]
+      ],
+      "expect": "sold_marker_only"
+    },
+    {
+      "id": "unknown_status",
+      "kind": 30402,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "USD"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "bad_price",
+      "kind": 30402,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "NaN",
+          "USD"
+        ],
+        [
+          "status",
+          "active"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "duplicate_price",
+      "kind": 30402,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "USD"
+        ],
+        [
+          "price",
+          "6",
+          "USD"
+        ],
+        [
+          "status",
+          "active"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "old_draft",
+      "kind": 30018,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "USD"
+        ],
+        [
+          "status",
+          "active"
+        ]
+      ],
+      "expect": "hold"
+    },
+    {
+      "id": "unknown_currency",
+      "kind": 30402,
+      "tags": [
+        [
+          "d",
+          "synthetic"
+        ],
+        [
+          "title",
+          "test offer"
+        ],
+        [
+          "price",
+          "7.50",
+          "DOLLARS"
+        ],
+        [
+          "status",
+          "active"
+        ]
+      ],
+      "expect": "hold"
+    }
+  ]
+}

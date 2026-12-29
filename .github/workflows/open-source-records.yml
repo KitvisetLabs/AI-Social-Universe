@@ -190,3 +190,7 @@ jobs:
         run: |
           python scripts/analyze_lm017_economic_proxy_domain.py
           python -m unittest discover -s scripts -p 'test_lm017_economic_proxy_domain.py' -v
+      - name: Check nostr classified listing review
+        run: |
+          python scripts/analyze_nostr_classified_listing_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_classified_listing_review.py' -v
