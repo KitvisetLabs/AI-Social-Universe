@@ -1,0 +1,89 @@
+{
+  "actual_content": null,
+  "cases": [
+    {
+      "id": "matched",
+      "local": "current",
+      "peer": "current",
+      "recipient": true,
+      "fresh": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "changed",
+      "local": "changed",
+      "peer": "current",
+      "recipient": true,
+      "fresh": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "both stale",
+      "local": "old",
+      "peer": "old",
+      "recipient": true,
+      "fresh": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown oracle",
+      "local": "current",
+      "peer": null,
+      "recipient": true,
+      "fresh": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "wrong recipient",
+      "local": "current",
+      "peer": "current",
+      "recipient": false,
+      "fresh": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "purpose stale",
+      "local": "current",
+      "peer": "current",
+      "recipient": true,
+      "fresh": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

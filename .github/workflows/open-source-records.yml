@@ -350,3 +350,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_source_alias_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_source_alias_boundary.py' -v
+      - name: Check nostr diagnostic source content boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_source_content_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_source_content_boundary.py' -v
