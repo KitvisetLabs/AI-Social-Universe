@@ -102,3 +102,7 @@ jobs:
         run: |
           python scripts/analyze_capacity_unit_review.py
           python -m unittest discover -s scripts -p 'test_capacity_unit_review.py' -v
+      - name: Check synthetic messaging evidence markers without secure authorization
+        run: |
+          python scripts/analyze_messaging_boundary_review.py
+          python -m unittest discover -s scripts -p 'test_messaging_boundary_review.py' -v

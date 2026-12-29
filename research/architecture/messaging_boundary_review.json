@@ -1,0 +1,123 @@
+{
+  "id": "AISU-R23",
+  "status": "offline_synthetic_messaging_evidence_screen_only",
+  "sources": [
+    {
+      "creator": "nostr-protocol NIP contributors",
+      "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/17.md",
+      "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+      "rights": "NIPs public domain per pinned https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; no examples, keys, code or payload copied",
+      "accessed": "2026-12-29",
+      "point": "Draft optional private DM nested roles, sender/rumor equality, recipients' relay list prerequisite"
+    },
+    {
+      "creator": "nostr-protocol NIP contributors",
+      "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/59.md",
+      "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+      "rights": "NIPs public domain per pinned https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; no examples, keys, code or payload copied",
+      "accessed": "2026-12-29",
+      "point": "Optional generic gift wrap, unsigned rumor and no tags on seal, distinct regular/ephemeral outer events"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and missing observation; not empirical proof"
+  },
+  "module_ids": [
+    "M02",
+    "M03",
+    "M04",
+    "M10",
+    "M11",
+    "M17"
+  ],
+  "actual": {
+    "message": null,
+    "recipient": null,
+    "relay": null,
+    "encryption_verified": null,
+    "signature_verified": null,
+    "privacy_review": null,
+    "permission": null
+  },
+  "base": {
+    "rumor_kind": 14,
+    "rumor_signed": false,
+    "seal_kind": 13,
+    "seal_tags_empty": true,
+    "same_author_marked": true,
+    "outer_kind": 1059,
+    "recipient_relay_list_marked": true,
+    "distinct_recipient_wrap_marked": true,
+    "public_projection": false
+  },
+  "cases": [
+    [
+      "all_marked",
+      {},
+      "shape_marked_not_secure"
+    ],
+    [
+      "signed_rumor",
+      {
+        "rumor_signed": true
+      },
+      "hold"
+    ],
+    [
+      "seal_tag",
+      {
+        "seal_tags_empty": false
+      },
+      "hold"
+    ],
+    [
+      "sender_mismatch",
+      {
+        "same_author_marked": false
+      },
+      "hold"
+    ],
+    [
+      "missing_relay",
+      {
+        "recipient_relay_list_marked": null
+      },
+      "hold"
+    ],
+    [
+      "reuse_wrap",
+      {
+        "distinct_recipient_wrap_marked": false
+      },
+      "hold"
+    ],
+    [
+      "public_projection",
+      {
+        "public_projection": true
+      },
+      "hold"
+    ],
+    [
+      "ephemeral_outer",
+      {
+        "outer_kind": 21059
+      },
+      "hold"
+    ],
+    [
+      "non_boolean",
+      {
+        "same_author_marked": 1
+      },
+      "hold"
+    ]
+  ],
+  "limits": "Only static invented markers for NIP17 kind14 and persistent kind1059 subset. No keys, cipher, signature, actual user/agent identity, event object, real recipient, network, sender auth, relay list fetch, routing, protocol conformance or privacy guarantee; NIP59 ephemeral 21059 valid in different use, held here. Public feed controls independent of encrypted content.",
+  "next": "M10 require qualified cryptography/privacy review on audited libraries, independently verified signature/encryption and relay metadata, consent/scope and spam/deletion limitations before any actual messaging; all 17 module gates retained"
+}
