@@ -1,0 +1,90 @@
+{
+  "actual_identity": null,
+  "actual_diagnostics": null,
+  "cases": [
+    {
+      "id": "approved",
+      "role": "reviewer",
+      "scope": "b",
+      "consent": true,
+      "private_detail": "INVENTED-DETAIL-approved",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "ordinary",
+      "role": "public",
+      "scope": "b",
+      "consent": true,
+      "private_detail": "INVENTED-DETAIL-ordinary",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "wrong scope",
+      "role": "reviewer",
+      "scope": "a",
+      "consent": true,
+      "private_detail": "INVENTED-DETAIL-wrong scope",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown permit",
+      "role": "reviewer",
+      "scope": "b",
+      "consent": null,
+      "private_detail": "INVENTED-DETAIL-unknown permit",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "denied",
+      "role": "reviewer",
+      "scope": "b",
+      "consent": false,
+      "private_detail": "INVENTED-DETAIL-denied",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown role",
+      "role": null,
+      "scope": "b",
+      "consent": true,
+      "private_detail": "INVENTED-DETAIL-unknown role",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}
