@@ -502,3 +502,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_neutral_receipt_failure_scope.py
           python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_failure_scope.py' -v
+      - name: Check nostr neutral receipt unexpected failure
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_unexpected_failure.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_unexpected_failure.py' -v

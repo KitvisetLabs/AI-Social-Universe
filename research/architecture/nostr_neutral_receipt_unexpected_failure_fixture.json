@@ -1,0 +1,43 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "expected",
+      "error": "ValueError",
+      "expect": {
+        "published": true,
+        "receipt": {
+          "authority": false,
+          "status": "hold"
+        }
+      }
+    },
+    {
+      "id": "unexpected_io",
+      "error": "OSError",
+      "expect": {
+        "published": false,
+        "receipt": null
+      }
+    },
+    {
+      "id": "unexpected_runtime",
+      "error": "RuntimeError",
+      "expect": {
+        "published": false,
+        "receipt": null
+      }
+    },
+    {
+      "id": "normal",
+      "error": null,
+      "expect": {
+        "published": true,
+        "receipt": {
+          "authority": false,
+          "status": "hold"
+        }
+      }
+    }
+  ]
+}
