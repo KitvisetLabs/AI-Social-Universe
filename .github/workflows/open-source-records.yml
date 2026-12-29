@@ -44,3 +44,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_filter_subset.py
           python -m unittest discover -s scripts -p 'test_nostr_filter_subset.py' -v
+      - name: Check offline NIP-01 subscription lifecycle
+        run: |
+          python scripts/analyze_nostr_subscription_lifecycle.py
+          python -m unittest discover -s scripts -p 'test_nostr_subscription_lifecycle.py' -v

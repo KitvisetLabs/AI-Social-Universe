@@ -1,0 +1,134 @@
+{
+  "id": "AISU-R08",
+  "status": "offline subscription lifecycle model only",
+  "source": {
+    "creator": "nostr-protocol NIPs contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/01.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "license": "All NIPs public domain per https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; original code",
+    "accessed": "2026-12-29",
+    "locator": "Communication between clients and relays; subscription IDs per WebSocket, REQ/CLOSE, EOSE/CLOSED"
+  },
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Explicit dependency boundaries as analogy; distinct from NIP proof"
+  },
+  "fixture_connections": [
+    "fixture-a",
+    "fixture-b"
+  ],
+  "sequence": [
+    {
+      "c": "fixture-a",
+      "op": "REQ",
+      "sub": "s1",
+      "expect": "created"
+    },
+    {
+      "c": "fixture-b",
+      "op": "REQ",
+      "sub": "s1",
+      "expect": "created"
+    },
+    {
+      "c": "fixture-a",
+      "op": "EOSE",
+      "sub": "s1",
+      "expect": "initial_complete"
+    },
+    {
+      "c": "fixture-a",
+      "op": "EVENT",
+      "sub": "s1",
+      "expect": "active_subscription_shape"
+    },
+    {
+      "c": "fixture-b",
+      "op": "EVENT",
+      "sub": "s1",
+      "expect": "active_subscription_shape"
+    },
+    {
+      "c": "fixture-a",
+      "op": "REQ",
+      "sub": "s1",
+      "expect": "replaced"
+    },
+    {
+      "c": "fixture-a",
+      "op": "EOSE",
+      "sub": "s1",
+      "expect": "initial_complete"
+    },
+    {
+      "c": "fixture-b",
+      "op": "CLOSE",
+      "sub": "s1",
+      "expect": "closed"
+    },
+    {
+      "c": "fixture-b",
+      "op": "EVENT",
+      "sub": "s1",
+      "expect": "unknown_subscription"
+    },
+    {
+      "c": "fixture-a",
+      "op": "EVENT",
+      "sub": "s1",
+      "expect": "active_subscription_shape"
+    },
+    {
+      "c": "fixture-a",
+      "op": "CLOSED",
+      "sub": "s1",
+      "expect": "closed"
+    },
+    {
+      "c": "fixture-a",
+      "op": "EVENT",
+      "sub": "s1",
+      "expect": "unknown_subscription"
+    },
+    {
+      "c": "fixture-a",
+      "op": "REQ",
+      "sub": "s2",
+      "expect": "created"
+    },
+    {
+      "c": "fixture-a",
+      "op": "DISCONNECT",
+      "sub": null,
+      "expect": "connection_cleared"
+    },
+    {
+      "c": "fixture-a",
+      "op": "EVENT",
+      "sub": "s2",
+      "expect": "unknown_subscription"
+    },
+    {
+      "c": "fixture-b",
+      "op": "REQ",
+      "sub": "",
+      "expect": "invalid_subscription_id"
+    },
+    {
+      "c": "fixture-b",
+      "op": "REQ",
+      "sub": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "expect": "invalid_subscription_id"
+    }
+  ]
+}
