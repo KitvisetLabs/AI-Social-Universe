@@ -1,0 +1,172 @@
+{
+  "id": "AISU-R10",
+  "status": "artificial host-local comment relationship review only",
+  "sources": [
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/reference/comments/",
+      "version": "living documentation/code reference accessed 2026-12-29",
+      "license": "Documentation CC0; code snippets GPLv2+ per https://make.wordpress.org/docs/licensing/; no code copied",
+      "accessed": "2026-12-29",
+      "point": "id,parent,post,status and permission-sensitive fields"
+    },
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/reference/classes/wp_rest_comments_controller/prepare_status_response/",
+      "version": "living documentation/code reference accessed 2026-12-29",
+      "license": "Documentation CC0; code snippets GPLv2+ per https://make.wordpress.org/docs/licensing/; no code copied",
+      "accessed": "2026-12-29",
+      "point": "REST response uses approved; no implementation copied"
+    },
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/reference/posts/",
+      "version": "living documentation/code reference accessed 2026-12-29",
+      "license": "Documentation CC0; code snippets GPLv2+ per https://make.wordpress.org/docs/licensing/; no code copied",
+      "accessed": "2026-12-29",
+      "point": "post status and content protection context"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Study conditional dependencies as analogy, not proof or a basis for spiritual/user classification"
+  },
+  "posts": [
+    {
+      "host": "fixture-a",
+      "id": 10,
+      "status": "publish",
+      "protected": false
+    },
+    {
+      "host": "fixture-a",
+      "id": 11,
+      "status": "private",
+      "protected": false
+    },
+    {
+      "host": "fixture-a",
+      "id": 12,
+      "status": "publish",
+      "protected": true
+    },
+    {
+      "host": "fixture-b",
+      "id": 10,
+      "status": "publish",
+      "protected": false
+    }
+  ],
+  "comments": [
+    {
+      "host": "fixture-a",
+      "id": 1,
+      "post": 10,
+      "parent": 0,
+      "status": "approved",
+      "expect": "shape_consistent"
+    },
+    {
+      "host": "fixture-a",
+      "id": 2,
+      "post": 10,
+      "parent": 1,
+      "status": "approved",
+      "expect": "shape_consistent"
+    },
+    {
+      "host": "fixture-b",
+      "id": 1,
+      "post": 10,
+      "parent": 0,
+      "status": "approved",
+      "expect": "shape_consistent"
+    },
+    {
+      "host": "fixture-b",
+      "id": 2,
+      "post": 10,
+      "parent": 3,
+      "status": "approved",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 3,
+      "post": 10,
+      "parent": 0,
+      "status": "approved",
+      "expect": "shape_consistent"
+    },
+    {
+      "host": "fixture-a",
+      "id": 4,
+      "post": 11,
+      "parent": 0,
+      "status": "approved",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 5,
+      "post": 12,
+      "parent": 0,
+      "status": "approved",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 6,
+      "post": 10,
+      "parent": 0,
+      "status": "hold",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 7,
+      "post": 10,
+      "parent": 6,
+      "status": "approved",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 8,
+      "post": 10,
+      "parent": 9,
+      "status": "approved",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 9,
+      "post": 10,
+      "parent": 8,
+      "status": "approved",
+      "expect": "hold"
+    },
+    {
+      "host": "fixture-a",
+      "id": 10,
+      "post": 10,
+      "parent": 4,
+      "status": "approved",
+      "expect": "hold"
+    }
+  ],
+  "expected": {
+    "shape_consistent": 4,
+    "hold": 8
+  }
+}
