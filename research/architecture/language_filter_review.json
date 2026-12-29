@@ -1,0 +1,133 @@
+{
+  "id": "AISU-R20",
+  "status": "synthetic_offline_basic_filter_subset",
+  "source": {
+    "creator": "A. Phillips and M. Davis (editors), IETF",
+    "url": "https://www.rfc-editor.org/rfc/rfc4647.html#section-3.3.1",
+    "version": "RFC 4647, September 2006, §§2.1,3.3.1",
+    "rights": "Internet Society copyright 2006, RFC document terms; factual rule paraphrased, original test code",
+    "accessed": "2026-12-29"
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and missing information must remain visible; interpretive lens, not empirical proof"
+  },
+  "module_ids": [
+    "M01",
+    "M05",
+    "M06",
+    "M07",
+    "M09",
+    "M16"
+  ],
+  "records": [
+    [
+      "a",
+      "th"
+    ],
+    [
+      "b",
+      "th-TH"
+    ],
+    [
+      "c",
+      "en"
+    ],
+    [
+      "d",
+      "en-GB"
+    ],
+    [
+      "e",
+      "zh-Hant"
+    ],
+    [
+      "f",
+      "zh-Hant-TW"
+    ],
+    [
+      "g",
+      "zh-Hans"
+    ],
+    [
+      "h",
+      "tha"
+    ],
+    [
+      "i",
+      null
+    ]
+  ],
+  "cases": [
+    [
+      "th",
+      [
+        "a",
+        "b"
+      ]
+    ],
+    [
+      "TH-th",
+      [
+        "b"
+      ]
+    ],
+    [
+      "en",
+      [
+        "c",
+        "d"
+      ]
+    ],
+    [
+      "zh-Hant",
+      [
+        "e",
+        "f"
+      ]
+    ],
+    [
+      "zh-TW",
+      []
+    ],
+    [
+      "zh",
+      [
+        "e",
+        "f",
+        "g"
+      ]
+    ],
+    [
+      "*",
+      [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ]
+    ],
+    [
+      "th_TH",
+      null
+    ],
+    [
+      "zh-*-TW",
+      null
+    ],
+    [
+      "",
+      null
+    ]
+  ],
+  "limits": "Known synthetic tags only; no registry validation, lookup, extended filtering, preference order, translation quality, user profiling, rights or actual content access; unknown tag deliberately excluded even for wildcard (local fixture policy).",
+  "next": "Human review BCP47 registry handling, accessibility and translation provenance; preserve actual licensing/rights and all R06 module gates."
+}
