@@ -438,3 +438,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_receiver_record_terminal_clock_binding.py
           python -m unittest discover -s scripts -p 'test_nostr_receiver_record_terminal_clock_binding.py' -v
+      - name: Check nostr receiver record encoding scope
+        run: |
+          python scripts/analyze_nostr_receiver_record_encoding_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_record_encoding_scope.py' -v

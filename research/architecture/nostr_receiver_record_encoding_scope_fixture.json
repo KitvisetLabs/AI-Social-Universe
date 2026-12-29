@@ -1,0 +1,70 @@
+{
+  "actual_transport": null,
+  "cases": [
+    {
+      "id": "utf8",
+      "first_encoding": "utf-8",
+      "last_encoding": "utf-8",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "utf8_bom",
+      "first_encoding": "utf-8-sig",
+      "last_encoding": "utf-8",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "utf16",
+      "first_encoding": "utf-16",
+      "last_encoding": "utf-16",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "utf32",
+      "first_encoding": "utf-8",
+      "last_encoding": "utf-32",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "first_encoding": "utf-8",
+      "last_encoding": "utf-8",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}
