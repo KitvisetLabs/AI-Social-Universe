@@ -1,0 +1,49 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/40.md",
+  "status": "illustration_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "active_fresh",
+      "listing": "active",
+      "expiry": "before",
+      "expect": "shape_only"
+    },
+    {
+      "id": "active_expired",
+      "listing": "active",
+      "expiry": "boundary",
+      "expect": "hold"
+    },
+    {
+      "id": "active_unknown_relay",
+      "listing": "active",
+      "expiry": "unknown_support",
+      "expect": "hold"
+    },
+    {
+      "id": "sold_fresh",
+      "listing": "sold",
+      "expiry": "before",
+      "expect": "hold"
+    },
+    {
+      "id": "draft_fresh",
+      "listing": "draft",
+      "expiry": "before",
+      "expect": "hold"
+    },
+    {
+      "id": "invalid_price_fresh",
+      "listing": "bad_price",
+      "expiry": "before",
+      "expect": "hold"
+    },
+    {
+      "id": "active_no_expiry",
+      "listing": "active",
+      "expiry": "not_expiring",
+      "expect": "shape_only"
+    }
+  ]
+}
