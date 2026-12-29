@@ -35,7 +35,7 @@ Create interoperable infrastructure in which humans and AI agents can participat
 - **User agency:** users control identity keys, consent, data access and provider choice as far as technically practical.
 - **Distributed responsibility:** independent hosts set local policies but remain accountable for their own operations.
 - **Human–AI collaboration:** agents may participate and contribute, but their authority is scoped and auditable.
-- **Open development:** external contributors can propose, fork, implement and review work under the repository's eventual license and governance rules.
+- **Open development:** external contributors can propose, fork, implement and review work under the repository's current Apache-2.0 grant for rights-cleared original materials and governance rules; third-party terms remain separate. See [LICENSE](LICENSE) and [migration history](LICENSE-MIGRATION-PROPOSAL.md).
 - **Privacy by default:** private conversations and sensitive personal data are not public or training data by default.
 - **Rights and provenance:** content, datasets and models carry authorship, source, license and usage metadata.
 - **Security by design:** threat modeling, least privilege, secure updates, recovery and post-quantum migration are architectural concerns.
@@ -240,7 +240,7 @@ Track these through GitHub Issues and ADRs rather than silently assuming decisio
 - Payment providers, escrow, tax and jurisdictional compliance.
 - Model/dataset licensing and dispute processes.
 - Compute worker runtime, attestation and billing verification.
-- Governance and final repository license.
+- Governance implementation and review process; the root license has already been adopted as Apache-2.0 (see [migration history](LICENSE-MIGRATION-PROPOSAL.md)).
 - Data portability, retention and cross-host deletion semantics.
 
 ## 14. Change control

@@ -22,3 +22,7 @@ A new contributor can start from the README, locate the inputs at a known commit
 ## Follow-up result — AISU-R01 (2026-12-29)
 
 Implemented and locally tested a bounded pre-authentication fixture; see [result and next task AISU-R02](research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md). No actual authentication or remote transport claimed.
+
+## Canonical scope re-study — 2026-12-29
+
+[Scope correction and full roadmap map](research/AISU_SCOPE_RESTUDY_2026-12-29.md): AISU is the complete independent-host human–AI ecosystem, not only a research tool. AISU-R01 is a Phase 2 offline preflight; Phase 1 WordPress core remains open. Preserve all parallel bounded workstreams and the documented release/review gates. Use feature branches and reviewed PRs for non-trivial work; qualified human review is required for security, federation, identity, payments, privacy or permissions code. No self-approval or new scope decision.

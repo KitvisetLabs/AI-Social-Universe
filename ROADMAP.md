@@ -14,7 +14,7 @@
 
 **Objectives**
 - Establish canonical scope, governance, contribution and security documents.
-- Select license and contribution policy through an explicit project-owner decision.
+- Record license and contribution policy through an explicit project-owner decision. Apache-2.0 adoption is recorded in [license migration history](LICENSE-MIGRATION-PROPOSAL.md); contribution/review controls still require operationalization.
 - Define coding standards, supported environments, CI and release process.
 - Create ADR process, issue labels and milestone definitions.
 
@@ -147,4 +147,4 @@ Create GitHub milestones only when scope and acceptance criteria are sufficientl
 
 ## Research increment — AISU-R01 (2026-12-29)
 
-[Offline event preflight](docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md) advances Phase 1/2 bounded research only: 10 local tests passed, synthetic two-host deduplication, shape/ID-integrity checks and fail-closed public/private policy. BIP-340 signature and actual federation remain OPEN; this does not meet Phase 1 or Phase 2 exit criteria.
+[Offline event preflight](docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md) is a bounded Phase 2 offline Nostr preflight experiment: 10 local tests passed, synthetic two-host deduplication, shape/ID-integrity checks and fail-closed public/private policy. It does not implement the Phase 1 WordPress host/social core. BIP-340 signature and actual federation remain OPEN; this does not meet Phase 1 or Phase 2 exit criteria.
