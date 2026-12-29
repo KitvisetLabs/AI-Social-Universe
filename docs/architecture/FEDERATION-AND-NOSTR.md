@@ -118,3 +118,7 @@ The product must explain which data is local, federated, mirrored, encrypted or 
 - Malicious event and oversized payload rejection.
 - Public/private boundary tests.
 - Key rotation and migration exercises.
+
+## Bounded implementation evidence
+
+[AISU-R01 offline preflight experiment](../research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md) checks event shape, NIP-01 content ID and local fixture deduplication; signature verification and every live relay behavior remain unimplemented.

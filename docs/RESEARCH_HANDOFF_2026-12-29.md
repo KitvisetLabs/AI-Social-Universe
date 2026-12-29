@@ -18,3 +18,7 @@ Acceptance: deterministic positive and negative tests pass; unprivileged actor c
 ## Handoff acceptance
 
 A new contributor can start from the README, locate the inputs at a known commit, reproduce the governance check, identify the open research task and its expected outputs, and distinguish verified evidence from plans and hypotheses. Update the relevant README/roadmap/status/manifest and link the next dated artifact when advancing the task. No new research experiment or complete provenance audit is claimed by this maintenance handoff.
+
+## Follow-up result — AISU-R01 (2026-12-29)
+
+Implemented and locally tested a bounded pre-authentication fixture; see [result and next task AISU-R02](research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md). No actual authentication or remote transport claimed.

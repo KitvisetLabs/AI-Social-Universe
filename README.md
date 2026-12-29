@@ -94,3 +94,4 @@ See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY
 ## Research continuation / การส่งต่องาน
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
+- [AISU-R01 offline Nostr preflight fixture — implemented, tested subset](docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md).

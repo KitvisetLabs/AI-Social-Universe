@@ -144,3 +144,7 @@ These run throughout all phases:
 ## Milestone management
 
 Create GitHub milestones only when scope and acceptance criteria are sufficiently clear. Use one Issue per deliverable, link dependencies, identify a maintainer, and record decisions in ADRs. Do not assign dates or promise delivery until capacity and dependencies are understood.
+
+## Research increment — AISU-R01 (2026-12-29)
+
+[Offline event preflight](docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md) advances Phase 1/2 bounded research only: 10 local tests passed, synthetic two-host deduplication, shape/ID-integrity checks and fail-closed public/private policy. BIP-340 signature and actual federation remain OPEN; this does not meet Phase 1 or Phase 2 exit criteria.
