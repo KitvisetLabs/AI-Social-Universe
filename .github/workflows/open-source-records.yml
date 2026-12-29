@@ -166,3 +166,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_list_namespace_review.py
           python -m unittest discover -s scripts -p 'test_nostr_list_namespace_review.py' -v
+      - name: Check wp wxr portability review
+        run: |
+          python scripts/analyze_wp_wxr_portability_review.py
+          python -m unittest discover -s scripts -p 'test_wp_wxr_portability_review.py' -v

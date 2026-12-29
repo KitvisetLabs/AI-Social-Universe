@@ -1,0 +1,72 @@
+{
+  "id": "AISU-R39",
+  "classification": "synthetic local WXR-like XML metadata, no real import or data",
+  "sources": [
+    {
+      "creator": "WordPress contributors",
+      "url": "https://developer.wordpress.org/reference/functions/export_wp/",
+      "version": "living source reference accessed 2026-12-29",
+      "rights": "WP GPLv2+ source rights; no source copied"
+    },
+    {
+      "creator": "WP-CLI contributors",
+      "url": "https://developer.wordpress.org/cli/commands/export/",
+      "version": "living command reference 2026-12-29",
+      "rights": "documentation rights retained"
+    },
+    {
+      "creator": "WordPress Playground contributors",
+      "url": "https://developer.wordpress.org/playground/handbook/guides/import-content-with-blueprints/",
+      "version": "living guide 2026-12-29",
+      "rights": "documentation rights retained"
+    }
+  ],
+  "sources_xml": {
+    "host-a": "<rss version=\"2.0\" xmlns:wp=\"https://wordpress.org/export/1.2/\"><channel><title>host-a</title><wp:wxr_version>1.2</wp:wxr_version><item><wp:post_id>4</wp:post_id><wp:post_type>post</wp:post_type></item><item><wp:post_id>5</wp:post_id><wp:post_parent>4</wp:post_parent><wp:post_type>attachment</wp:post_type><wp:attachment_url>https://host-a.invalid/media.txt</wp:attachment_url></item></channel></rss>",
+    "host-b": "<rss version=\"2.0\" xmlns:wp=\"https://wordpress.org/export/1.2/\"><channel><title>host-b</title><wp:wxr_version>1.2</wp:wxr_version><item><wp:post_id>4</wp:post_id><wp:post_type>post</wp:post_type></item><item><wp:post_id>5</wp:post_id><wp:post_parent>4</wp:post_parent><wp:post_type>attachment</wp:post_type><wp:attachment_url>https://host-b.invalid/media.txt</wp:attachment_url></item></channel></rss>"
+  },
+  "records_expected": [
+    [
+      "host-a",
+      4,
+      "post"
+    ],
+    [
+      "host-a",
+      5,
+      "attachment"
+    ],
+    [
+      "host-b",
+      4,
+      "post"
+    ],
+    [
+      "host-b",
+      5,
+      "attachment"
+    ]
+  ],
+  "companion_fixture_bytes": {
+    "host-a": {
+      "5": "hello"
+    },
+    "host-b": {}
+  },
+  "expected_sha256": {
+    "host-a": {
+      "5": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    "host-b": {
+      "5": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    }
+  },
+  "expected_status": {
+    "host-a:5": "marked-byte-match",
+    "host-b:5": "hold-missing-bytes"
+  },
+  "actual_export": null,
+  "actual_import": null,
+  "actual_site_restore": null,
+  "actual_permission": null
+}
