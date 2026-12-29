@@ -278,3 +278,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_public_signature_vs_finish_review.py
           python -m unittest discover -s scripts -p 'test_nostr_public_signature_vs_finish_review.py' -v
+      - name: Check nostr scope manifest receipt review
+        run: |
+          python scripts/analyze_nostr_scope_manifest_receipt_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_scope_manifest_receipt_review.py' -v
