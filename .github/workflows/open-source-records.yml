@@ -378,3 +378,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_capture_window_scope.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_capture_window_scope.py' -v
+      - name: Check nostr diagnostic static window capture adverse
+        run: |
+          python scripts/analyze_nostr_diagnostic_static_window_capture_adverse.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_static_window_capture_adverse.py' -v

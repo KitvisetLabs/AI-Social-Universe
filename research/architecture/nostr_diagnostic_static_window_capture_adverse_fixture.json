@@ -1,0 +1,125 @@
+{
+  "actual_window": null,
+  "cases": [
+    {
+      "id": "matching",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": "w2",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "static adverse",
+      "states": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "window": "w2",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "wrong marker",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": "w1",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "missing marker",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": null,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "denied",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": "w2",
+      "permit": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "reversed",
+      "states": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "window": "w2",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}
