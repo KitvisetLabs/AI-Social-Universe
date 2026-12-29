@@ -1,0 +1,139 @@
+{
+  "actual_time": null,
+  "cases": [
+    {
+      "id": "same",
+      "ordinals": [
+        1,
+        2,
+        3
+      ],
+      "ticks": [
+        10,
+        20,
+        30
+      ],
+      "expected": [
+        10,
+        20,
+        30
+      ],
+      "final": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "altered",
+      "ordinals": [
+        1,
+        2,
+        3
+      ],
+      "ticks": [
+        10,
+        21,
+        30
+      ],
+      "expected": [
+        10,
+        20,
+        30
+      ],
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "reorder",
+      "ordinals": [
+        1,
+        3,
+        2
+      ],
+      "ticks": [
+        10,
+        20,
+        30
+      ],
+      "expected": [
+        10,
+        20,
+        30
+      ],
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown",
+      "ordinals": [
+        1,
+        2,
+        3
+      ],
+      "ticks": [
+        10,
+        20,
+        30
+      ],
+      "expected": null,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "final deny",
+      "ordinals": [
+        1,
+        2,
+        3
+      ],
+      "ticks": [
+        10,
+        20,
+        30
+      ],
+      "expected": [
+        10,
+        20,
+        30
+      ],
+      "final": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "bool",
+      "ordinals": [
+        1,
+        2,
+        3
+      ],
+      "ticks": [
+        true,
+        20,
+        30
+      ],
+      "expected": [
+        true,
+        20,
+        30
+      ],
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}
