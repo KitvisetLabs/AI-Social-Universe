@@ -518,3 +518,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_neutral_receipt_staged_replace.py
           python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_staged_replace.py' -v
+      - name: Check nostr neutral receipt stage collision
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_stage_collision.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_collision.py' -v
