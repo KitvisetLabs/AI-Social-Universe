@@ -1,0 +1,100 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/70.md",
+  "status": "illustrative_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "default",
+      "tags": [
+        [
+          "-"
+        ]
+      ],
+      "relay_opt_in": false,
+      "auth": "same",
+      "embed": false,
+      "expect": "reject_default"
+    },
+    {
+      "id": "unknown_support",
+      "tags": [
+        [
+          "-"
+        ]
+      ],
+      "relay_opt_in": null,
+      "auth": "same",
+      "embed": false,
+      "expect": "reject_default"
+    },
+    {
+      "id": "mismatch",
+      "tags": [
+        [
+          "-"
+        ]
+      ],
+      "relay_opt_in": true,
+      "auth": "different",
+      "embed": false,
+      "expect": "reject_author"
+    },
+    {
+      "id": "unknown_auth",
+      "tags": [
+        [
+          "-"
+        ]
+      ],
+      "relay_opt_in": true,
+      "auth": null,
+      "embed": false,
+      "expect": "reject_author"
+    },
+    {
+      "id": "matching_marker",
+      "tags": [
+        [
+          "-"
+        ]
+      ],
+      "relay_opt_in": true,
+      "auth": "same",
+      "embed": false,
+      "expect": "review_only"
+    },
+    {
+      "id": "repost_embeds",
+      "tags": [
+        [
+          "-"
+        ]
+      ],
+      "relay_opt_in": true,
+      "auth": "same",
+      "embed": true,
+      "expect": "reject_embed"
+    },
+    {
+      "id": "incorrect_tag",
+      "tags": [
+        [
+          "-",
+          "x"
+        ]
+      ],
+      "relay_opt_in": true,
+      "auth": "same",
+      "embed": false,
+      "expect": "hold_malformed"
+    },
+    {
+      "id": "unmarked",
+      "tags": [],
+      "relay_opt_in": true,
+      "auth": "same",
+      "embed": false,
+      "expect": "not_protected_marker"
+    }
+  ]
+}
