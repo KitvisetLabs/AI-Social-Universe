@@ -682,3 +682,9 @@ Reproduce `python scripts/analyze_nostr_neutral_receipt_stale_output.py`, `pytho
 R124 showed stale bytes can survive internal validation failure. This packet tests a distinct publication fault: simulated interrupted write to an existing local synthetic file actually truncates the prior minimal receipt; exact byte check fails even though output exists. Internal current flag stays false; no public status/retry/authority implied. No live service, no durability guarantee. Python Software Foundation [file write semantics](https://docs.python.org/3/library/io.html), PSF license, reviewed 2026-12-30; original Apache-2.0 fixture. M04/M17 and all 17 modules R06 qualified review remain. Conditional evidence, no punishment.
 
 Reproduce `python scripts/analyze_nostr_neutral_receipt_partial_write.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_partial_write.py' -v`; [fixture](./nostr_neutral_receipt_partial_write_fixture.json).
+
+## AISU-R126 — staged receipt replacement narrower failure boundary
+
+R125 direct destination write can truncate or leave complete bytes after failure. R126 tests local synthetic staged file then rename, preserving the previous destination if interruption occurs before replacement; interruption after replacement leaves identical bytes but current false. This is a bounded local filesystem experiment, not production atomicity/durability or authorization. No actual data access/deployment. Python Software Foundation [os.replace](https://docs.python.org/3/library/os.html#os.replace), PSF license, accessed 2026-12-30; original Apache-2.0. M04/M17 and all R06 review gates. Conditional evidence, no punishment.
+
+Reproduce `python scripts/analyze_nostr_neutral_receipt_staged_replace.py`, `python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_staged_replace.py' -v`; [fixture](./nostr_neutral_receipt_staged_replace_fixture.json).

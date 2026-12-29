@@ -1,0 +1,53 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "before_old",
+      "old": true,
+      "phase": "before",
+      "expect": {
+        "exists": true,
+        "exact": true,
+        "current": false,
+        "stage": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "before_absent",
+      "old": false,
+      "phase": "before",
+      "expect": {
+        "exists": false,
+        "exact": false,
+        "current": false,
+        "stage": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "after",
+      "old": false,
+      "phase": "after",
+      "expect": {
+        "exists": true,
+        "exact": true,
+        "current": false,
+        "stage": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "complete",
+      "old": true,
+      "phase": null,
+      "expect": {
+        "exists": true,
+        "exact": true,
+        "current": true,
+        "stage": false,
+        "authority": false
+      }
+    }
+  ]
+}

@@ -514,3 +514,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_neutral_receipt_partial_write.py
           python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_partial_write.py' -v
+      - name: Check nostr neutral receipt staged replace
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_staged_replace.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_staged_replace.py' -v
