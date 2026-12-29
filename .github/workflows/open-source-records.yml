@@ -182,3 +182,7 @@ jobs:
         run: |
           python scripts/analyze_wp_asset_discussion_composition.py
           python -m unittest discover -s scripts -p 'test_wp_asset_discussion_composition.py' -v
+      - name: Check shared-corpus rights evidence controls
+        run: |
+          python scripts/analyze_lm003_rights_gate_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_lm003_rights_gate_crosswalk.py' -v

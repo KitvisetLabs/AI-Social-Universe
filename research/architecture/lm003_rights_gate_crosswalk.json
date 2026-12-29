@@ -1,0 +1,117 @@
+{
+  "id": "AISU-R43",
+  "classification": "selective cross-project owner source, synthetic policy evidence, not legal/runtime control",
+  "source": {
+    "creator": "Kanutsanan Pongpanna / MeiHua public master plan",
+    "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/records/business/LM-003-ai-infrastructure-startup.jsonl#L77-L83",
+    "locator": "printed pp78–84 MKT-PROVENANCE-001 / MKT-RIGHTS-001; p2 declaration, pp170–174 AGENT-RISK-001",
+    "original_sha256": "676d8141180b77026186a36010d01b3dd9fa7daf2c673ad53b5c84aefe6ec4ed",
+    "rights": "document CC BY 4.0; example code MIT per manifest, only original locally authored examples",
+    "accessed": "2026-12-29"
+  },
+  "corpus_manifest": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/manifest.json",
+  "fields": [
+    "provider_terms",
+    "law",
+    "third_party_rights",
+    "declaration",
+    "purpose"
+  ],
+  "cases": [
+    [
+      "all-true",
+      "CLEARED",
+      [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      false,
+      "marked-only"
+    ],
+    [
+      "unknown-provider",
+      "CLEARED",
+      [
+        null,
+        true,
+        true,
+        true,
+        true
+      ],
+      false,
+      "hold"
+    ],
+    [
+      "third-party-no",
+      "CLEARED",
+      [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      false,
+      "hold"
+    ],
+    [
+      "no-purpose",
+      "CLEARED",
+      [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      false,
+      "hold"
+    ],
+    [
+      "revoked",
+      "REVOKED",
+      [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      false,
+      "hold"
+    ],
+    [
+      "identity-is-not-right",
+      "EVIDENCE_PENDING",
+      [
+        true,
+        true,
+        null,
+        true,
+        true
+      ],
+      true,
+      "hold"
+    ],
+    [
+      "restricted",
+      "RESTRICTED",
+      [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      false,
+      "hold"
+    ]
+  ],
+  "actual_identity": null,
+  "actual_license": null,
+  "actual_access": null,
+  "actual_marketplace": null
+}
