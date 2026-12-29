@@ -1,0 +1,77 @@
+{
+  "actual_diagnostics": null,
+  "cases": [
+    {
+      "id": "pass",
+      "origin": "store3",
+      "independent": true,
+      "final": true,
+      "ws": "b",
+      "diagnostic": "INVENTED-PRIVATE-pass",
+      "expect": {
+        "status": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "same origin",
+      "origin": "store1",
+      "independent": true,
+      "final": true,
+      "ws": "b",
+      "diagnostic": "INVENTED-PRIVATE-same origin",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown",
+      "origin": "store3",
+      "independent": null,
+      "final": true,
+      "ws": "b",
+      "diagnostic": "INVENTED-PRIVATE-unknown",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked",
+      "origin": "store3",
+      "independent": true,
+      "final": false,
+      "ws": "b",
+      "diagnostic": "INVENTED-PRIVATE-revoked",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong scope",
+      "origin": "store3",
+      "independent": true,
+      "final": true,
+      "ws": "a",
+      "diagnostic": "INVENTED-PRIVATE-wrong scope",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "missing witness",
+      "origin": null,
+      "independent": null,
+      "final": true,
+      "ws": "b",
+      "diagnostic": "INVENTED-PRIVATE-missing witness",
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    }
+  ]
+}

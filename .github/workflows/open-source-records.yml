@@ -330,3 +330,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_review_witness_independence_boundary.py
           python -m unittest discover -s scripts -p 'test_nostr_review_witness_independence_boundary.py' -v
+      - name: Check nostr public neutral witness projection
+        run: |
+          python scripts/analyze_nostr_public_neutral_witness_projection.py
+          python -m unittest discover -s scripts -p 'test_nostr_public_neutral_witness_projection.py' -v
