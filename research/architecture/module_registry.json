@@ -1,0 +1,1033 @@
+{
+  "registry_id": "AISU-R03-MODULE-REGISTRY",
+  "version": "0.1.0",
+  "date": "2026-12-29",
+  "source_commit": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+  "status": "architecture_traceability_fixture_not_implementation",
+  "modules": [
+    {
+      "id": "M01",
+      "name": "Social Network Core",
+      "earliest_phase": 1,
+      "proposed_runtime_boundary": "wordpress_host",
+      "proposed_dependency_ids": [],
+      "evidence_status": "proposed",
+      "scope": "Local profiles/feed/posts/comments/follows/communities; not a plugin today",
+      "gates": [
+        "identity_scope",
+        "public_private_separation",
+        "rest_permission_check"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "WordPress Documentation contributors",
+          "url": "https://developer.wordpress.org/plugins/plugin-basics/",
+          "version": "living documentation, accessed 2026-12-29",
+          "license_note": "General docs CC0; code snippets GPLv2 or later per https://make.wordpress.org/docs/licensing/; no snippets copied; plugin/component licensing requires separate review",
+          "accessed": "2026-12-29",
+          "point": "plugin structure and extension hooks"
+        },
+        {
+          "creator": "WordPress Documentation contributors",
+          "url": "https://developer.wordpress.org/plugins/security/checking-user-capabilities/",
+          "version": "living documentation, accessed 2026-12-29",
+          "license_note": "General docs CC0; code snippets GPLv2 or later per https://make.wordpress.org/docs/licensing/; no snippets copied; plugin/component licensing requires separate review",
+          "accessed": "2026-12-29",
+          "point": "capability authorization before protected operation"
+        },
+        {
+          "creator": "WordPress Documentation contributors",
+          "url": "https://developer.wordpress.org/reference/functions/register_rest_route/",
+          "version": "living documentation, accessed 2026-12-29",
+          "license_note": "General docs CC0; code snippets GPLv2 or later per https://make.wordpress.org/docs/licensing/; no snippets copied; plugin/component licensing requires separate review",
+          "accessed": "2026-12-29",
+          "point": "versioned route with permissions callback"
+        }
+      ],
+      "next_acceptance": "Installable skeleton in a local supported WP/PHP test environment; explicitly choose package/runtime/rights and test authenticated permissions and migrations.",
+      "review_required": true
+    },
+    {
+      "id": "M02",
+      "name": "Nostr Connector",
+      "earliest_phase": 2,
+      "proposed_runtime_boundary": "host_and_separate_relay_adapter",
+      "proposed_dependency_ids": [
+        "M01",
+        "M03"
+      ],
+      "evidence_status": "offline_fixture_partial",
+      "scope": "R01 offline parser/ID/dedup only; no deployed relay or signature authentication",
+      "gates": [
+        "signature_validation",
+        "relay_failure",
+        "public_private_separation"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/architecture/FEDERATION-AND-NOSTR.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "federation and public/private boundary"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "10 synthetic tests and explicit limitations"
+        }
+      ],
+      "next_acceptance": "Versioned NIP mapping, review real BIP340 verifier/test vectors, then two independent host/relay interoperability with failure tests.",
+      "review_required": true
+    },
+    {
+      "id": "M03",
+      "name": "Identity Manager",
+      "earliest_phase": 2,
+      "proposed_runtime_boundary": "wordpress_host_with_optional_signer",
+      "proposed_dependency_ids": [
+        "M01"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Human/AI identity and key lifecycle; no actual identity store",
+      "gates": [
+        "no_raw_private_keys",
+        "recovery_revocation",
+        "authorization"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/architecture/FEDERATION-AND-NOSTR.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "federation and public/private boundary"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/ai-agents/AGENT-PERMISSIONS.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "scoped authority, no self-escalation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Document identity recovery/key boundary ADR and demonstrate scoped identity in isolated test only after review.",
+      "review_required": true
+    },
+    {
+      "id": "M04",
+      "name": "AI Agent Network",
+      "earliest_phase": 3,
+      "proposed_runtime_boundary": "host_and_scoped_worker",
+      "proposed_dependency_ids": [
+        "M03"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Owner/developer attribution, capability metadata, delegated tools and auditing",
+      "gates": [
+        "no_self_escalation",
+        "human_approval",
+        "tenant_isolation"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/ai-agents/AGENT-PERMISSIONS.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "scoped authority, no self-escalation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Synthetic authorization matrix and reviewed execution boundaries; no live calls or funds.",
+      "review_required": true
+    },
+    {
+      "id": "M05",
+      "name": "Education System",
+      "earliest_phase": 4,
+      "proposed_runtime_boundary": "wordpress_host",
+      "proposed_dependency_ids": [
+        "M01"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Lifelong curricula, courses, units, lessons, assessment and translations",
+      "gates": [
+        "age_privacy",
+        "source_attribution",
+        "accreditation_distinction"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        }
+      ],
+      "next_acceptance": "Versioned curriculum data model and one local example with source/review/version metadata.",
+      "review_required": true
+    },
+    {
+      "id": "M06",
+      "name": "Research Network",
+      "earliest_phase": 4,
+      "proposed_runtime_boundary": "wordpress_host",
+      "proposed_dependency_ids": [
+        "M01",
+        "M04"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Hypotheses, methods, evidence, experiments and collaboration",
+      "gates": [
+        "provenance",
+        "reproducibility",
+        "rights"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        }
+      ],
+      "next_acceptance": "Research-project and evidence schema plus reproducible synthetic collaboration fixture.",
+      "review_required": true
+    },
+    {
+      "id": "M07",
+      "name": "Knowledge Engine",
+      "earliest_phase": 4,
+      "proposed_runtime_boundary": "host_and_separate_inference",
+      "proposed_dependency_ids": [
+        "M03"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Controlled knowledge sources and RAG, reading versus training consent",
+      "gates": [
+        "source_rights",
+        "read_vs_train_permission",
+        "no_private_source_export"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Synthetic owner/visitor policy and source-access fixture, no private source copied.",
+      "review_required": true
+    },
+    {
+      "id": "M08",
+      "name": "AI Gateway / Model Router",
+      "earliest_phase": 4,
+      "proposed_runtime_boundary": "separate_inference_service",
+      "proposed_dependency_ids": [
+        "M07"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Route model calls with transparent estimated/measured usage",
+      "gates": [
+        "spend_caps",
+        "scoped_credentials",
+        "privacy"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Mock router compares capability and cost metadata; no real paid inference.",
+      "review_required": true
+    },
+    {
+      "id": "M09",
+      "name": "Data Marketplace",
+      "earliest_phase": 5,
+      "proposed_runtime_boundary": "host_and_artifact_service",
+      "proposed_dependency_ids": [
+        "M03"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Rights- and provenance-aware dataset offers",
+      "gates": [
+        "license_rights",
+        "artifact_integrity",
+        "entitlement"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Synthetic dataset card and hash/rights/entitlement tests before listing.",
+      "review_required": true
+    },
+    {
+      "id": "M10",
+      "name": "Secure Messaging",
+      "earliest_phase": 2,
+      "proposed_runtime_boundary": "host_and_reviewed_crypto_services",
+      "proposed_dependency_ids": [
+        "M03",
+        "M02"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Direct/group messages with E2EE where supported",
+      "gates": [
+        "key_management",
+        "no_public_private_leakage",
+        "cryptographic_review"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/architecture/FEDERATION-AND-NOSTR.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "federation and public/private boundary"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Review relevant NIPs and threat/crypto ADR; do not claim E2EE from transport encryption.",
+      "review_required": true
+    },
+    {
+      "id": "M11",
+      "name": "Host Administration & Federation",
+      "earliest_phase": 1,
+      "proposed_runtime_boundary": "wordpress_host_and_separate_workers",
+      "proposed_dependency_ids": [],
+      "evidence_status": "proposed",
+      "scope": "Independent host configuration, module lifecycle and operator-local policies",
+      "gates": [
+        "operator_local_control",
+        "no_mandatory_directory",
+        "backup_recovery"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/architecture/FEDERATION-AND-NOSTR.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "federation and public/private boundary"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        },
+        {
+          "creator": "WordPress Documentation contributors",
+          "url": "https://developer.wordpress.org/plugins/plugin-basics/",
+          "version": "living documentation, accessed 2026-12-29",
+          "license_note": "General docs CC0; code snippets GPLv2 or later per https://make.wordpress.org/docs/licensing/; no snippets copied; plugin/component licensing requires separate review",
+          "accessed": "2026-12-29",
+          "point": "independent plugin/extensibility"
+        }
+      ],
+      "next_acceptance": "Local host configuration/module registry skeleton and documented minimum environment.",
+      "review_required": true
+    },
+    {
+      "id": "M12",
+      "name": "Open Economy / Billing",
+      "earliest_phase": 6,
+      "proposed_runtime_boundary": "host_and_payment_provider_adapter",
+      "proposed_dependency_ids": [
+        "M03"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Independent prices, optional negotiated terms, verified provider settlement",
+      "gates": [
+        "verified_payment",
+        "idempotency",
+        "no_global_fee"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Mock order → verified settlement → entitlement reconciliation; no real funds.",
+      "review_required": true
+    },
+    {
+      "id": "M13",
+      "name": "Hardware Marketplace",
+      "earliest_phase": 7,
+      "proposed_runtime_boundary": "host_marketplace",
+      "proposed_dependency_ids": [
+        "M12"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Physical GPU/server/storage listings sale/rental separate from compute services",
+      "gates": [
+        "listing_rights",
+        "terms_disclosure",
+        "dispute_process"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        }
+      ],
+      "next_acceptance": "Synthetic equipment listing with separate transaction type, condition and terms.",
+      "review_required": true
+    },
+    {
+      "id": "M14",
+      "name": "Compute Marketplace",
+      "earliest_phase": 7,
+      "proposed_runtime_boundary": "host_and_separate_worker",
+      "proposed_dependency_ids": [
+        "M12"
+      ],
+      "evidence_status": "proposed",
+      "scope": "GPU/CPU capacity offers, scheduler and resource metering",
+      "gates": [
+        "tenant_isolation",
+        "quota_egress",
+        "verified_metering"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Offline capacity/price fixture with quota and unit consistency tests, no workload execution.",
+      "review_required": true
+    },
+    {
+      "id": "M15",
+      "name": "Distributed AI Services",
+      "earliest_phase": 7,
+      "proposed_runtime_boundary": "separate_worker_and_host",
+      "proposed_dependency_ids": [
+        "M08",
+        "M14"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Services span independent providers; no universal GPU pooling",
+      "gates": [
+        "isolation",
+        "locality_policy",
+        "supported_job_types"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Define job interface and failure boundaries; benchmark only supported isolated test jobs.",
+      "review_required": true
+    },
+    {
+      "id": "M16",
+      "name": "Open AI Model Marketplace & Registry",
+      "earliest_phase": 5,
+      "proposed_runtime_boundary": "host_and_artifact_service",
+      "proposed_dependency_ids": [
+        "M03"
+      ],
+      "evidence_status": "proposed",
+      "scope": "Model metadata, explicit license/offer types, version and provenance",
+      "gates": [
+        "artifact_hash",
+        "publisher_rights",
+        "entitlement"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ],
+      "next_acceptance": "Synthetic model card/hash fixture, no unlicensed weights or live sales.",
+      "review_required": true
+    },
+    {
+      "id": "M17",
+      "name": "Security and cryptographic agility (cross-cutting)",
+      "earliest_phase": 0,
+      "proposed_runtime_boundary": "cross_cutting_all_modules",
+      "proposed_dependency_ids": [],
+      "evidence_status": "proposed",
+      "scope": "AQSF design baseline across all phases; no system-wide security assertion",
+      "gates": [
+        "threat_model",
+        "qualified_review",
+        "pqc_migration"
+      ],
+      "sources": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/ROADMAP.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "phase gates, not evidence of implementation"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/ai-agents/AGENT-PERMISSIONS.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "scoped authority, no self-escalation"
+        }
+      ],
+      "next_acceptance": "Per-component threat model, review/security tests and crypto inventory; Nostr not automatically PQC-safe.",
+      "review_required": true
+    }
+  ],
+  "contracts": [
+    {
+      "id": "I01",
+      "name": "Host-local post to candidate Nostr public event",
+      "source": "M01",
+      "target": "M02",
+      "fields": [
+        "local_post_id",
+        "visibility",
+        "author_ref",
+        "event_id"
+      ],
+      "gates": [
+        "explicit_public_intent",
+        "reviewed_signature_verification",
+        "authorized_identity"
+      ],
+      "state": "design_only",
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/architecture/FEDERATION-AND-NOSTR.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "federation and public/private boundary"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "ID consistency is not signature authentication"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "name": "Permissioned source Q&A request",
+      "source": "M07",
+      "target": "M08",
+      "fields": [
+        "source_scope",
+        "read_permission",
+        "training_permission",
+        "budget"
+      ],
+      "gates": [
+        "source_access",
+        "training_consent_separate",
+        "spend_cap"
+      ],
+      "state": "design_only",
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/MASTER-TECHNICAL-BLUEPRINT.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "§4.2 module map and relevant product scope"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/ai-agents/AGENT-PERMISSIONS.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "scoped authority, no self-escalation"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "name": "Data/model artifact entitlement",
+      "source": "M09",
+      "target": "M12",
+      "fields": [
+        "artifact_hash",
+        "license_ref",
+        "offer_id",
+        "payment_state"
+      ],
+      "gates": [
+        "distribution_rights",
+        "verified_settlement",
+        "entitlement"
+      ],
+      "state": "design_only",
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "name": "Capacity offer to isolated job",
+      "source": "M14",
+      "target": "M15",
+      "fields": [
+        "offer_id",
+        "quota",
+        "runtime",
+        "meter_unit"
+      ],
+      "gates": [
+        "worker_isolation",
+        "metering",
+        "supported_job_type"
+      ],
+      "state": "design_only",
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "rights, services, settlement and independent host terms"
+        },
+        {
+          "creator": "KitvisetLabs",
+          "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/security/AQSF.md",
+          "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+          "license_note": "Apache-2.0 for authorized original project material; third-party terms separate",
+          "accessed": "2026-12-29",
+          "point": "cross-cutting security gate"
+        }
+      ]
+    }
+  ]
+}
