@@ -242,3 +242,7 @@ jobs:
         run: |
           python scripts/analyze_lm_aisu_no_authority_composition.py
           python -m unittest discover -s scripts -p 'test_lm_aisu_no_authority_composition.py' -v
+      - name: Check nostr relay monitor disagreement
+        run: |
+          python scripts/analyze_nostr_relay_monitor_disagreement.py
+          python -m unittest discover -s scripts -p 'test_nostr_relay_monitor_disagreement.py' -v

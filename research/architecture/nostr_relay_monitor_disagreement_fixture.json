@@ -1,0 +1,121 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/66.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "no_monitor",
+      "claim": true,
+      "observations": [],
+      "expect": "unverified_no_block"
+    },
+    {
+      "id": "single_monitor",
+      "claim": true,
+      "observations": [
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": true,
+          "value": true
+        }
+      ],
+      "expect": "single_unverified"
+    },
+    {
+      "id": "independent_agreement",
+      "claim": true,
+      "observations": [
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": true,
+          "value": true
+        },
+        {
+          "source": "m2",
+          "same_scope": true,
+          "fresh": true,
+          "value": true
+        }
+      ],
+      "expect": "review_candidate"
+    },
+    {
+      "id": "contradiction",
+      "claim": true,
+      "observations": [
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": true,
+          "value": true
+        },
+        {
+          "source": "m2",
+          "same_scope": true,
+          "fresh": true,
+          "value": false
+        }
+      ],
+      "expect": "hold_disagreement"
+    },
+    {
+      "id": "same_source_twice",
+      "claim": true,
+      "observations": [
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": true,
+          "value": true
+        },
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": true,
+          "value": true
+        }
+      ],
+      "expect": "single_unverified"
+    },
+    {
+      "id": "stale_or_wrong_scope",
+      "claim": true,
+      "observations": [
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": false,
+          "value": true
+        },
+        {
+          "source": "m2",
+          "same_scope": false,
+          "fresh": true,
+          "value": true
+        }
+      ],
+      "expect": "unverified_no_block"
+    },
+    {
+      "id": "disagrees_with_claim",
+      "claim": true,
+      "observations": [
+        {
+          "source": "m1",
+          "same_scope": true,
+          "fresh": true,
+          "value": false
+        },
+        {
+          "source": "m2",
+          "same_scope": true,
+          "fresh": true,
+          "value": false
+        }
+      ],
+      "expect": "hold_disagreement"
+    }
+  ]
+}
