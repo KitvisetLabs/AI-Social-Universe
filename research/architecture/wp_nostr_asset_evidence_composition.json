@@ -1,0 +1,84 @@
+{
+  "id": "AISU-R40",
+  "classification": "composition of existing local repository fixtures, no actual publication",
+  "references": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/c85b6062f93fdd65702202a9bd5e9be5debe15e4/research/architecture/wp_wxr_portability_review.json",
+      "version": "R39",
+      "rights": "Apache-2.0 original fixture"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/abf54e37ba99e844dae6a6c9c8a9ba5769a3cab8/research/architecture/nostr_file_hash_review.json",
+      "version": "R37",
+      "rights": "Apache-2.0 original fixture"
+    },
+    {
+      "creator": "NIPs contributors",
+      "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/94.md",
+      "version": "pinned draft optional",
+      "rights": "public domain per pinned README"
+    },
+    {
+      "creator": "WP-CLI contributors",
+      "url": "https://developer.wordpress.org/cli/commands/export/",
+      "version": "living documentation accessed 2026-12-29",
+      "rights": "source rights retained"
+    }
+  ],
+  "cases": [
+    [
+      "baseline-a",
+      "host-a",
+      5,
+      null,
+      true,
+      "hold-rights-or-consent"
+    ],
+    [
+      "baseline-b",
+      "host-b",
+      5,
+      true,
+      true,
+      "hold-source-bytes"
+    ],
+    [
+      "counterfactual-a",
+      "host-a",
+      5,
+      true,
+      true,
+      "marked-local-only"
+    ],
+    [
+      "rights-no",
+      "host-a",
+      5,
+      false,
+      true,
+      "hold-rights-or-consent"
+    ],
+    [
+      "consent-no",
+      "host-a",
+      5,
+      true,
+      false,
+      "hold-rights-or-consent"
+    ],
+    [
+      "unknown-host",
+      "host-c",
+      5,
+      true,
+      true,
+      "hold-source-bytes"
+    ]
+  ],
+  "actual_event": null,
+  "actual_export": null,
+  "actual_rights": null,
+  "actual_consent": null
+}

@@ -170,3 +170,7 @@ jobs:
         run: |
           python scripts/analyze_wp_wxr_portability_review.py
           python -m unittest discover -s scripts -p 'test_wp_wxr_portability_review.py' -v
+      - name: Check wp nostr asset evidence composition
+        run: |
+          python scripts/analyze_wp_nostr_asset_evidence_composition.py
+          python -m unittest discover -s scripts -p 'test_wp_nostr_asset_evidence_composition.py' -v
