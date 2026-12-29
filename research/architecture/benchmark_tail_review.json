@@ -1,0 +1,65 @@
+{
+  "id": "AISU-R30",
+  "status": "reported_external_benchmark_and_original_arithmetic",
+  "source": {
+    "creator": "Linjian Ma, Hiwot Kassa, Yejin Lee, Chloe Liu et al., MLCommons DLRMv3 taskforce",
+    "url": "https://mlcommons.org/2026/02/dlrmv3-inference-meta/",
+    "version": "February 2026 DLRMv3 reference implementation article, performance metrics and reference implementation sections",
+    "rights": "MLCommons publisher/author rights retained; selected factual reported metrics only; no plots, code, model or dataset copied",
+    "accessed": "2026-12-29",
+    "point": "Single-host NVIDIA H100, batch10, near-saturation reference observations; benchmark server P99 target 80ms; additional accuracy requirements."
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and correction from adverse evidence; not proof"
+  },
+  "module_ids": [
+    "M01",
+    "M08",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16"
+  ],
+  "reported": {
+    "one": {
+      "gpus": 1,
+      "qps": 300,
+      "p99_ms": 130
+    },
+    "two": {
+      "gpus": 2,
+      "qps": 500,
+      "p99_ms": 285
+    },
+    "eight": {
+      "gpus": 8,
+      "qps": 1000,
+      "mean_ms": 60,
+      "p99_ms": 82
+    },
+    "target_server_p99_ms": 80
+  },
+  "derived": {
+    "eight_to_one_speedup": 3.3333333333333335,
+    "eight_to_one_normalized_scaling": 0.4166666666666667,
+    "two_to_one_p99_ratio": 2.1923076923076925
+  },
+  "actual": {
+    "host": null,
+    "hardware": null,
+    "workload": null,
+    "throughput": null,
+    "p99": null,
+    "accuracy": null,
+    "cost": null,
+    "energy": null
+  },
+  "limits": "Selected external taskforce reference results (not official scored/compliant submission or AISU reproduction). Different QPS operating points, same host model/batch reported; no causal isolation or linear projection. Mean not tail. No model/weights obtained, no GPU or deployment/marketplace recommendation, no privacy claim.",
+  "next": "M08/M13/M14/M15/M16 define local approved synthetic workload and hardware/versions/runtime, both latency and throughput/accuracy, repeated measurement, cost/energy and permissions; all R06 module gates remain."
+}
