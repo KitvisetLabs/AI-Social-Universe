@@ -1,0 +1,145 @@
+{
+  "id": "AISU-R28",
+  "status": "synthetic_wordpress_pagination_temporal_consistency",
+  "sources": [
+    {
+      "creator": "WordPress Documentation contributors",
+      "url": "https://developer.wordpress.org/rest-api/using-the-rest-api/pagination/",
+      "version": "REST API Handbook Pagination, live docs",
+      "rights": "WordPress docs CC0; source code GPLv2+ per https://make.wordpress.org/docs/licensing/; no snippets copied",
+      "accessed": "2026-12-29",
+      "point": "page/per_page and total/total-pages headers"
+    },
+    {
+      "creator": "WordPress core contributors",
+      "url": "https://developer.wordpress.org/reference/classes/wp_rest_posts_controller/get_items/",
+      "version": "live code reference",
+      "rights": "GPLv2+ code; no code copied",
+      "accessed": "2026-12-29",
+      "point": "headers computed from current query response; fixture explores inter-request changes, no assertion WP bug"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Check changing conditions and unknown values; interpretation, not technical proof"
+  },
+  "module_ids": [
+    "M01",
+    "M02",
+    "M05",
+    "M06",
+    "M07",
+    "M11"
+  ],
+  "actual": {
+    "wordpress_host": null,
+    "posts": null,
+    "headers": null,
+    "consistency_snapshot": null,
+    "permission": null,
+    "export": null
+  },
+  "baseline_ids": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "cases": [
+    {
+      "id": "unchanged",
+      "before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "after": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "expected_pages": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "expected": "baseline_exact_in_fixture"
+    },
+    {
+      "id": "insert-and-delete-same-total",
+      "before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "after": [
+        5,
+        4,
+        3,
+        2
+      ],
+      "expected_pages": [
+        4,
+        3,
+        3,
+        2
+      ],
+      "expected": "duplicate_and_missing"
+    },
+    {
+      "id": "equal-count-unique-but-replaced",
+      "before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "after": [
+        4,
+        3,
+        2,
+        0
+      ],
+      "expected_pages": [
+        4,
+        3,
+        2,
+        0
+      ],
+      "expected": "unique_but_baseline_changed"
+    },
+    {
+      "id": "changed-total",
+      "before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "after": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "expected_pages": [
+        4,
+        3,
+        3,
+        2
+      ],
+      "expected": "header_count_changed"
+    }
+  ],
+  "limits": "Synthetic page-size 2, IDs already arranged in mock order, only a fixed baseline oracle available in tests. No calls to WordPress, no actual header snapshot guarantee or pagination bug claim. Deduplication alone cannot certify completeness; read/export rights independent.",
+  "next": "M01/M02/M11 isolate authorized actual WordPress host version, stable query/snapshot strategy, mutations during pagination, permissions and source provenance; review all 17 R06 gates."
+}

@@ -122,3 +122,7 @@ jobs:
         run: |
           python scripts/analyze_deletion_replica_review.py
           python -m unittest discover -s scripts -p 'test_deletion_replica_review.py' -v
+      - name: Check synthetic WordPress pagination mutation and snapshot gaps
+        run: |
+          python scripts/analyze_pagination_consistency_review.py
+          python -m unittest discover -s scripts -p 'test_pagination_consistency_review.py' -v
