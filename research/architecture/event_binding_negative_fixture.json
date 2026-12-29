@@ -1,0 +1,58 @@
+{
+  "id": "AISU-R14",
+  "status": "offline event-ID/signature conjunctive evidence fixture; no authorization",
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/scripts/aisu_nostr_fixture.py",
+      "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "license": "Apache-2.0 authorized original material; NIP-01 referenced public domain",
+      "accessed": "2026-12-29",
+      "point": "ID serialization and shape checks"
+    },
+    {
+      "creator": "KitvisetLabs / BIP340 contributors",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/20a7befca3e4106dc9c457fdfb253b53cb930ef3/research/architecture/bip340_public_verification_vectors.json",
+      "version": "20a7befca3e4106dc9c457fdfb253b53cb930ef3",
+      "license": "Official public vector subset and educational reference code CC0-1.0 option, source attribution in R13; original runner Apache-2.0",
+      "accessed": "2026-12-29",
+      "point": "Actual public 32-byte positive verification vector; no keys or signing"
+    },
+    {
+      "creator": "NIPs contributors",
+      "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/01.md",
+      "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+      "license": "NIPs public domain per pinned README",
+      "accessed": "2026-12-29",
+      "point": "ID SHA256 of canonical event data; BIP340 signature verifies that message"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Independent conditional tests, reject invalid combination; doctrine not cryptographic evidence"
+  },
+  "vector_index": 0,
+  "artificial_event_fields": {
+    "created_at": 1700000000,
+    "kind": 1,
+    "tags": [],
+    "content": "AISU artificial mismatch control; never publish."
+  },
+  "expected": {
+    "public_vector_signature_valid": true,
+    "correct_event_id_wrong_signature": "signature_mismatch",
+    "valid_signature_on_wrong_claimed_id": "id_mismatch",
+    "tampered_content": "id_mismatch",
+    "fixture_exports": 0
+  }
+}
