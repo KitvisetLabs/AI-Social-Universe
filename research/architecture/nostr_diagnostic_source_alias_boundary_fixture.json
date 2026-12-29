@@ -1,0 +1,83 @@
+{
+  "actual_source": null,
+  "cases": [
+    {
+      "id": "distinct",
+      "kind": "distinct",
+      "recipient": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "alias",
+      "kind": "alias",
+      "recipient": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "missing",
+      "kind": "missing",
+      "recipient": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "recipient mismatch",
+      "kind": "distinct",
+      "recipient": false,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "current unknown",
+      "kind": "distinct",
+      "recipient": true,
+      "current": null,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "denied",
+      "kind": "distinct",
+      "recipient": true,
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}
