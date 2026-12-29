@@ -1,0 +1,77 @@
+{
+  "actual_file": null,
+  "cases": [
+    {
+      "id": "current",
+      "change": "none",
+      "recipient": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "same size replace",
+      "change": "replace",
+      "recipient": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "same inode mutate",
+      "change": "mutate",
+      "recipient": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "truncate",
+      "change": "truncate",
+      "recipient": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "recipient mismatch",
+      "change": "none",
+      "recipient": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown recipient",
+      "change": "none",
+      "recipient": null,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}
