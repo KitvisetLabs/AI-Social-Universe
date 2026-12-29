@@ -1,0 +1,77 @@
+{
+  "actual_authority": null,
+  "cases": [
+    {
+      "id": "matched",
+      "marker": "b",
+      "anchor": "b",
+      "permitversion": "b",
+      "permit": true,
+      "scope": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "old permit",
+      "marker": "b",
+      "anchor": "b",
+      "permitversion": "a",
+      "permit": true,
+      "scope": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown permit",
+      "marker": "b",
+      "anchor": "b",
+      "permitversion": null,
+      "permit": true,
+      "scope": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked",
+      "marker": "b",
+      "anchor": "b",
+      "permitversion": "b",
+      "permit": false,
+      "scope": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "other scope",
+      "marker": "b",
+      "anchor": "b",
+      "permitversion": "b",
+      "permit": true,
+      "scope": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "old marker",
+      "marker": "a",
+      "anchor": "b",
+      "permitversion": "a",
+      "permit": true,
+      "scope": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}

@@ -306,3 +306,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_local_review_ordered_history.py
           python -m unittest discover -s scripts -p 'test_nostr_local_review_ordered_history.py' -v
+      - name: Check nostr review permission version binding
+        run: |
+          python scripts/analyze_nostr_review_permission_version_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_permission_version_binding.py' -v
