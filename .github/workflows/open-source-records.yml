@@ -254,3 +254,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_relay_role_monitor_composition.py
           python -m unittest discover -s scripts -p 'test_nostr_relay_role_monitor_composition.py' -v
+      - name: Check cross project scoped dedupe review
+        run: |
+          python scripts/analyze_cross_project_scoped_dedupe_review.py
+          python -m unittest discover -s scripts -p 'test_cross_project_scoped_dedupe_review.py' -v
