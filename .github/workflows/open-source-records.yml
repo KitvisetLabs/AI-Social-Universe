@@ -426,3 +426,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_strict_review_context_bytes.py
           python -m unittest discover -s scripts -p 'test_nostr_strict_review_context_bytes.py' -v
+      - name: Check nostr context receiver epoch binding
+        run: |
+          python scripts/analyze_nostr_context_receiver_epoch_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_context_receiver_epoch_binding.py' -v
