@@ -370,3 +370,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_diagnostic_peer_role_content_binding.py
           python -m unittest discover -s scripts -p 'test_nostr_diagnostic_peer_role_content_binding.py' -v
+      - name: Check nostr diagnostic nonatomic capture boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_nonatomic_capture_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_nonatomic_capture_boundary.py' -v
