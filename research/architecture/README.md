@@ -610,3 +610,9 @@ Reproduce `python scripts/analyze_nostr_receiver_origin_receipt_digest_binding.p
 R112 role/writer receipt digest does not include request identity. New actual synthetic temp JSON receipts bind exact independently stipulated review-2 to both origin records; correct roles and origin ticks but equal old review-1 or mismatched context hold. Six cases, [Python hashlib](https://docs.python.org/3.12/library/hashlib.html) PSF docs API reference 30Dec2026, mock ensures no prior clock/data on negative. The review ID is toy and fixed expected constant, not a real one-use nonce, authenticated request, consent/authority, actual network or data access; all17 R06 M04/M17 review.
 
 Reproduce `python scripts/analyze_nostr_origin_receipt_review_context_digest.py`, `python -m unittest discover -s scripts -p 'test_nostr_origin_receipt_review_context_digest.py' -v`; [fixture](./nostr_origin_receipt_review_context_digest_fixture.json).
+
+## R114 — Versioned origin review receipts bound to independent expected version
+
+R113 binds both actual synthetic receipt records to review-2 but has no independent version label. R114 creates temporary JSON origin/review/version records, SHA256 each checked against separately expected v2 receipts. Equal old v1, future v3 unsupported, one old, missing or revoked zero prior invocation. [Python hashlib](https://docs.python.org/3.12/library/hashlib.html) PSF docs API use 30Dec2026. Six local fixture cases with mock prior; not actual cryptographic authorization, live nonce, source authenticity or consent/access. All17 R06 M04/M17 review.
+
+Reproduce `python scripts/analyze_nostr_versioned_origin_review_receipt.py`, `python -m unittest discover -s scripts -p 'test_nostr_versioned_origin_review_receipt.py' -v`; [fixture](./nostr_versioned_origin_review_receipt_fixture.json).

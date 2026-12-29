@@ -466,3 +466,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_origin_receipt_review_context_digest.py
           python -m unittest discover -s scripts -p 'test_nostr_origin_receipt_review_context_digest.py' -v
+      - name: Check nostr versioned origin review receipt
+        run: |
+          python scripts/analyze_nostr_versioned_origin_review_receipt.py
+          python -m unittest discover -s scripts -p 'test_nostr_versioned_origin_review_receipt.py' -v
