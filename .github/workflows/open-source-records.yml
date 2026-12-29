@@ -250,3 +250,7 @@ jobs:
         run: |
           python scripts/analyze_cross_project_role_pin_review.py
           python -m unittest discover -s scripts -p 'test_cross_project_role_pin_review.py' -v
+      - name: Check nostr relay role monitor composition
+        run: |
+          python scripts/analyze_nostr_relay_role_monitor_composition.py
+          python -m unittest discover -s scripts -p 'test_nostr_relay_role_monitor_composition.py' -v

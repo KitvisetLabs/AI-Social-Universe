@@ -1,0 +1,43 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/66.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "candidate_absent_monitor",
+      "relay": "wss://alpha.invalid",
+      "monitor": "no_monitor",
+      "expect": "candidate_unverified"
+    },
+    {
+      "id": "candidate_agreement",
+      "relay": "wss://beta.invalid",
+      "monitor": "independent_agreement",
+      "expect": "candidate_review_only"
+    },
+    {
+      "id": "candidate_disagreement",
+      "relay": "wss://delta.invalid",
+      "monitor": "contradiction",
+      "expect": "claim_disputed"
+    },
+    {
+      "id": "read_only_author",
+      "relay": "wss://gamma.invalid",
+      "monitor": "independent_agreement",
+      "expect": "outside_route_roles"
+    },
+    {
+      "id": "write_only_mention",
+      "relay": "wss://epsilon.invalid",
+      "monitor": "independent_agreement",
+      "expect": "outside_route_roles"
+    },
+    {
+      "id": "unknown_monitor_scope",
+      "relay": "wss://alpha.invalid",
+      "monitor": "stale_or_wrong_scope",
+      "expect": "candidate_unverified"
+    }
+  ]
+}
