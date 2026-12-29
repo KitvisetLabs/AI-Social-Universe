@@ -1,0 +1,118 @@
+{
+  "actual_clock": null,
+  "source": "R100 and R24 registry",
+  "cases": [
+    {
+      "id": "exact",
+      "caller": 14,
+      "first": "14",
+      "last": "14",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "expired_after",
+      "caller": 14,
+      "first": "14",
+      "last": "18",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "stale_after",
+      "caller": 14,
+      "first": "14",
+      "last": "13",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "future_after",
+      "caller": 14,
+      "first": "14",
+      "last": "15",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "trailing_space",
+      "caller": 14,
+      "first": "14",
+      "last": "14 ",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "zero_pad",
+      "caller": 14,
+      "first": "014",
+      "last": "014",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "missing",
+      "caller": 14,
+      "first": "14",
+      "last": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "caller": 14,
+      "first": "14",
+      "last": "14",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

@@ -414,3 +414,7 @@ jobs:
         run: |
           python scripts/analyze_nostr_marker_independent_tick_scope.py
           python -m unittest discover -s scripts -p 'test_nostr_marker_independent_tick_scope.py' -v
+      - name: Check nostr clock fixture exact bytes
+        run: |
+          python scripts/analyze_nostr_clock_fixture_exact_bytes.py
+          python -m unittest discover -s scripts -p 'test_nostr_clock_fixture_exact_bytes.py' -v
