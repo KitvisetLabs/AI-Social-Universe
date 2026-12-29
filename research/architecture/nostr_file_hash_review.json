@@ -1,0 +1,107 @@
+{
+  "id": "AISU-R37",
+  "classification": "synthetic local text bytes and independently recomputed hashes",
+  "source": {
+    "creator": "NIPs contributors",
+    "commit": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/94.md",
+    "rights": "public domain per pinned README",
+    "accessed": "2026-12-29"
+  },
+  "cases": [
+    [
+      "match",
+      "abc",
+      "hello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      5,
+      "text/plain",
+      "marked-byte-match"
+    ],
+    [
+      "size-optional",
+      "abc",
+      "hello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      null,
+      "text/plain",
+      "marked-byte-match"
+    ],
+    [
+      "swapped",
+      "abc",
+      "hello",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      5,
+      "text/plain",
+      "hold"
+    ],
+    [
+      "same-size-tamper",
+      "abc",
+      "jello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      5,
+      "text/plain",
+      "hold"
+    ],
+    [
+      "wrong-original",
+      "abd",
+      "hello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      5,
+      "text/plain",
+      "hold"
+    ],
+    [
+      "wrong-size",
+      "abc",
+      "hello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      3,
+      "text/plain",
+      "hold"
+    ],
+    [
+      "missing-original",
+      null,
+      "hello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      5,
+      "text/plain",
+      "hold"
+    ],
+    [
+      "mime-outside-subset",
+      "abc",
+      "hello",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      5,
+      "application/octet-stream",
+      "hold"
+    ]
+  ],
+  "fields": [
+    "label",
+    "original_text",
+    "served_text",
+    "ox",
+    "x",
+    "size",
+    "mime",
+    "expected"
+  ],
+  "actual_file_url": null,
+  "actual_upload": null,
+  "actual_signer": null,
+  "actual_license": null
+}
