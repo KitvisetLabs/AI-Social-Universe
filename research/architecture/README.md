@@ -1072,3 +1072,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_clock_pin_revision.py`, `pyth
 R189 clock version reference extended by actual temporary old/new/receipt files. Matching self-generated digest pairs alone always pass; different toy endpoint, unrelated purpose, reverse or absent version transition break separately declared literal receipt. Endpoint labels stand for synthetic research scope only, not a live network endpoint. No real authority, trusted time, identity, access, consent or punishment; neutral review. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), factual SHA reference, original code. M01/M11/M17; next separately pinned context and consent-scope update.
 
 Reproduce `python scripts/analyze_aisu_review_fork_clock_transition_endpoint.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_transition_endpoint.py' -v`; [fixture](./aisu_review_fork_clock_transition_endpoint_fixture.json).
+
+## AISU-R191: locally matching endpoint records can differ from independent context
+
+R190 receipt endpoint purpose check extended to actual three temporary receipt/expectation/observation byte files. Co-relabelled endpoint, context, old revision or wrong purpose can match local observation but fail independently frozen expectation; independently matched receipt plus wrong observation also holds. Synthetic endpoint/contexts only; neutral research, no live network, identity, consent, authorization or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17; next context update lineage versus replay.
+
+Reproduce `python scripts/analyze_aisu_review_fork_endpoint_context_observation.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_endpoint_context_observation.py' -v`; [fixture](./aisu_review_fork_endpoint_context_observation_fixture.json).

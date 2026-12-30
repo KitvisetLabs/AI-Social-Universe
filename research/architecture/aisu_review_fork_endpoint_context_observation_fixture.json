@@ -1,0 +1,101 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "endpoint": "toy-A",
+      "context": "case-A",
+      "revision": 2,
+      "purpose": "neutral-review",
+      "observed_endpoint": "toy-A",
+      "observed_context": "case-A",
+      "observed_revision": 2,
+      "expect": {
+        "locally_consistent": true,
+        "independent_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-relabel",
+      "endpoint": "toy-B",
+      "context": "case-A",
+      "revision": 2,
+      "purpose": "neutral-review",
+      "observed_endpoint": "toy-B",
+      "observed_context": "case-A",
+      "observed_revision": 2,
+      "expect": {
+        "locally_consistent": true,
+        "independent_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-context",
+      "endpoint": "toy-A",
+      "context": "case-B",
+      "revision": 2,
+      "purpose": "neutral-review",
+      "observed_endpoint": "toy-A",
+      "observed_context": "case-B",
+      "observed_revision": 2,
+      "expect": {
+        "locally_consistent": true,
+        "independent_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-old",
+      "endpoint": "toy-A",
+      "context": "case-A",
+      "revision": 1,
+      "purpose": "neutral-review",
+      "observed_endpoint": "toy-A",
+      "observed_context": "case-A",
+      "observed_revision": 1,
+      "expect": {
+        "locally_consistent": true,
+        "independent_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-purpose",
+      "endpoint": "toy-A",
+      "context": "case-A",
+      "revision": 2,
+      "purpose": "unrelated",
+      "observed_endpoint": "toy-A",
+      "observed_context": "case-A",
+      "observed_revision": 2,
+      "expect": {
+        "locally_consistent": true,
+        "independent_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-observation",
+      "endpoint": "toy-A",
+      "context": "case-A",
+      "revision": 2,
+      "purpose": "neutral-review",
+      "observed_endpoint": "toy-B",
+      "observed_context": "case-A",
+      "observed_revision": 2,
+      "expect": {
+        "locally_consistent": false,
+        "independent_pin": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

@@ -774,3 +774,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_clock_transition_endpoint.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_transition_endpoint.py' -v
+      - name: Check aisu review fork endpoint context observation
+        run: |
+          python scripts/analyze_aisu_review_fork_endpoint_context_observation.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_endpoint_context_observation.py' -v
