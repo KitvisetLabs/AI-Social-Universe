@@ -1156,3 +1156,9 @@ Reproduce `python scripts/analyze_aisu_review_capture_receipt_exact_pin.py`, `py
 R203 exact receipt toy now compares self-consistent local wrapper and caller-selected expectation against predeclared source A and prior receipt. Four actual temp files, six cases; replacing both candidate source and expectation B passes caller comparison while retained source A holds. Correct candidate after stale prior still fails lifecycle. All samples fixed tick1 and same captured bytes; digest matches do not prove origin. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original toy. No actual identity/authorization/trusted clock/access or deployment. M01/M11/M17 next independent source transition approval and scope; neutral hold no punishment.
 
 Reproduce `python scripts/analyze_aisu_review_capture_source_coreplacement.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_source_coreplacement.py' -v`; [fixture](./aisu_review_capture_source_coreplacement_fixture.json).
+
+## AISU-R205: same source and bytes can replay stale capture
+
+R204 provenance now tests time lifecycle with independently declared toy previous tick1→current2, epoch2/source A and exact receipt. Actual four temp files; five cases stale same-source replay, future tick, co-restored prior and epoch replacement held despite matching digest. Original toy code, NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts. No actual trusted time/identity/authorization/access/deployment or punishment. M01/M11/M17 next independent prior-state readback and review receipt lifecycle.
+
+Reproduce `python scripts/analyze_aisu_review_capture_replay_lifecycle.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_replay_lifecycle.py' -v`; [fixture](./aisu_review_capture_replay_lifecycle_fixture.json).
