@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "id": "v1-old-expect",
+      "variant": "exact",
+      "floor_variant": "exact",
+      "expected_revision": "floor-v1",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": true,
+        "floor_scope": true,
+        "floor_match": true,
+        "floor_bytes": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "v1-after-update",
+      "variant": "exact",
+      "floor_variant": "exact",
+      "expected_revision": "floor-v2",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": true,
+        "floor_scope": false,
+        "floor_match": false,
+        "floor_bytes": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "v2-with-old-pin",
+      "variant": "exact",
+      "floor_variant": "v2",
+      "expected_revision": "floor-v1",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": true,
+        "floor_scope": false,
+        "floor_match": false,
+        "floor_bytes": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "v2-matched-reference",
+      "variant": "exact",
+      "floor_variant": "v2",
+      "expected_revision": "floor-v2",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": true,
+        "floor_scope": true,
+        "floor_match": true,
+        "floor_bytes": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    }
+  ]
+}
