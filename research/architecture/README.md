@@ -1066,3 +1066,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_clock_source_pin.py`, `python
 R188 pin now two predeclared literal clock records with identical tick21 and scope but version1/2. Actual clock/expectation/version-floor files demonstrate old matching pair and stale floor hold, exact updated reference permits only toy match; all co-stale references pass toy despite same numerical age. No real clock authority, identity, signatures, consent or access; neutral only. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17 next versioned clock transition receipt and source continuity.
 
 Reproduce `python scripts/analyze_aisu_review_fork_clock_pin_revision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_pin_revision.py' -v`; [fixture](./aisu_review_fork_clock_pin_revision_fixture.json).
+
+## AISU-R190: clock transition receipt is endpoint- and purpose-bound
+
+R189 clock version reference extended by actual temporary old/new/receipt files. Matching self-generated digest pairs alone always pass; different toy endpoint, unrelated purpose, reverse or absent version transition break separately declared literal receipt. Endpoint labels stand for synthetic research scope only, not a live network endpoint. No real authority, trusted time, identity, access, consent or punishment; neutral review. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), factual SHA reference, original code. M01/M11/M17; next separately pinned context and consent-scope update.
+
+Reproduce `python scripts/analyze_aisu_review_fork_clock_transition_endpoint.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_transition_endpoint.py' -v`; [fixture](./aisu_review_fork_clock_transition_endpoint_fixture.json).

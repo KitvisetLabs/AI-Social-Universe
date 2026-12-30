@@ -1,0 +1,75 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "prior": 1,
+      "candidate": 2,
+      "endpoint": "toy-endpoint-A",
+      "purpose": "neutral-review",
+      "expect": {
+        "pair": true,
+        "endpoint_scope": true,
+        "receipt_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-endpoint",
+      "prior": 1,
+      "candidate": 2,
+      "endpoint": "toy-endpoint-B",
+      "purpose": "neutral-review",
+      "expect": {
+        "pair": true,
+        "endpoint_scope": false,
+        "receipt_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-purpose",
+      "prior": 1,
+      "candidate": 2,
+      "endpoint": "toy-endpoint-A",
+      "purpose": "unrelated",
+      "expect": {
+        "pair": true,
+        "endpoint_scope": false,
+        "receipt_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "reverse",
+      "prior": 2,
+      "candidate": 1,
+      "endpoint": "toy-endpoint-A",
+      "purpose": "neutral-review",
+      "expect": {
+        "pair": true,
+        "endpoint_scope": true,
+        "receipt_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "no-transition",
+      "prior": 1,
+      "candidate": 1,
+      "endpoint": "toy-endpoint-A",
+      "purpose": "neutral-review",
+      "expect": {
+        "pair": true,
+        "endpoint_scope": true,
+        "receipt_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
