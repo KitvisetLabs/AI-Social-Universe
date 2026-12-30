@@ -614,3 +614,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_coding_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_coding_scope.py' -v
+      - name: Check aisu loopback digest scope
+        run: |
+          python scripts/analyze_aisu_loopback_digest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_digest_scope.py' -v

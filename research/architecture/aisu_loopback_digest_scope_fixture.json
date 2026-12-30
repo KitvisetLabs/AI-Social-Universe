@@ -1,0 +1,53 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "full",
+      "variant": "full",
+      "expect": {
+        "received": 35,
+        "content_digest": true,
+        "repr_claim_match": true,
+        "full_verified": true,
+        "partial_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "partial_correct",
+      "variant": "partial",
+      "expect": {
+        "received": 5,
+        "content_digest": true,
+        "repr_claim_match": true,
+        "full_verified": false,
+        "partial_verified": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "swapped_digest",
+      "variant": "swap",
+      "expect": {
+        "received": 5,
+        "content_digest": false,
+        "repr_claim_match": false,
+        "full_verified": false,
+        "partial_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "mutated_body",
+      "variant": "mutate",
+      "expect": {
+        "received": 5,
+        "content_digest": false,
+        "repr_claim_match": true,
+        "full_verified": false,
+        "partial_verified": false,
+        "authority": false
+      }
+    }
+  ]
+}
