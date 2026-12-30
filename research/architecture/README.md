@@ -1012,3 +1012,9 @@ Reproduce `python scripts/analyze_aisu_review_update_same_revision_fork.py`, `py
 R179 identified same revision forks; here actual two temporary observation files yield symmetric conflict hold irrespective of order, incomplete hold for missing observation, consistency only for identical bytes. Neither is selected as true by arrival order. Output only toy counts/status, no raw details exported; no blame, punishment, identity, operational authority or global consensus. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts only original code. M01/M11/M17. Next scoped conflict record review and independent observer failure tests, never automatic access.
 
 Reproduce `python scripts/analyze_aisu_review_fork_neutral_hold.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_neutral_hold.py' -v`; [fixture](./aisu_review_fork_neutral_hold_fixture.json).
+
+## AISU-R181: duplicate observation counts do not establish independent scope
+
+R180 two matching file bytes were merely consistency. Actual bounded temp records with synthetic source labels and identical payload expose duplicate toy-A/A and unexpected A/C as naive consistency, but fixed declared toy-A/B expected set holds both; conflicting matching scope neutral hold. No assertion that labels are identity or administrative independence, no actual auth, consensus, enforcement or deployment; duplicate records may be normal retry rather than wrongdoing. SHA-256 NIST August 2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), factual reference, original code. M01/M11/M17; next same-owner mislabeled distinct sources and provenance ambiguity.
+
+Reproduce `python scripts/analyze_aisu_review_fork_observer_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_observer_scope.py' -v`; [fixture](./aisu_review_fork_observer_scope_fixture.json).

@@ -734,3 +734,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_neutral_hold.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_neutral_hold.py' -v
+      - name: Check aisu review fork observer scope
+        run: |
+          python scripts/analyze_aisu_review_fork_observer_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_observer_scope.py' -v

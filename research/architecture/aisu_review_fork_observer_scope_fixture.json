@@ -1,0 +1,102 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "distinct",
+      "rows": [
+        [
+          "toy-A",
+          "same"
+        ],
+        [
+          "toy-B",
+          "same"
+        ]
+      ],
+      "expect": {
+        "naive": true,
+        "observer_scope": true,
+        "status": "review-consistent",
+        "authority": false,
+        "punitive": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "rows": [
+        [
+          "toy-A",
+          "same"
+        ],
+        [
+          "toy-A",
+          "same"
+        ]
+      ],
+      "expect": {
+        "naive": true,
+        "observer_scope": false,
+        "status": "hold-observer-scope",
+        "authority": false,
+        "punitive": false
+      }
+    },
+    {
+      "id": "wrong-observer",
+      "rows": [
+        [
+          "toy-A",
+          "same"
+        ],
+        [
+          "toy-C",
+          "same"
+        ]
+      ],
+      "expect": {
+        "naive": true,
+        "observer_scope": false,
+        "status": "hold-observer-scope",
+        "authority": false,
+        "punitive": false
+      }
+    },
+    {
+      "id": "conflict",
+      "rows": [
+        [
+          "toy-A",
+          "same"
+        ],
+        [
+          "toy-B",
+          "other"
+        ]
+      ],
+      "expect": {
+        "naive": false,
+        "observer_scope": true,
+        "status": "hold-conflict",
+        "authority": false,
+        "punitive": false
+      }
+    },
+    {
+      "id": "missing",
+      "rows": [
+        [
+          "toy-A",
+          "same"
+        ],
+        null
+      ],
+      "expect": {
+        "naive": false,
+        "observer_scope": false,
+        "status": "hold-observer-scope",
+        "authority": false,
+        "punitive": false
+      }
+    }
+  ]
+}
