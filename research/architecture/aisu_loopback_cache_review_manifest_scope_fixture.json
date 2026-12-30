@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-purpose",
+      "variant": "wrong-purpose",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-source",
+      "variant": "wrong-source",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-revision",
+      "variant": "old-revision",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate-purpose",
+      "variant": "duplicate-purpose",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "different-byte-form",
+      "variant": "different-byte-form",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing-manifest",
+      "variant": "missing-manifest",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": false,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
