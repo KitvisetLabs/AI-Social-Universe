@@ -1150,3 +1150,9 @@ Reproduce `python scripts/analyze_aisu_review_sample_timestamp_provenance.py`, `
 R202 adds exact toy capture receipt pin across context, claimed tick, captured position, source, epoch and bytes; five actual temporary file cases. Local digest checks hold in all cases, but same byte captures at indices0 and2 cannot substitute index1 and source/epoch co-labels are rejected. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts; original toy, capture index is simulated not trusted system clock, producer origin or identity. No authority/permission/deployment/access/punishment. M01/M11/M17 next exact independently captured sample context and retained interval evidence.
 
 Reproduce `python scripts/analyze_aisu_review_capture_receipt_exact_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_receipt_exact_pin.py' -v`; [fixture](./aisu_review_capture_receipt_exact_pin_fixture.json).
+
+## AISU-R204: capture source co-replacement is not independent provenance
+
+R203 exact receipt toy now compares self-consistent local wrapper and caller-selected expectation against predeclared source A and prior receipt. Four actual temp files, six cases; replacing both candidate source and expectation B passes caller comparison while retained source A holds. Correct candidate after stale prior still fails lifecycle. All samples fixed tick1 and same captured bytes; digest matches do not prove origin. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original toy. No actual identity/authorization/trusted clock/access or deployment. M01/M11/M17 next independent source transition approval and scope; neutral hold no punishment.
+
+Reproduce `python scripts/analyze_aisu_review_capture_source_coreplacement.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_source_coreplacement.py' -v`; [fixture](./aisu_review_capture_source_coreplacement_fixture.json).
