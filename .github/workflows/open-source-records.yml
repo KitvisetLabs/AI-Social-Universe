@@ -762,3 +762,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_origin_transition_validity.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_validity.py' -v
+      - name: Check aisu review fork clock source pin
+        run: |
+          python scripts/analyze_aisu_review_fork_clock_source_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_source_pin.py' -v

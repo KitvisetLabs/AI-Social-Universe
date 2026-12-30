@@ -1054,3 +1054,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_review_scop
 R186 purpose-specific receipt extended with actual bounded receipt and toy clock files. Exact declared receipt bytes still hold on expiry, future tick, wrong context or stale clock; matching old clock and co-stale independent expectation passes same toy as fresh, not real time or authority. Age≤2 toy ticks inclusive only. No auth, identity, access, deployment, signature, punishment or consent. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17, next independent expected clock/context provenance and stale-review uncertainty.
 
 Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_validity.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_validity.py' -v`; [fixture](./aisu_review_fork_origin_transition_validity_fixture.json).
+
+## AISU-R188: same numeric clock age can lack source/context scope
+
+R187 numeric time validity plus independent clock expectation extended by two actual temporary byte files. Wrong source/context, comparable stale tick and semantic-equivalent pretty representation pass toy numeric age but not exact independently predeclared clock record. No actual trusted time, identity, signature, access, consent or punishment; neutral research only. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, and Bray [RFC8259 Dec2017](https://www.rfc-editor.org/rfc/rfc8259.html) JSON facts, original code. M01/M11/M17; next clock record version and fresh pin provenance.
+
+Reproduce `python scripts/analyze_aisu_review_fork_clock_source_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_source_pin.py' -v`; [fixture](./aisu_review_fork_clock_source_pin_fixture.json).
