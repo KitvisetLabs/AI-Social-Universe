@@ -742,3 +742,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_origin_dependency.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_dependency.py' -v
+      - name: Check aisu review fork origin manifest pin
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_manifest_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_manifest_pin.py' -v

@@ -1,0 +1,105 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "revision": 1,
+      "origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "observed": {
+        "A": "one",
+        "B": "two"
+      },
+      "pretty": false,
+      "expect": {
+        "caller_pair": true,
+        "semantic_pin": true,
+        "literal_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-declared",
+      "revision": 1,
+      "origins": {
+        "A": "fake1",
+        "B": "fake2"
+      },
+      "observed": {
+        "A": "fake1",
+        "B": "fake2"
+      },
+      "pretty": false,
+      "expect": {
+        "caller_pair": true,
+        "semantic_pin": false,
+        "literal_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "pretty",
+      "revision": 1,
+      "origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "observed": {
+        "A": "one",
+        "B": "two"
+      },
+      "pretty": true,
+      "expect": {
+        "caller_pair": true,
+        "semantic_pin": true,
+        "literal_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale-revision",
+      "revision": 0,
+      "origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "observed": {
+        "A": "one",
+        "B": "two"
+      },
+      "pretty": false,
+      "expect": {
+        "caller_pair": true,
+        "semantic_pin": false,
+        "literal_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "swapped",
+      "revision": 1,
+      "origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "observed": {
+        "A": "two",
+        "B": "one"
+      },
+      "pretty": false,
+      "expect": {
+        "caller_pair": false,
+        "semantic_pin": true,
+        "literal_pin": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
