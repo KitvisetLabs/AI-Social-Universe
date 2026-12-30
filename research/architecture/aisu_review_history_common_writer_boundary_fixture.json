@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "id": "valid",
+      "prior": 1,
+      "next": 2,
+      "retained": [
+        1,
+        2
+      ],
+      "writer": "independent",
+      "expect": {
+        "byte_match": true,
+        "separate_origin": true,
+        "fixed_history": true,
+        "neutral_review": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "common_valid",
+      "prior": 1,
+      "next": 2,
+      "retained": [
+        1,
+        2
+      ],
+      "writer": "common",
+      "expect": {
+        "byte_match": true,
+        "separate_origin": false,
+        "fixed_history": true,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_restore",
+      "prior": 2,
+      "next": 1,
+      "retained": [
+        2,
+        1
+      ],
+      "writer": "common",
+      "expect": {
+        "byte_match": true,
+        "separate_origin": false,
+        "fixed_history": false,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_restore_relabel",
+      "prior": 2,
+      "next": 1,
+      "retained": [
+        2,
+        1
+      ],
+      "writer": "independent",
+      "expect": {
+        "byte_match": true,
+        "separate_origin": true,
+        "fixed_history": false,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "mismatch",
+      "prior": 1,
+      "next": 2,
+      "retained": [
+        2,
+        1
+      ],
+      "writer": "independent",
+      "expect": {
+        "byte_match": false,
+        "separate_origin": true,
+        "fixed_history": true,
+        "neutral_review": false,
+        "authority": false
+      }
+    }
+  ]
+}

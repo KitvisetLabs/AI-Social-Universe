@@ -1120,3 +1120,9 @@ Reproduce `python scripts/analyze_aisu_review_clock_revision_transition.py`, `py
 R197 directional prior→candidate receipt now compared with caller-selected history and independent retained history. Five synthetic cases, four actual temporary files read; local digest pair consistent, reverse and unchanged pass co-restored caller history, while independent fixed history retains only 1→2. Caller history can mismatch valid independent transition. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original code. No real identity, trusted time, permission, deployment, access or punishment; neutral hold. M01/M11/M17 next explicit common-writer assumption and independent lifecycle scope.
 
 Reproduce `python scripts/analyze_aisu_review_clock_retained_history.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_clock_retained_history.py' -v`; [fixture](./aisu_review_clock_retained_history_fixture.json).
+
+## AISU-R199: common-writer retained history is not independent
+
+R198 history now tests independently fixed reference 1→2, declared writer domain and local matching retained bytes using four actual temporary files. Common writer can co-restore receipt and history and claim independence; fixed history detects incorrect history in fixture; labels alone cannot prove external independence. Five cases, no true identity, authority, clock, access, deployment or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original toy code. M01/M11/M17 next independently captured witness lifecycle and explicit common-domain failure.
+
+Reproduce `python scripts/analyze_aisu_review_history_common_writer_boundary.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_history_common_writer_boundary.py' -v`; [fixture](./aisu_review_history_common_writer_boundary_fixture.json).
