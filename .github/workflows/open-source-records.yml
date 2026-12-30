@@ -558,3 +558,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_receipt_exact_bytes.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_receipt_exact_bytes.py' -v
+      - name: Check aisu loopback equal body origin
+        run: |
+          python scripts/analyze_aisu_loopback_equal_body_origin.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_equal_body_origin.py' -v
