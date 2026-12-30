@@ -1,0 +1,38 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "unconditional_get",
+      "tag": null,
+      "expect": {
+        "status": 200,
+        "validator": true,
+        "bytes": 35,
+        "fresh_body": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "matching_cached_validator",
+      "tag": "\"fixture-v1\"",
+      "expect": {
+        "status": 304,
+        "validator": true,
+        "bytes": 0,
+        "fresh_body": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "nonmatching_validator",
+      "tag": "\"fixture-old\"",
+      "expect": {
+        "status": 200,
+        "validator": true,
+        "bytes": 35,
+        "fresh_body": true,
+        "authority": false
+      }
+    }
+  ]
+}
