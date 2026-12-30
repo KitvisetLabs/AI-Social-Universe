@@ -582,3 +582,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_range_overlap.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_range_overlap.py' -v
+      - name: Check aisu loopback range metadata
+        run: |
+          python scripts/analyze_aisu_loopback_range_metadata.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_metadata.py' -v
