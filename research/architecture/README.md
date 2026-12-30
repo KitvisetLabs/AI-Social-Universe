@@ -1036,3 +1036,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_origin_manifest_pin.py`, `pyt
 R183 froze a source-map reference. Actual three temporary candidate/review/revision files compare two predeclared literal source-map revisions (same A, changed B). Matching old candidate/review bytes held by v2 expectation and independent minimum; old witness also holds. If both reference and independent minimum stale, matching co-stale toy passes, no actual independence or authority. Neutral review only, no identity, access, signatures, deployment or punishment. SHA-256 reference NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), original code. M01/M11/M17 next independently reviewed update transition and source-scope loss.
 
 Reproduce `python scripts/analyze_aisu_review_fork_origin_manifest_update.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_manifest_update.py' -v`; [fixture](./aisu_review_fork_origin_manifest_update_fixture.json).
+
+## AISU-R185: source-map transition needs declared changed scope
+
+R184 source-map revision check extended by actual three files with prior/candidate/transition receipt. Matching digest pairs alone all pass; omitted/extra changed label, reverse revision transition and unchanged bytes hold under separately predeclared old→new source map and exact B delta. Toy receipt is self-generated and not signed or authoritative; no actual identity, permission, deployment, blame, or consensus. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA reference facts, original code. M01/M11/M17; next separate reviewer receipt for change consent scope and competing transitions.
+
+Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_delta.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_delta.py' -v`; [fixture](./aisu_review_fork_origin_transition_delta_fixture.json).

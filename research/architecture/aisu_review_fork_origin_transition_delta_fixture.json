@@ -1,0 +1,77 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "proper",
+      "prior": "old",
+      "candidate": "new",
+      "changed": [
+        "B"
+      ],
+      "expect": {
+        "pair": true,
+        "declared_delta": true,
+        "pinned_transition": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "omitted-change",
+      "prior": "old",
+      "candidate": "new",
+      "changed": [],
+      "expect": {
+        "pair": true,
+        "declared_delta": false,
+        "pinned_transition": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "extra-change",
+      "prior": "old",
+      "candidate": "new",
+      "changed": [
+        "A",
+        "B"
+      ],
+      "expect": {
+        "pair": true,
+        "declared_delta": false,
+        "pinned_transition": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "reversed",
+      "prior": "new",
+      "candidate": "old",
+      "changed": [
+        "B"
+      ],
+      "expect": {
+        "pair": true,
+        "declared_delta": true,
+        "pinned_transition": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same",
+      "prior": "old",
+      "candidate": "old",
+      "changed": [],
+      "expect": {
+        "pair": true,
+        "declared_delta": true,
+        "pinned_transition": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
