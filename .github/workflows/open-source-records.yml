@@ -674,3 +674,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_review_bounded_encoding.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_bounded_encoding.py' -v
+      - name: Check aisu loopback cache review frozen bytes
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_frozen_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_frozen_bytes.py' -v

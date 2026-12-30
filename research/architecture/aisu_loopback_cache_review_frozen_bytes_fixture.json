@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "reordered",
+      "variant": "reordered",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "pretty",
+      "variant": "pretty",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "padded",
+      "variant": "padded",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "modified",
+      "variant": "modified",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": false,
+        "byte_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "variant": "missing",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": false,
+        "byte_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
