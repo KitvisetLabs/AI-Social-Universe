@@ -1,0 +1,25 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "expected_host",
+      "target": "a",
+      "expect": {
+        "origin_match": true,
+        "body_match": true,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "second_host",
+      "target": "b",
+      "expect": {
+        "origin_match": false,
+        "body_match": false,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}
