@@ -718,3 +718,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_review_floor_revision.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_floor_revision.py' -v
+      - name: Check aisu loopback cache review floor update receipt
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_floor_update_receipt.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_floor_update_receipt.py' -v

@@ -1,0 +1,95 @@
+{
+  "schema": "toy-only",
+  "cases": [
+    {
+      "id": "new",
+      "candidate": 2,
+      "receipt": 2,
+      "source": "toy-observer",
+      "independent_expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair_match": true,
+        "exact_receipt": true,
+        "floor_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-rollback-pinned",
+      "candidate": 1,
+      "receipt": 1,
+      "source": "toy-observer",
+      "independent_expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair_match": true,
+        "exact_receipt": false,
+        "floor_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-rollback-stale-pin",
+      "candidate": 1,
+      "receipt": 1,
+      "source": "toy-observer",
+      "independent_expected": 1,
+      "independent_minimum": 2,
+      "expect": {
+        "pair_match": true,
+        "exact_receipt": true,
+        "floor_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-rollback-both-stale",
+      "candidate": 1,
+      "receipt": 1,
+      "source": "toy-observer",
+      "independent_expected": 1,
+      "independent_minimum": 1,
+      "expect": {
+        "pair_match": true,
+        "exact_receipt": true,
+        "floor_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-source",
+      "candidate": 2,
+      "receipt": 2,
+      "source": "unrelated",
+      "independent_expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair_match": true,
+        "exact_receipt": false,
+        "floor_match": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "mixed",
+      "candidate": 1,
+      "receipt": 2,
+      "source": "toy-observer",
+      "independent_expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair_match": false,
+        "exact_receipt": true,
+        "floor_match": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
