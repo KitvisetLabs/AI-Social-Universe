@@ -1144,3 +1144,9 @@ Reproduce `python scripts/analyze_aisu_review_witness_sampling_transient.py`, `p
 R201 toy timeline actual writes 2→1→2 and sample capture at index0/1/2; local digest receipt may claim index1 but capture elsewhere, or substitute observer/epoch. Independently fixed request scope index1/source A/epoch2 requires captured position as separate synthetic metadata, not inferred from digest. Five actual temporary file cases. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts; original code, synthetic observer metadata not trusted time or identity. No deployment/authority/permission/access/punishment. M01/M11/M17 next independently pinned capture receipt and co-relabel boundary.
 
 Reproduce `python scripts/analyze_aisu_review_sample_timestamp_provenance.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_sample_timestamp_provenance.py' -v`; [fixture](./aisu_review_sample_timestamp_provenance_fixture.json).
+
+## AISU-R203: independently pinned capture receipt catches co-relabel
+
+R202 adds exact toy capture receipt pin across context, claimed tick, captured position, source, epoch and bytes; five actual temporary file cases. Local digest checks hold in all cases, but same byte captures at indices0 and2 cannot substitute index1 and source/epoch co-labels are rejected. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts; original toy, capture index is simulated not trusted system clock, producer origin or identity. No authority/permission/deployment/access/punishment. M01/M11/M17 next exact independently captured sample context and retained interval evidence.
+
+Reproduce `python scripts/analyze_aisu_review_capture_receipt_exact_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_receipt_exact_pin.py' -v`; [fixture](./aisu_review_capture_receipt_exact_pin_fixture.json).

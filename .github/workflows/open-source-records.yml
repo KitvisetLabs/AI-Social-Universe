@@ -822,3 +822,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_sample_timestamp_provenance.py
           python -m unittest discover -s scripts -p 'test_aisu_review_sample_timestamp_provenance.py' -v
+      - name: Check aisu review capture receipt exact pin
+        run: |
+          python scripts/analyze_aisu_review_capture_receipt_exact_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_receipt_exact_pin.py' -v
