@@ -1,0 +1,29 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "immediate",
+      "delay": false,
+      "expect": {
+        "metadata": true,
+        "timeout": false,
+        "received": 5,
+        "partial_observed": true,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "held_server_body",
+      "delay": true,
+      "expect": {
+        "metadata": true,
+        "timeout": true,
+        "received": 0,
+        "partial_observed": false,
+        "requests": 1,
+        "authority": false
+      }
+    }
+  ]
+}
