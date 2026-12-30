@@ -1138,3 +1138,9 @@ Reproduce `python scripts/analyze_aisu_review_persisted_witness_lifecycle.py`, `
 R200 same-byte restore now commits explicit synthetic timeline actual temp file writes, reads at defined ticks, and compares endpoint-only vs intermediate sampling. 5 cases: A→B→A endpoint equal yet two transitions, midpoint sample detects; no midpoint sample misses; even denser finite sampling cannot prove absence between samples. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts; original local fixture only, no real independent provenance/identity/authority/permission/access/deployment or punishment. M01/M11/M17 next observer sample lifecycle and capture timestamps; no false real integrity guarantees.
 
 Reproduce `python scripts/analyze_aisu_review_witness_sampling_transient.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_witness_sampling_transient.py' -v`; [fixture](./aisu_review_witness_sampling_transient_fixture.json).
+
+## AISU-R202: sample labels and capture positions are independent conditions
+
+R201 toy timeline actual writes 2→1→2 and sample capture at index0/1/2; local digest receipt may claim index1 but capture elsewhere, or substitute observer/epoch. Independently fixed request scope index1/source A/epoch2 requires captured position as separate synthetic metadata, not inferred from digest. Five actual temporary file cases. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts; original code, synthetic observer metadata not trusted time or identity. No deployment/authority/permission/access/punishment. M01/M11/M17 next independently pinned capture receipt and co-relabel boundary.
+
+Reproduce `python scripts/analyze_aisu_review_sample_timestamp_provenance.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_sample_timestamp_provenance.py' -v`; [fixture](./aisu_review_sample_timestamp_provenance_fixture.json).

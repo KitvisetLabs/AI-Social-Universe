@@ -818,3 +818,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_witness_sampling_transient.py
           python -m unittest discover -s scripts -p 'test_aisu_review_witness_sampling_transient.py' -v
+      - name: Check aisu review sample timestamp provenance
+        run: |
+          python scripts/analyze_aisu_review_sample_timestamp_provenance.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_sample_timestamp_provenance.py' -v

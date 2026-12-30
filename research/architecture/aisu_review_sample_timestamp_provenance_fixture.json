@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "id": "actual_middle",
+      "tick": 1,
+      "source": "toy-observer-A",
+      "epoch": 2,
+      "observed": 1,
+      "expect": {
+        "local_digest": true,
+        "tick_match": true,
+        "source_epoch_match": true,
+        "capture_match": true,
+        "review_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_capture",
+      "tick": 1,
+      "source": "toy-observer-A",
+      "epoch": 2,
+      "observed": 0,
+      "expect": {
+        "local_digest": true,
+        "tick_match": true,
+        "source_epoch_match": true,
+        "capture_match": false,
+        "review_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_claim",
+      "tick": 0,
+      "source": "toy-observer-A",
+      "epoch": 2,
+      "observed": 1,
+      "expect": {
+        "local_digest": true,
+        "tick_match": false,
+        "source_epoch_match": true,
+        "capture_match": true,
+        "review_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale_epoch",
+      "tick": 1,
+      "source": "toy-observer-A",
+      "epoch": 1,
+      "observed": 1,
+      "expect": {
+        "local_digest": true,
+        "tick_match": true,
+        "source_epoch_match": false,
+        "capture_match": true,
+        "review_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_observer",
+      "tick": 1,
+      "source": "toy-observer-B",
+      "epoch": 2,
+      "observed": 1,
+      "expect": {
+        "local_digest": true,
+        "tick_match": true,
+        "source_epoch_match": false,
+        "capture_match": true,
+        "review_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
