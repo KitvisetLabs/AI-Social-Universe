@@ -1,0 +1,61 @@
+{
+  "schema": "toy-only",
+  "cases": [
+    {
+      "id": "A-consistent",
+      "successor": "A",
+      "alternate": "A",
+      "independent_tag": "A",
+      "expect": {
+        "chain": true,
+        "same_revision": true,
+        "same_bytes": true,
+        "observer_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "same-revision-fork",
+      "successor": "B",
+      "alternate": "A",
+      "independent_tag": "A",
+      "expect": {
+        "chain": true,
+        "same_revision": true,
+        "same_bytes": false,
+        "observer_pin": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "observer-followed-fork",
+      "successor": "B",
+      "alternate": "B",
+      "independent_tag": "A",
+      "expect": {
+        "chain": true,
+        "same_revision": true,
+        "same_bytes": true,
+        "observer_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-selected-fork",
+      "successor": "B",
+      "alternate": "B",
+      "independent_tag": "B",
+      "expect": {
+        "chain": true,
+        "same_revision": true,
+        "same_bytes": true,
+        "observer_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    }
+  ]
+}

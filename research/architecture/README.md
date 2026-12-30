@@ -1000,3 +1000,9 @@ Reproduce `python scripts/analyze_aisu_loopback_cache_review_floor_update_receip
 R177 showed co-stale expectations. Actual four temporary byte files (prior/current/update/observer) test predecessor and successor digest continuity, exact independent observer expectation, prior agreement, and unit revision step; self-consistent rollback and skip hold, co-stale observer AND external anchor still passes toy. Original offline fixture, not signed, no operational authority or actual identity/access. NIST August 2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA-256 facts only. M01/M11/M17; next durable observer independence/reviewed anchor update, remain neutral.
 
 Reproduce `python scripts/analyze_aisu_review_update_predecessor_anchor.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_update_predecessor_anchor.py' -v`; [fixture](./aisu_review_update_predecessor_anchor_fixture.json).
+
+## AISU-R179: same revision and predecessor can have divergent successors
+
+R178 predecessor and observer pin controls left same-revision fork ambiguity. Four actual temporary byte files test two distinct synthetic revision2 successors sharing prior revision1; both have internally valid caller-generated digest chains, but exact observer bytes and separately defined observer content distinguish branches. Co-selected fork still passes toy when all expectations follow it, no global truth or authority. No actual identity, permission, deployment, signature or consensus. NIST August 2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), original code, SHA facts only. M01/M11/M17, next neutral competing-branch review and explicit unresolved conflict record.
+
+Reproduce `python scripts/analyze_aisu_review_update_same_revision_fork.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_update_same_revision_fork.py' -v`; [fixture](./aisu_review_update_same_revision_fork_fixture.json).
