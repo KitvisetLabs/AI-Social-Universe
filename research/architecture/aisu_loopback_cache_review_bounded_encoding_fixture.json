@@ -1,0 +1,89 @@
+{
+  "limit_bytes": 256,
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "exact-limit",
+      "variant": "exact-limit",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "over-limit",
+      "variant": "over-limit",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "utf16",
+      "variant": "utf16",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "utf8-bom",
+      "variant": "utf8-bom",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "invalid-utf8",
+      "variant": "invalid-utf8",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "variant": "missing",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
