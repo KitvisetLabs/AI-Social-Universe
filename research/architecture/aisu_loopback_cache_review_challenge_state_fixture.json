@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale-state",
+      "variant": "stale-state",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "other-state",
+      "variant": "other-state",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "consumed-state",
+      "variant": "consumed-state",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing-state",
+      "variant": "missing-state",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
