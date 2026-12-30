@@ -1,0 +1,53 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "single_same",
+      "locations": [
+        "same"
+      ],
+      "expect": {
+        "fields": 1,
+        "eligible": true,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate_same",
+      "locations": [
+        "same",
+        "same"
+      ],
+      "expect": {
+        "fields": 2,
+        "eligible": false,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_then_other",
+      "locations": [
+        "same",
+        "other"
+      ],
+      "expect": {
+        "fields": 2,
+        "eligible": false,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "locations": [],
+      "expect": {
+        "fields": 0,
+        "eligible": false,
+        "followups": 0,
+        "authority": false
+      }
+    }
+  ]
+}

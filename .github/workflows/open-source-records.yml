@@ -538,3 +538,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_redirect_boundary.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_redirect_boundary.py' -v
+      - name: Check aisu loopback redirect header ambiguity
+        run: |
+          python scripts/analyze_aisu_loopback_redirect_header_ambiguity.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_redirect_header_ambiguity.py' -v
