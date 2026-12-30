@@ -654,3 +654,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_observation_bytes.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_bytes.py' -v
+      - name: Check aisu loopback cache observation common writer
+        run: |
+          python scripts/analyze_aisu_loopback_cache_observation_common_writer.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_common_writer.py' -v

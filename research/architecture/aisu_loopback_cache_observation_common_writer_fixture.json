@@ -1,0 +1,41 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "exact",
+      "artifact": "receiver-observation-v1",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "producer_digest_match": true,
+        "fixed_digest_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "rewritten",
+      "artifact": "receiver-observation-v2",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "producer_digest_match": true,
+        "fixed_digest_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "extra",
+      "artifact": "receiver-observation-v1 ",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "producer_digest_match": true,
+        "fixed_digest_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
