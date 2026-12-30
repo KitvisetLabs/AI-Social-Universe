@@ -1,0 +1,53 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "exact",
+      "artifact": "receiver-observation-v1",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "labels_match": true,
+        "artifact_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "changed",
+      "artifact": "receiver-observation-v2",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "labels_match": true,
+        "artifact_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "whitespace",
+      "artifact": "receiver-observation-v1 ",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "labels_match": true,
+        "artifact_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "absent",
+      "artifact": null,
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "labels_match": true,
+        "artifact_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

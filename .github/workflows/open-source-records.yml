@@ -650,3 +650,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_uncertainty_provenance.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_uncertainty_provenance.py' -v
+      - name: Check aisu loopback cache observation bytes
+        run: |
+          python scripts/analyze_aisu_loopback_cache_observation_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_bytes.py' -v
