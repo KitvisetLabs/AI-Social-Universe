@@ -1,0 +1,69 @@
+{
+  "actual_authority": null,
+  "cases": [
+    {
+      "id": "below",
+      "age": [
+        "8"
+      ],
+      "expect": {
+        "same_bytes": true,
+        "reported_age": 8,
+        "fixture_fresh": true,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "boundary",
+      "age": [
+        "10"
+      ],
+      "expect": {
+        "same_bytes": true,
+        "reported_age": 10,
+        "fixture_fresh": false,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "above",
+      "age": [
+        "11"
+      ],
+      "expect": {
+        "same_bytes": true,
+        "reported_age": 11,
+        "fixture_fresh": false,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "absent",
+      "age": [],
+      "expect": {
+        "same_bytes": true,
+        "reported_age": null,
+        "fixture_fresh": false,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "age": [
+        "8",
+        "8"
+      ],
+      "expect": {
+        "same_bytes": true,
+        "reported_age": null,
+        "fixture_fresh": false,
+        "origin_verified": false,
+        "authority": false
+      }
+    }
+  ]
+}
