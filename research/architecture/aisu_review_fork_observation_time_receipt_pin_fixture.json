@@ -1,0 +1,80 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "receipt_tick": 21,
+      "observed_tick": 21,
+      "review_tick": 22,
+      "independent_review_tick": 22,
+      "expect": {
+        "pair": true,
+        "independent_pin": true,
+        "age": 1,
+        "window": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "delayed",
+      "receipt_tick": 21,
+      "observed_tick": 21,
+      "review_tick": 24,
+      "independent_review_tick": 24,
+      "expect": {
+        "pair": true,
+        "independent_pin": true,
+        "age": 3,
+        "window": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-relabel-time",
+      "receipt_tick": 23,
+      "observed_tick": 23,
+      "review_tick": 24,
+      "independent_review_tick": 24,
+      "expect": {
+        "pair": true,
+        "independent_pin": false,
+        "age": 1,
+        "window": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-observation",
+      "receipt_tick": 21,
+      "observed_tick": 22,
+      "review_tick": 22,
+      "independent_review_tick": 22,
+      "expect": {
+        "pair": false,
+        "independent_pin": true,
+        "age": 0,
+        "window": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale-clock",
+      "receipt_tick": 21,
+      "observed_tick": 21,
+      "review_tick": 22,
+      "independent_review_tick": 24,
+      "expect": {
+        "pair": true,
+        "independent_pin": true,
+        "age": 1,
+        "window": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

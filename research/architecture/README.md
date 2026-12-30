@@ -1078,3 +1078,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_clock_transition_endpoint.py`
 R190 receipt endpoint purpose check extended to actual three temporary receipt/expectation/observation byte files. Co-relabelled endpoint, context, old revision or wrong purpose can match local observation but fail independently frozen expectation; independently matched receipt plus wrong observation also holds. Synthetic endpoint/contexts only; neutral research, no live network, identity, consent, authorization or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17; next context update lineage versus replay.
 
 Reproduce `python scripts/analyze_aisu_review_fork_endpoint_context_observation.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_endpoint_context_observation.py' -v`; [fixture](./aisu_review_fork_endpoint_context_observation_fixture.json).
+
+## AISU-R192: observation time binds receipt independently of local clock
+
+R191 context/endpoint scope now actual temporary receipt/observation/review-clock byte files. Exact matching observation tick21 with independent clock window passes only neutral toy; delayed review, co-relabelled observed time, mismatched observation, stale clock held. No real authority, trusted time, signature, consent, identity, access or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17 next observation timing version and independent producer scope.
+
+Reproduce `python scripts/analyze_aisu_review_fork_observation_time_receipt_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_time_receipt_pin.py' -v`; [fixture](./aisu_review_fork_observation_time_receipt_pin_fixture.json).
