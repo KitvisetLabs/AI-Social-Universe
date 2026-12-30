@@ -566,3 +566,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_equal_body_route.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_equal_body_route.py' -v
+      - name: Check aisu loopback method scope
+        run: |
+          python scripts/analyze_aisu_loopback_method_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_method_scope.py' -v
