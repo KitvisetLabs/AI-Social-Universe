@@ -834,3 +834,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_capture_replay_lifecycle.py
           python -m unittest discover -s scripts -p 'test_aisu_review_capture_replay_lifecycle.py' -v
+      - name: Check aisu review capture epoch rollover
+        run: |
+          python scripts/analyze_aisu_review_capture_epoch_rollover.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_rollover.py' -v

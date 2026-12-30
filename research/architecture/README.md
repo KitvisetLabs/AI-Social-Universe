@@ -1162,3 +1162,9 @@ Reproduce `python scripts/analyze_aisu_review_capture_source_coreplacement.py`, 
 R204 provenance now tests time lifecycle with independently declared toy previous tick1→current2, epoch2/source A and exact receipt. Actual four temp files; five cases stale same-source replay, future tick, co-restored prior and epoch replacement held despite matching digest. Original toy code, NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts. No actual trusted time/identity/authorization/access/deployment or punishment. M01/M11/M17 next independent prior-state readback and review receipt lifecycle.
 
 Reproduce `python scripts/analyze_aisu_review_capture_replay_lifecycle.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_replay_lifecycle.py' -v`; [fixture](./aisu_review_capture_replay_lifecycle_fixture.json).
+
+## AISU-R206: rollover needs independent epoch and tick scope
+
+R205 previous tick ordering extended to synthetic rollover epoch2/tick9→epoch3/tick0. Actual 3 files, six cases; local digest consistent regardless reverse, stale epoch, skipped tick or same tick from different epoch. Exact independent toy transition pin admits rollover without treating lower tick as inherently stale; no trusted clock, no actual authority/access/identity/deployment/punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original toy code. M01/M11/M17 next independently declared epoch transition and source scope.
+
+Reproduce `python scripts/analyze_aisu_review_capture_epoch_rollover.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_rollover.py' -v`; [fixture](./aisu_review_capture_epoch_rollover_fixture.json).

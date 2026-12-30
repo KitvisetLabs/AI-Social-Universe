@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "id": "rollover",
+      "pe": 2,
+      "pt": 9,
+      "ce": 3,
+      "ct": 0,
+      "expect": {
+        "local_pair": true,
+        "same_numeric_tick": false,
+        "exact_transition": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "reverse",
+      "pe": 3,
+      "pt": 0,
+      "ce": 2,
+      "ct": 9,
+      "expect": {
+        "local_pair": true,
+        "same_numeric_tick": false,
+        "exact_transition": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale_epoch",
+      "pe": 2,
+      "pt": 9,
+      "ce": 2,
+      "ct": 0,
+      "expect": {
+        "local_pair": true,
+        "same_numeric_tick": false,
+        "exact_transition": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "skip_tick",
+      "pe": 2,
+      "pt": 9,
+      "ce": 3,
+      "ct": 1,
+      "expect": {
+        "local_pair": true,
+        "same_numeric_tick": false,
+        "exact_transition": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_tick_new_epoch",
+      "pe": 2,
+      "pt": 0,
+      "ce": 3,
+      "ct": 0,
+      "expect": {
+        "local_pair": true,
+        "same_numeric_tick": true,
+        "exact_transition": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_tick_old_epoch",
+      "pe": 2,
+      "pt": 0,
+      "ce": 2,
+      "ct": 0,
+      "expect": {
+        "local_pair": true,
+        "same_numeric_tick": true,
+        "exact_transition": false,
+        "authority": false
+      }
+    }
+  ]
+}
