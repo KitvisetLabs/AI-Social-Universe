@@ -698,3 +698,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_review_state_reread.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_state_reread.py' -v
+      - name: Check aisu loopback cache review restore witness
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_restore_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_restore_witness.py' -v
