@@ -562,3 +562,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_equal_body_origin.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_equal_body_origin.py' -v
+      - name: Check aisu loopback equal body route
+        run: |
+          python scripts/analyze_aisu_loopback_equal_body_route.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_equal_body_route.py' -v

@@ -1,0 +1,38 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "exact",
+      "route": "/synthetic-public?scope=review",
+      "expect": {
+        "origin": true,
+        "bytes": true,
+        "route_match": true,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_path",
+      "route": "/other?scope=review",
+      "expect": {
+        "origin": true,
+        "bytes": true,
+        "route_match": false,
+        "observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_query",
+      "route": "/synthetic-public?scope=other",
+      "expect": {
+        "origin": true,
+        "bytes": true,
+        "route_match": false,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}
