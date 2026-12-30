@@ -598,3 +598,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_range_read_timeout.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_range_read_timeout.py' -v
+      - name: Check aisu loopback unsatisfied range
+        run: |
+          python scripts/analyze_aisu_loopback_unsatisfied_range.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_unsatisfied_range.py' -v
