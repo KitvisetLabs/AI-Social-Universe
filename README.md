@@ -95,3 +95,6 @@ See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
 - [AISU-R01 offline Nostr preflight fixture — implemented, tested subset](docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md).
+
+## Cross-disciplinary research direction (2026-12-30)
+- [Owner-directed research, primary sources, open AI watch and handoff](docs/CROSS_DISCIPLINARY_DIRECTIONS_2026-12-30.md) — parallel research agenda; evidence categories and qualified review remain independent.
