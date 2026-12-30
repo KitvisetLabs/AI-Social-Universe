@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "consistent",
+      "variant": "consistent",
+      "expect": {
+        "covered": 35,
+        "overlap_match": true,
+        "version_match": true,
+        "synthetic_consistency": true,
+        "fresh_full_get": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "conflicting_overlap_same_tag",
+      "variant": "conflict",
+      "expect": {
+        "covered": 35,
+        "overlap_match": false,
+        "version_match": true,
+        "synthetic_consistency": false,
+        "fresh_full_get": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "changed_tag_same_bytes",
+      "variant": "version",
+      "expect": {
+        "covered": 35,
+        "overlap_match": true,
+        "version_match": false,
+        "synthetic_consistency": false,
+        "fresh_full_get": false,
+        "authority": false
+      }
+    }
+  ]
+}

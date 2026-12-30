@@ -578,3 +578,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_partial_representation.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_partial_representation.py' -v
+      - name: Check aisu loopback range overlap
+        run: |
+          python scripts/analyze_aisu_loopback_range_overlap.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_overlap.py' -v
