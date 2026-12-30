@@ -1006,3 +1006,9 @@ Reproduce `python scripts/analyze_aisu_review_update_predecessor_anchor.py`, `py
 R178 predecessor and observer pin controls left same-revision fork ambiguity. Four actual temporary byte files test two distinct synthetic revision2 successors sharing prior revision1; both have internally valid caller-generated digest chains, but exact observer bytes and separately defined observer content distinguish branches. Co-selected fork still passes toy when all expectations follow it, no global truth or authority. No actual identity, permission, deployment, signature or consensus. NIST August 2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), original code, SHA facts only. M01/M11/M17, next neutral competing-branch review and explicit unresolved conflict record.
 
 Reproduce `python scripts/analyze_aisu_review_update_same_revision_fork.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_update_same_revision_fork.py' -v`; [fixture](./aisu_review_update_same_revision_fork_fixture.json).
+
+## AISU-R180: unresolved branch evidence has order-independent neutral hold
+
+R179 identified same revision forks; here actual two temporary observation files yield symmetric conflict hold irrespective of order, incomplete hold for missing observation, consistency only for identical bytes. Neither is selected as true by arrival order. Output only toy counts/status, no raw details exported; no blame, punishment, identity, operational authority or global consensus. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts only original code. M01/M11/M17. Next scoped conflict record review and independent observer failure tests, never automatic access.
+
+Reproduce `python scripts/analyze_aisu_review_fork_neutral_hold.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_neutral_hold.py' -v`; [fixture](./aisu_review_fork_neutral_hold_fixture.json).

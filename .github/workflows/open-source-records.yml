@@ -730,3 +730,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_update_same_revision_fork.py
           python -m unittest discover -s scripts -p 'test_aisu_review_update_same_revision_fork.py' -v
+      - name: Check aisu review fork neutral hold
+        run: |
+          python scripts/analyze_aisu_review_fork_neutral_hold.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_neutral_hold.py' -v

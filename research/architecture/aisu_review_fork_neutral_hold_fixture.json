@@ -1,0 +1,80 @@
+{
+  "schema": "toy-only",
+  "cases": [
+    {
+      "id": "matching",
+      "observations": [
+        "A",
+        "A"
+      ],
+      "expect": {
+        "observed": 2,
+        "distinct": 1,
+        "status": "review-consistent",
+        "authority": false,
+        "punitive": false,
+        "details_exported": false
+      }
+    },
+    {
+      "id": "fork-ab",
+      "observations": [
+        "A",
+        "B"
+      ],
+      "expect": {
+        "observed": 2,
+        "distinct": 2,
+        "status": "hold-conflict",
+        "authority": false,
+        "punitive": false,
+        "details_exported": false
+      }
+    },
+    {
+      "id": "fork-ba",
+      "observations": [
+        "B",
+        "A"
+      ],
+      "expect": {
+        "observed": 2,
+        "distinct": 2,
+        "status": "hold-conflict",
+        "authority": false,
+        "punitive": false,
+        "details_exported": false
+      }
+    },
+    {
+      "id": "missing",
+      "observations": [
+        "A",
+        null
+      ],
+      "expect": {
+        "observed": 1,
+        "distinct": 1,
+        "status": "hold-incomplete",
+        "authority": false,
+        "punitive": false,
+        "details_exported": false
+      }
+    },
+    {
+      "id": "none",
+      "observations": [
+        null,
+        null
+      ],
+      "expect": {
+        "observed": 0,
+        "distinct": 0,
+        "status": "hold-incomplete",
+        "authority": false,
+        "punitive": false,
+        "details_exported": false
+      }
+    }
+  ]
+}
