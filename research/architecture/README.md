@@ -1174,3 +1174,9 @@ Reproduce `python scripts/analyze_aisu_review_capture_epoch_rollover.py`, `pytho
 R206 fixed toy rollover 2/9→3/0 now binds independent source transition A→B. Five synthetic cases write and reread three actual temporary JSON files; locally co-selected source C or old A, stale epoch or complete stale prior all match their local receipt but fail the separately fixed transition. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA256 primitive, original implementation. Not identity authentication, trusted timestamp, access, deployment or punishment. M01/M11/M17 next independently retained transition evidence and membership revocation lifecycle.
 
 Reproduce `python scripts/analyze_aisu_review_capture_epoch_source_transition.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_source_transition.py' -v`; [fixture](./aisu_review_capture_epoch_source_transition_fixture.json).
+
+## AISU-R208: membership revision and receipt lifecycle must agree
+
+R207 source A→B transition extended with immutable-in-fixture membership revision 2→3 and receipt r3 for B; actual 3 temp-file captures, five cases. A locally self-consistent stale revision, source revoked, receipt reused, or cross-receipt remains held. Independent expected pin in the toy, not trusted registry or signature. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest primitive; original source. M01/M11/M17 next independent membership witness and receipt version rollback. No real auth/access/deployment or punishment.
+
+Reproduce `python scripts/analyze_aisu_review_membership_receipt_lifecycle.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_membership_receipt_lifecycle.py' -v`; [fixture](./aisu_review_membership_receipt_lifecycle_fixture.json).
