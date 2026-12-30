@@ -586,3 +586,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_range_metadata.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_range_metadata.py' -v
+      - name: Check aisu loopback duplicate range
+        run: |
+          python scripts/analyze_aisu_loopback_duplicate_range.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_duplicate_range.py' -v

@@ -1,0 +1,43 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "singleton",
+      "headers": [
+        "bytes 0-4/35"
+      ],
+      "expect": {
+        "header_count": 1,
+        "read_calls": 1,
+        "partial_observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate_identical",
+      "headers": [
+        "bytes 0-4/35",
+        "bytes 0-4/35"
+      ],
+      "expect": {
+        "header_count": 2,
+        "read_calls": 0,
+        "partial_observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate_conflicting",
+      "headers": [
+        "bytes 0-4/35",
+        "bytes 1-5/35"
+      ],
+      "expect": {
+        "header_count": 2,
+        "read_calls": 0,
+        "partial_observed": false,
+        "authority": false
+      }
+    }
+  ]
+}
