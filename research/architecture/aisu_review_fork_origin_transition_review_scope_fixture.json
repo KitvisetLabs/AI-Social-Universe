@@ -1,0 +1,79 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "scope": [
+        "B"
+      ],
+      "purpose": "neutral-research",
+      "decision": "review",
+      "expect": {
+        "pair": true,
+        "scope": true,
+        "reference": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "extra-scope",
+      "scope": [
+        "A",
+        "B"
+      ],
+      "purpose": "neutral-research",
+      "decision": "review",
+      "expect": {
+        "pair": true,
+        "scope": false,
+        "reference": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-purpose",
+      "scope": [
+        "B"
+      ],
+      "purpose": "unrelated",
+      "decision": "review",
+      "expect": {
+        "pair": true,
+        "scope": false,
+        "reference": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "hold",
+      "scope": [
+        "B"
+      ],
+      "purpose": "neutral-research",
+      "decision": "hold",
+      "expect": {
+        "pair": true,
+        "scope": true,
+        "reference": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing-scope",
+      "scope": [],
+      "purpose": "neutral-research",
+      "decision": "review",
+      "expect": {
+        "pair": true,
+        "scope": false,
+        "reference": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

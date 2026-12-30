@@ -754,3 +754,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_origin_transition_delta.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_delta.py' -v
+      - name: Check aisu review fork origin transition review scope
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_transition_review_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_review_scope.py' -v

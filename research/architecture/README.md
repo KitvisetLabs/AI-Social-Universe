@@ -1042,3 +1042,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_origin_manifest_update.py`, `
 R184 source-map revision check extended by actual three files with prior/candidate/transition receipt. Matching digest pairs alone all pass; omitted/extra changed label, reverse revision transition and unchanged bytes hold under separately predeclared old→new source map and exact B delta. Toy receipt is self-generated and not signed or authoritative; no actual identity, permission, deployment, blame, or consensus. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA reference facts, original code. M01/M11/M17; next separate reviewer receipt for change consent scope and competing transitions.
 
 Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_delta.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_delta.py' -v`; [fixture](./aisu_review_fork_origin_transition_delta_fixture.json).
+
+## AISU-R186: transition review receipt is purpose-specific
+
+R185 exact B-map change remains a toy technical gate. Actual temporary prior/candidate/review files bind pair digests, changed scope B, neutral-research purpose and literal review decision to separately predefined receipt; extra/missing scope, unrelated purpose and hold decision deny toy match despite same transition bytes. A review fixture is not human consent, signature, actual identity/access or authority; neutral nonpunitive. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) original code SHA facts. M01/M11/M17 next stale reviewer context/competing receipt.
+
+Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_review_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_review_scope.py' -v`; [fixture](./aisu_review_fork_origin_transition_review_scope_fixture.json).
