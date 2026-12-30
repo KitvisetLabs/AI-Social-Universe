@@ -1168,3 +1168,9 @@ Reproduce `python scripts/analyze_aisu_review_capture_replay_lifecycle.py`, `pyt
 R205 previous tick ordering extended to synthetic rollover epoch2/tick9→epoch3/tick0. Actual 3 files, six cases; local digest consistent regardless reverse, stale epoch, skipped tick or same tick from different epoch. Exact independent toy transition pin admits rollover without treating lower tick as inherently stale; no trusted clock, no actual authority/access/identity/deployment/punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original toy code. M01/M11/M17 next independently declared epoch transition and source scope.
 
 Reproduce `python scripts/analyze_aisu_review_capture_epoch_rollover.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_rollover.py' -v`; [fixture](./aisu_review_capture_epoch_rollover_fixture.json).
+
+## AISU-R207: epoch rollover cannot substitute undeclared source membership
+
+R206 fixed toy rollover 2/9→3/0 now binds independent source transition A→B. Five synthetic cases write and reread three actual temporary JSON files; locally co-selected source C or old A, stale epoch or complete stale prior all match their local receipt but fail the separately fixed transition. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA256 primitive, original implementation. Not identity authentication, trusted timestamp, access, deployment or punishment. M01/M11/M17 next independently retained transition evidence and membership revocation lifecycle.
+
+Reproduce `python scripts/analyze_aisu_review_capture_epoch_source_transition.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_source_transition.py' -v`; [fixture](./aisu_review_capture_epoch_source_transition_fixture.json).

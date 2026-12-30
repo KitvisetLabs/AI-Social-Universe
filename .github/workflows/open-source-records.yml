@@ -838,3 +838,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_capture_epoch_rollover.py
           python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_rollover.py' -v
+      - name: Check aisu review capture epoch source transition
+        run: |
+          python scripts/analyze_aisu_review_capture_epoch_source_transition.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_source_transition.py' -v
