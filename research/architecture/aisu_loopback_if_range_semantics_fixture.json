@@ -1,0 +1,29 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "matching_version",
+      "tag": "\"fixture-v1\"",
+      "expect": {
+        "status": 206,
+        "bytes": 5,
+        "partial_scope": true,
+        "full_bytes": false,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale_version",
+      "tag": "\"fixture-old\"",
+      "expect": {
+        "status": 200,
+        "bytes": 35,
+        "partial_scope": false,
+        "full_bytes": true,
+        "requests": 1,
+        "authority": false
+      }
+    }
+  ]
+}
