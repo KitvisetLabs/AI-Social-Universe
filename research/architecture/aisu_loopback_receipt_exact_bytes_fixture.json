@@ -1,0 +1,45 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "exact",
+      "mode": "exact",
+      "expect": {
+        "metadata": true,
+        "reads": 1,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "reordered",
+      "mode": "reordered",
+      "expect": {
+        "metadata": true,
+        "reads": 1,
+        "observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_length_modified",
+      "mode": "changed",
+      "expect": {
+        "metadata": true,
+        "reads": 1,
+        "observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "invalid_utf8",
+      "mode": "invalid_utf8",
+      "expect": {
+        "metadata": true,
+        "reads": 1,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}
