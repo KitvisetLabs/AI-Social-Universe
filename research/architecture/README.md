@@ -1126,3 +1126,9 @@ Reproduce `python scripts/analyze_aisu_review_clock_retained_history.py`, `pytho
 R198 history now tests independently fixed reference 1→2, declared writer domain and local matching retained bytes using four actual temporary files. Common writer can co-restore receipt and history and claim independence; fixed history detects incorrect history in fixture; labels alone cannot prove external independence. Five cases, no true identity, authority, clock, access, deployment or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original toy code. M01/M11/M17 next independently captured witness lifecycle and explicit common-domain failure.
 
 Reproduce `python scripts/analyze_aisu_review_history_common_writer_boundary.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_history_common_writer_boundary.py' -v`; [fixture](./aisu_review_history_common_writer_boundary_fixture.json).
+
+## AISU-R200: witness persistence and common restoration boundary
+
+R199 now writes original observation and separately persisted toy witness before candidate mutation; local receipt regenerated after mutation. Actual file snapshots before/after, four files; stale candidate fails unchanged witness, co-restored witness+candidate can match but differs original fixed snapshot. Five cases include same-bytes restore not proof of no intervening write. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original fixture only; same process controls all files, independent trust is modeled assumption. No actual authority/identity/deployment/access/punishment. M01/M11/M17 next independent witness lifecycle marker and transient mutation negative.
+
+Reproduce `python scripts/analyze_aisu_review_persisted_witness_lifecycle.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_persisted_witness_lifecycle.py' -v`; [fixture](./aisu_review_persisted_witness_lifecycle_fixture.json).

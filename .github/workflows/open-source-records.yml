@@ -810,3 +810,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_history_common_writer_boundary.py
           python -m unittest discover -s scripts -p 'test_aisu_review_history_common_writer_boundary.py' -v
+      - name: Check aisu review persisted witness lifecycle
+        run: |
+          python scripts/analyze_aisu_review_persisted_witness_lifecycle.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_persisted_witness_lifecycle.py' -v
