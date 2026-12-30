@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "id": "valid",
+      "source": "toy-clock-A",
+      "rev": 2,
+      "tick": 23,
+      "expect": {
+        "review_local": true,
+        "tick_in_window": true,
+        "clock_scope": true,
+        "match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale_revision",
+      "source": "toy-clock-A",
+      "rev": 1,
+      "tick": 23,
+      "expect": {
+        "review_local": true,
+        "tick_in_window": true,
+        "clock_scope": false,
+        "match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "different_source",
+      "source": "toy-clock-B",
+      "rev": 2,
+      "tick": 23,
+      "expect": {
+        "review_local": true,
+        "tick_in_window": true,
+        "clock_scope": false,
+        "match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "expired",
+      "source": "toy-clock-A",
+      "rev": 2,
+      "tick": 25,
+      "expect": {
+        "review_local": true,
+        "tick_in_window": false,
+        "clock_scope": true,
+        "match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future_start",
+      "source": "toy-clock-A",
+      "rev": 2,
+      "tick": 21,
+      "expect": {
+        "review_local": true,
+        "tick_in_window": false,
+        "clock_scope": true,
+        "match": false,
+        "authority": false
+      }
+    }
+  ]
+}

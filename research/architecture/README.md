@@ -1102,3 +1102,9 @@ Reproduce `python scripts/analyze_aisu_observation_producer_transition_receipt.p
 R194 transition bytes match across cases; an independently declared review window and reviewer label now test expiration, extended expiry, and reviewer substitution. Actual four temp evidence files read; digest consistency alone holds all cases, but review pin and inclusive tick interval admit only valid 22–24 review. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts; original toy code, no real authority/identity/permission/signature/clock/deployment. M01/M11/M17 next independently bound clock revision; common writer still untrusted; neutral hold, no punishment.
 
 Reproduce `python scripts/analyze_aisu_transition_review_window.py`, `python -m unittest discover -s scripts -p 'test_aisu_transition_review_window.py' -v`; [fixture](./aisu_transition_review_window_fixture.json).
+
+## AISU-R196: same in-window tick is not clock provenance
+
+R195 independent review window now requires independently declared clock source/revision. Four actual synthetic file reads; all locally self-consistent, same tick23 can come from stale revision or substituted source and is held. Time range 22–24 still enforced. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts; original local fixture, no clock authenticity, actual identity, authority, deployment, access or punishment. M01/M11/M17 next independently pinned witness origin and revision transition; co-writer still outside trust assumption.
+
+Reproduce `python scripts/analyze_aisu_transition_review_clock_provenance.py`, `python -m unittest discover -s scripts -p 'test_aisu_transition_review_clock_provenance.py' -v`; [fixture](./aisu_transition_review_clock_provenance_fixture.json).
