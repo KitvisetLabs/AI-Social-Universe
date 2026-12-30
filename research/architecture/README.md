@@ -1018,3 +1018,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_neutral_hold.py`, `python -m 
 R180 two matching file bytes were merely consistency. Actual bounded temp records with synthetic source labels and identical payload expose duplicate toy-A/A and unexpected A/C as naive consistency, but fixed declared toy-A/B expected set holds both; conflicting matching scope neutral hold. No assertion that labels are identity or administrative independence, no actual auth, consensus, enforcement or deployment; duplicate records may be normal retry rather than wrongdoing. SHA-256 NIST August 2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), factual reference, original code. M01/M11/M17; next same-owner mislabeled distinct sources and provenance ambiguity.
 
 Reproduce `python scripts/analyze_aisu_review_fork_observer_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_observer_scope.py' -v`; [fixture](./aisu_review_fork_observer_scope_fixture.json).
+
+## AISU-R182: different labels can share declared observation origin
+
+R181 distinct labels are not independent observers. Actual bounded temporary files test fixed label-to-origin mapping and distinct declared origins: shared origin, shared expected origin and swapped mapping hold despite identical payload, while co-declared fabricated distinct origins still pass toy declaration checks. No verification of real identity or independent administration, no access, permission, deployment, signature, blame or consensus; neutral review only. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts, original code. M01/M11/M17; next evidence for source dependency scope and conflicting declarations.
+
+Reproduce `python scripts/analyze_aisu_review_fork_origin_dependency.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_dependency.py' -v`; [fixture](./aisu_review_fork_origin_dependency_fixture.json).
