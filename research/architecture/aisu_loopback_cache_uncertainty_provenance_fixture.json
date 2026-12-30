@@ -1,0 +1,53 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "independent",
+      "observer": "receiver_fixture",
+      "source": "separate_fixture",
+      "expect": {
+        "same_bytes": true,
+        "upper_age": 9,
+        "scope_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "common_writer",
+      "observer": "producer_fixture",
+      "source": "producer_fixture",
+      "expect": {
+        "same_bytes": true,
+        "upper_age": 9,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "observer": "receiver_fixture",
+      "source": null,
+      "expect": {
+        "same_bytes": true,
+        "upper_age": 9,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_scope",
+      "observer": "receiver_fixture",
+      "source": "other_fixture",
+      "expect": {
+        "same_bytes": true,
+        "upper_age": 9,
+        "scope_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
