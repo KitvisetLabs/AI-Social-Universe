@@ -662,3 +662,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_observation_revision.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_revision.py' -v
+      - name: Check aisu loopback cache review binding
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_binding.py' -v
