@@ -1114,3 +1114,9 @@ Reproduce `python scripts/analyze_aisu_transition_review_clock_provenance.py`, `
 R196 now distinguishes direction of clock revision transition from matching current in-window tick. Three actual temporary prior/candidate/receipt files read; same tick23 and self-consistent digest pair across cases. Fixed old revision1→new2 and source A pin holds reverse, unchanged and substitute origin. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts; original synthetic scope only. No actual trust/clock authority/identity/access/deployment or punishment. M01/M11/M17 next independently retained observation receipt and co-restored expectation counterexample.
 
 Reproduce `python scripts/analyze_aisu_review_clock_revision_transition.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_clock_revision_transition.py' -v`; [fixture](./aisu_review_clock_revision_transition_fixture.json).
+
+## AISU-R198: co-restored history does not establish review continuity
+
+R197 directional prior→candidate receipt now compared with caller-selected history and independent retained history. Five synthetic cases, four actual temporary files read; local digest pair consistent, reverse and unchanged pass co-restored caller history, while independent fixed history retains only 1→2. Caller history can mismatch valid independent transition. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original code. No real identity, trusted time, permission, deployment, access or punishment; neutral hold. M01/M11/M17 next explicit common-writer assumption and independent lifecycle scope.
+
+Reproduce `python scripts/analyze_aisu_review_clock_retained_history.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_clock_retained_history.py' -v`; [fixture](./aisu_review_clock_retained_history_fixture.json).

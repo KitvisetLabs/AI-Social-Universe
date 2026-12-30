@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "id": "advance",
+      "prior": 1,
+      "next": 2,
+      "hprior": 1,
+      "hnext": 2,
+      "expect": {
+        "local": true,
+        "caller_history_match": true,
+        "retained_history_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_restored_reverse",
+      "prior": 2,
+      "next": 1,
+      "hprior": 2,
+      "hnext": 1,
+      "expect": {
+        "local": true,
+        "caller_history_match": true,
+        "retained_history_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_restored_unchanged",
+      "prior": 1,
+      "next": 1,
+      "hprior": 1,
+      "hnext": 1,
+      "expect": {
+        "local": true,
+        "caller_history_match": true,
+        "retained_history_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "mismatched_caller_history",
+      "prior": 1,
+      "next": 2,
+      "hprior": 2,
+      "hnext": 1,
+      "expect": {
+        "local": true,
+        "caller_history_match": false,
+        "retained_history_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "independent_stale",
+      "prior": 2,
+      "next": 3,
+      "hprior": 2,
+      "hnext": 3,
+      "expect": {
+        "local": true,
+        "caller_history_match": true,
+        "retained_history_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

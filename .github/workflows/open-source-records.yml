@@ -802,3 +802,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_clock_revision_transition.py
           python -m unittest discover -s scripts -p 'test_aisu_review_clock_revision_transition.py' -v
+      - name: Check aisu review clock retained history
+        run: |
+          python scripts/analyze_aisu_review_clock_retained_history.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_clock_retained_history.py' -v
