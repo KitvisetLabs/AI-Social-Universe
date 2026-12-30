@@ -1,0 +1,38 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "complete_partial",
+      "variant": "exact",
+      "expect": {
+        "metadata": true,
+        "received": 5,
+        "truncated": false,
+        "partial_observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "truncated_partial",
+      "variant": "short",
+      "expect": {
+        "metadata": true,
+        "received": 3,
+        "truncated": true,
+        "partial_observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_equal_length",
+      "variant": "changed",
+      "expect": {
+        "metadata": true,
+        "received": 5,
+        "truncated": false,
+        "partial_observed": false,
+        "authority": false
+      }
+    }
+  ]
+}

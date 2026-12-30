@@ -590,3 +590,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_duplicate_range.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_duplicate_range.py' -v
+      - name: Check aisu loopback range truncation
+        run: |
+          python scripts/analyze_aisu_loopback_range_truncation.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_truncation.py' -v
