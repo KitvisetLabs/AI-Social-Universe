@@ -534,3 +534,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_host_namespace.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_host_namespace.py' -v
+      - name: Check aisu loopback redirect boundary
+        run: |
+          python scripts/analyze_aisu_loopback_redirect_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_redirect_boundary.py' -v

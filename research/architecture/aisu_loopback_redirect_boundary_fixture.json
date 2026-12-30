@@ -1,0 +1,27 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "same_origin",
+      "redirect": "same",
+      "expect": {
+        "status": 302,
+        "origin_match": true,
+        "eligible_local_observation": true,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "other_origin",
+      "redirect": "other",
+      "expect": {
+        "status": 302,
+        "origin_match": false,
+        "eligible_local_observation": false,
+        "followups": 0,
+        "authority": false
+      }
+    }
+  ]
+}
