@@ -1060,3 +1060,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_validity.py
 R187 numeric time validity plus independent clock expectation extended by two actual temporary byte files. Wrong source/context, comparable stale tick and semantic-equivalent pretty representation pass toy numeric age but not exact independently predeclared clock record. No actual trusted time, identity, signature, access, consent or punishment; neutral research only. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, and Bray [RFC8259 Dec2017](https://www.rfc-editor.org/rfc/rfc8259.html) JSON facts, original code. M01/M11/M17; next clock record version and fresh pin provenance.
 
 Reproduce `python scripts/analyze_aisu_review_fork_clock_source_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_source_pin.py' -v`; [fixture](./aisu_review_fork_clock_source_pin_fixture.json).
+
+## AISU-R189: clock version can change independently of tick
+
+R188 pin now two predeclared literal clock records with identical tick21 and scope but version1/2. Actual clock/expectation/version-floor files demonstrate old matching pair and stale floor hold, exact updated reference permits only toy match; all co-stale references pass toy despite same numerical age. No real clock authority, identity, signatures, consent or access; neutral only. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17 next versioned clock transition receipt and source continuity.
+
+Reproduce `python scripts/analyze_aisu_review_fork_clock_pin_revision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_pin_revision.py' -v`; [fixture](./aisu_review_fork_clock_pin_revision_fixture.json).

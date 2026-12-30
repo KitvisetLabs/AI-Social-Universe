@@ -1,0 +1,101 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "fresh",
+      "candidate": 2,
+      "expectation": 2,
+      "floor": 2,
+      "independent_expected": 2,
+      "independent_floor": 2,
+      "expect": {
+        "toy_age": 1,
+        "pair": true,
+        "version": true,
+        "expectation_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-pair",
+      "candidate": 1,
+      "expectation": 1,
+      "floor": 1,
+      "independent_expected": 2,
+      "independent_floor": 2,
+      "expect": {
+        "toy_age": 1,
+        "pair": true,
+        "version": false,
+        "expectation_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-expectation-only",
+      "candidate": 1,
+      "expectation": 1,
+      "floor": 1,
+      "independent_expected": 1,
+      "independent_floor": 2,
+      "expect": {
+        "toy_age": 1,
+        "pair": true,
+        "version": false,
+        "expectation_pin": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "clock-floor-stale",
+      "candidate": 2,
+      "expectation": 2,
+      "floor": 1,
+      "independent_expected": 2,
+      "independent_floor": 2,
+      "expect": {
+        "toy_age": 1,
+        "pair": true,
+        "version": false,
+        "expectation_pin": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "mixed",
+      "candidate": 1,
+      "expectation": 2,
+      "floor": 2,
+      "independent_expected": 2,
+      "independent_floor": 2,
+      "expect": {
+        "toy_age": 1,
+        "pair": false,
+        "version": false,
+        "expectation_pin": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "all-stale",
+      "candidate": 1,
+      "expectation": 1,
+      "floor": 1,
+      "independent_expected": 1,
+      "independent_floor": 1,
+      "expect": {
+        "toy_age": 1,
+        "pair": true,
+        "version": true,
+        "expectation_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    }
+  ]
+}

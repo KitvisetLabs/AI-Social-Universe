@@ -766,3 +766,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_clock_source_pin.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_source_pin.py' -v
+      - name: Check aisu review fork clock pin revision
+        run: |
+          python scripts/analyze_aisu_review_fork_clock_pin_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_pin_revision.py' -v
