@@ -1096,3 +1096,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_observation_producer_revision
 R193 producer scope now independently predeclared exact old→new source/context transition using actual prior/candidate/receipt temp files. Matching self-generated local digests and tick21 all cases, reverse/unchanged/wrong context rejected by fixed transition pin. No live producer identity or trust, authorization, signature, consent, deployment, access or punishment; neutral review. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts original code. M01/M11/M17 next independent update review expiry and source continuity.
 
 Reproduce `python scripts/analyze_aisu_observation_producer_transition_receipt.py`, `python -m unittest discover -s scripts -p 'test_aisu_observation_producer_transition_receipt.py' -v`; [fixture](./aisu_observation_producer_transition_receipt_fixture.json).
+
+## AISU-R195: transition receipt freshness needs independent review scope
+
+R194 transition bytes match across cases; an independently declared review window and reviewer label now test expiration, extended expiry, and reviewer substitution. Actual four temp evidence files read; digest consistency alone holds all cases, but review pin and inclusive tick interval admit only valid 22–24 review. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts; original toy code, no real authority/identity/permission/signature/clock/deployment. M01/M11/M17 next independently bound clock revision; common writer still untrusted; neutral hold, no punishment.
+
+Reproduce `python scripts/analyze_aisu_transition_review_window.py`, `python -m unittest discover -s scripts -p 'test_aisu_transition_review_window.py' -v`; [fixture](./aisu_transition_review_window_fixture.json).

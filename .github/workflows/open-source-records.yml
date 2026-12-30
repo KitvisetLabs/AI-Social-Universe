@@ -790,3 +790,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_observation_producer_transition_receipt.py
           python -m unittest discover -s scripts -p 'test_aisu_observation_producer_transition_receipt.py' -v
+      - name: Check aisu transition review window
+        run: |
+          python scripts/analyze_aisu_transition_review_window.py
+          python -m unittest discover -s scripts -p 'test_aisu_transition_review_window.py' -v
