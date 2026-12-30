@@ -1048,3 +1048,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_delta.py`, 
 R185 exact B-map change remains a toy technical gate. Actual temporary prior/candidate/review files bind pair digests, changed scope B, neutral-research purpose and literal review decision to separately predefined receipt; extra/missing scope, unrelated purpose and hold decision deny toy match despite same transition bytes. A review fixture is not human consent, signature, actual identity/access or authority; neutral nonpunitive. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) original code SHA facts. M01/M11/M17 next stale reviewer context/competing receipt.
 
 Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_review_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_review_scope.py' -v`; [fixture](./aisu_review_fork_origin_transition_review_scope_fixture.json).
+
+## AISU-R187: transition receipt validity depends on independently scoped time
+
+R186 purpose-specific receipt extended with actual bounded receipt and toy clock files. Exact declared receipt bytes still hold on expiry, future tick, wrong context or stale clock; matching old clock and co-stale independent expectation passes same toy as fresh, not real time or authority. Age≤2 toy ticks inclusive only. No auth, identity, access, deployment, signature, punishment or consent. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17, next independent expected clock/context provenance and stale-review uncertainty.
+
+Reproduce `python scripts/analyze_aisu_review_fork_origin_transition_validity.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_validity.py' -v`; [fixture](./aisu_review_fork_origin_transition_validity_fixture.json).
