@@ -1,0 +1,27 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "identity_expected",
+      "coding": "identity",
+      "expect": {
+        "raw_equal": true,
+        "decoded_equal": true,
+        "scope_match": true,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "gzip_same_decoded",
+      "coding": "gzip",
+      "expect": {
+        "raw_equal": false,
+        "decoded_equal": true,
+        "scope_match": false,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}
