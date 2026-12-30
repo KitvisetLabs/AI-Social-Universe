@@ -1,0 +1,70 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "valid",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "date": 0,
+      "expect": {
+        "bytes_match": true,
+        "computed_age": 9,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "reverse_transit",
+      "request": 3,
+      "response": 1,
+      "now": 1,
+      "date": 0,
+      "expect": {
+        "bytes_match": true,
+        "computed_age": null,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "reverse_residency",
+      "request": 0,
+      "response": 2,
+      "now": 1,
+      "date": 0,
+      "expect": {
+        "bytes_match": true,
+        "computed_age": null,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "boolean_clock",
+      "request": false,
+      "response": 1,
+      "now": 1,
+      "date": 0,
+      "expect": {
+        "bytes_match": true,
+        "computed_age": null,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future_origin",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "date": 2,
+      "expect": {
+        "bytes_match": true,
+        "computed_age": null,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
