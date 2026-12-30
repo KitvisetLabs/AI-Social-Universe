@@ -786,3 +786,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_observation_producer_revision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_producer_revision.py' -v
+      - name: Check aisu observation producer transition receipt
+        run: |
+          python scripts/analyze_aisu_observation_producer_transition_receipt.py
+          python -m unittest discover -s scripts -p 'test_aisu_observation_producer_transition_receipt.py' -v

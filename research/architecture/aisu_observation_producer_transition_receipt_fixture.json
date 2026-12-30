@@ -1,0 +1,57 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "prior": 1,
+      "candidate": 2,
+      "context": "A",
+      "expect": {
+        "local_pair": true,
+        "independent_transition": true,
+        "same_tick": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "reverse",
+      "prior": 2,
+      "candidate": 1,
+      "context": "A",
+      "expect": {
+        "local_pair": true,
+        "independent_transition": false,
+        "same_tick": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "unchanged",
+      "prior": 1,
+      "candidate": 1,
+      "context": "A",
+      "expect": {
+        "local_pair": true,
+        "independent_transition": false,
+        "same_tick": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "context",
+      "prior": 1,
+      "candidate": 2,
+      "context": "B",
+      "expect": {
+        "local_pair": true,
+        "independent_transition": false,
+        "same_tick": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
