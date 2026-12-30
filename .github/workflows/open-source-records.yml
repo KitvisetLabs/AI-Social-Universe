@@ -634,3 +634,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_cache_age_boundary.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_age_boundary.py' -v
+      - name: Check aisu loopback cache corrected age
+        run: |
+          python scripts/analyze_aisu_loopback_cache_corrected_age.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_corrected_age.py' -v
