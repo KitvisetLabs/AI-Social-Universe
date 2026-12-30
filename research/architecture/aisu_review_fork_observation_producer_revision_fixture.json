@@ -1,0 +1,120 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "receipt": [
+        "toy-producer-A",
+        2,
+        21
+      ],
+      "observation": [
+        "toy-producer-A",
+        2,
+        21
+      ],
+      "review_tick": 22,
+      "independent_clock": 22,
+      "expect": {
+        "pair": true,
+        "producer_pin": true,
+        "age": 1,
+        "time_scope": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-source",
+      "receipt": [
+        "toy-producer-B",
+        2,
+        21
+      ],
+      "observation": [
+        "toy-producer-B",
+        2,
+        21
+      ],
+      "review_tick": 22,
+      "independent_clock": 22,
+      "expect": {
+        "pair": true,
+        "producer_pin": false,
+        "age": 1,
+        "time_scope": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-version",
+      "receipt": [
+        "toy-producer-A",
+        1,
+        21
+      ],
+      "observation": [
+        "toy-producer-A",
+        1,
+        21
+      ],
+      "review_tick": 22,
+      "independent_clock": 22,
+      "expect": {
+        "pair": true,
+        "producer_pin": false,
+        "age": 1,
+        "time_scope": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "different-observation",
+      "receipt": [
+        "toy-producer-A",
+        2,
+        21
+      ],
+      "observation": [
+        "toy-producer-B",
+        2,
+        21
+      ],
+      "review_tick": 22,
+      "independent_clock": 22,
+      "expect": {
+        "pair": false,
+        "producer_pin": true,
+        "age": 1,
+        "time_scope": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale-clock",
+      "receipt": [
+        "toy-producer-A",
+        2,
+        21
+      ],
+      "observation": [
+        "toy-producer-A",
+        2,
+        21
+      ],
+      "review_tick": 22,
+      "independent_clock": 24,
+      "expect": {
+        "pair": true,
+        "producer_pin": true,
+        "age": 1,
+        "time_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

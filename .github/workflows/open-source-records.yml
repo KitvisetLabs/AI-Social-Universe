@@ -782,3 +782,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_fork_observation_time_receipt_pin.py
           python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_time_receipt_pin.py' -v
+      - name: Check aisu review fork observation producer revision
+        run: |
+          python scripts/analyze_aisu_review_fork_observation_producer_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_producer_revision.py' -v

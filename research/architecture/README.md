@@ -1084,3 +1084,9 @@ Reproduce `python scripts/analyze_aisu_review_fork_endpoint_context_observation.
 R191 context/endpoint scope now actual temporary receipt/observation/review-clock byte files. Exact matching observation tick21 with independent clock window passes only neutral toy; delayed review, co-relabelled observed time, mismatched observation, stale clock held. No real authority, trusted time, signature, consent, identity, access or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17 next observation timing version and independent producer scope.
 
 Reproduce `python scripts/analyze_aisu_review_fork_observation_time_receipt_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_time_receipt_pin.py' -v`; [fixture](./aisu_review_fork_observation_time_receipt_pin_fixture.json).
+
+## AISU-R193: observation producer revision cannot be inferred from matching tick
+
+R192 observation time pin extended with producer and revision using actual three temporary files. Matching co-relabelled producer or stale revision, same tick21 and age1, hold by frozen producer/context/revision/timing bytes; mismatched observation and stale review clock hold. Toy producer labels not authenticated identities, no actual trust, authority, consent, deployment, access or punishment. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4), SHA facts, original code. M01/M11/M17 next separate producer update and provenance review.
+
+Reproduce `python scripts/analyze_aisu_review_fork_observation_producer_revision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_producer_revision.py' -v`; [fixture](./aisu_review_fork_observation_producer_revision_fixture.json).
