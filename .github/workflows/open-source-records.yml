@@ -622,3 +622,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_digest_common_writer.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_digest_common_writer.py' -v
+      - name: Check aisu loopback content location scope
+        run: |
+          python scripts/analyze_aisu_loopback_content_location_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_content_location_scope.py' -v
