@@ -626,3 +626,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_loopback_content_location_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_loopback_content_location_scope.py' -v
+      - name: Check aisu loopback revision time scope
+        run: |
+          python scripts/analyze_aisu_loopback_revision_time_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_revision_time_scope.py' -v
