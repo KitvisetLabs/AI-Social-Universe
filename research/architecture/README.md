@@ -1108,3 +1108,9 @@ Reproduce `python scripts/analyze_aisu_transition_review_window.py`, `python -m 
 R195 independent review window now requires independently declared clock source/revision. Four actual synthetic file reads; all locally self-consistent, same tick23 can come from stale revision or substituted source and is held. Time range 22–24 still enforced. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts; original local fixture, no clock authenticity, actual identity, authority, deployment, access or punishment. M01/M11/M17 next independently pinned witness origin and revision transition; co-writer still outside trust assumption.
 
 Reproduce `python scripts/analyze_aisu_transition_review_clock_provenance.py`, `python -m unittest discover -s scripts -p 'test_aisu_transition_review_clock_provenance.py' -v`; [fixture](./aisu_transition_review_clock_provenance_fixture.json).
+
+## AISU-R197: independently pinned clock transition direction
+
+R196 now distinguishes direction of clock revision transition from matching current in-window tick. Three actual temporary prior/candidate/receipt files read; same tick23 and self-consistent digest pair across cases. Fixed old revision1→new2 and source A pin holds reverse, unchanged and substitute origin. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts; original synthetic scope only. No actual trust/clock authority/identity/access/deployment or punishment. M01/M11/M17 next independently retained observation receipt and co-restored expectation counterexample.
+
+Reproduce `python scripts/analyze_aisu_review_clock_revision_transition.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_clock_revision_transition.py' -v`; [fixture](./aisu_review_clock_revision_transition_fixture.json).

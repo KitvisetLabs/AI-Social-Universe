@@ -798,3 +798,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_transition_review_clock_provenance.py
           python -m unittest discover -s scripts -p 'test_aisu_transition_review_clock_provenance.py' -v
+      - name: Check aisu review clock revision transition
+        run: |
+          python scripts/analyze_aisu_review_clock_revision_transition.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_clock_revision_transition.py' -v

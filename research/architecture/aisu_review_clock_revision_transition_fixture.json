@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "advance",
+      "prior": 1,
+      "next": 2,
+      "source": "A",
+      "expect": {
+        "local": true,
+        "same_tick": true,
+        "transition_pin": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "reverse",
+      "prior": 2,
+      "next": 1,
+      "source": "A",
+      "expect": {
+        "local": true,
+        "same_tick": true,
+        "transition_pin": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "unchanged",
+      "prior": 2,
+      "next": 2,
+      "source": "A",
+      "expect": {
+        "local": true,
+        "same_tick": true,
+        "transition_pin": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "substitute",
+      "prior": 1,
+      "next": 2,
+      "source": "B",
+      "expect": {
+        "local": true,
+        "same_tick": true,
+        "transition_pin": false,
+        "authority": false
+      }
+    }
+  ]
+}
