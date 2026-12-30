@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "expected_language",
+      "request_lang": "th",
+      "response_lang": "th",
+      "expect": {
+        "same_bytes": true,
+        "language_match": true,
+        "vary_match": true,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "other_language_same_bytes",
+      "request_lang": "en",
+      "response_lang": "en",
+      "expect": {
+        "same_bytes": true,
+        "language_match": false,
+        "vary_match": true,
+        "observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing_language_same_bytes",
+      "request_lang": "th",
+      "response_lang": null,
+      "expect": {
+        "same_bytes": true,
+        "language_match": false,
+        "vary_match": true,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}
