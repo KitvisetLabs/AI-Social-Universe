@@ -814,3 +814,7 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_persisted_witness_lifecycle.py
           python -m unittest discover -s scripts -p 'test_aisu_review_persisted_witness_lifecycle.py' -v
+      - name: Check aisu review witness sampling transient
+        run: |
+          python scripts/analyze_aisu_review_witness_sampling_transient.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_witness_sampling_transient.py' -v

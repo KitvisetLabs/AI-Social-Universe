@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "id": "stable",
+      "sequence": [
+        2,
+        2,
+        2
+      ],
+      "samples": [
+        0,
+        2
+      ],
+      "expect": {
+        "endpoint_match": true,
+        "sample_match": true,
+        "actual_changes": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "transient_missed",
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "samples": [
+        0,
+        2
+      ],
+      "expect": {
+        "endpoint_match": true,
+        "sample_match": true,
+        "actual_changes": 2,
+        "authority": false
+      }
+    },
+    {
+      "id": "transient_observed",
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "samples": [
+        0,
+        1,
+        2
+      ],
+      "expect": {
+        "endpoint_match": true,
+        "sample_match": false,
+        "actual_changes": 2,
+        "authority": false
+      }
+    },
+    {
+      "id": "persistent_change",
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "samples": [
+        0,
+        2
+      ],
+      "expect": {
+        "endpoint_match": false,
+        "sample_match": false,
+        "actual_changes": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "between_dense_samples",
+      "sequence": [
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "samples": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "expect": {
+        "endpoint_match": true,
+        "sample_match": true,
+        "actual_changes": 2,
+        "authority": false
+      }
+    }
+  ]
+}

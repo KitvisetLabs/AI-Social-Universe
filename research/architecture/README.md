@@ -1132,3 +1132,9 @@ Reproduce `python scripts/analyze_aisu_review_history_common_writer_boundary.py`
 R199 now writes original observation and separately persisted toy witness before candidate mutation; local receipt regenerated after mutation. Actual file snapshots before/after, four files; stale candidate fails unchanged witness, co-restored witness+candidate can match but differs original fixed snapshot. Five cases include same-bytes restore not proof of no intervening write. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest facts, original fixture only; same process controls all files, independent trust is modeled assumption. No actual authority/identity/deployment/access/punishment. M01/M11/M17 next independent witness lifecycle marker and transient mutation negative.
 
 Reproduce `python scripts/analyze_aisu_review_persisted_witness_lifecycle.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_persisted_witness_lifecycle.py' -v`; [fixture](./aisu_review_persisted_witness_lifecycle_fixture.json).
+
+## AISU-R201: endpoint sampling misses transient writes
+
+R200 same-byte restore now commits explicit synthetic timeline actual temp file writes, reads at defined ticks, and compares endpoint-only vs intermediate sampling. 5 cases: A→B→A endpoint equal yet two transitions, midpoint sample detects; no midpoint sample misses; even denser finite sampling cannot prove absence between samples. NIST Aug2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) SHA facts; original local fixture only, no real independent provenance/identity/authority/permission/access/deployment or punishment. M01/M11/M17 next observer sample lifecycle and capture timestamps; no false real integrity guarantees.
+
+Reproduce `python scripts/analyze_aisu_review_witness_sampling_transient.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_witness_sampling_transient.py' -v`; [fixture](./aisu_review_witness_sampling_transient_fixture.json).
