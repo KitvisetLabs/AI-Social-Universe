@@ -1,0 +1,95 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "fresh",
+      "candidate": 2,
+      "review": 2,
+      "witness": 2,
+      "expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "current_scope": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-pair",
+      "candidate": 1,
+      "review": 1,
+      "witness": 1,
+      "expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair": true,
+        "review_pin": false,
+        "current_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-review-pin",
+      "candidate": 1,
+      "review": 1,
+      "witness": 1,
+      "expected": 1,
+      "independent_minimum": 2,
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "current_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-witness",
+      "candidate": 2,
+      "review": 2,
+      "witness": 1,
+      "expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "current_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-stale",
+      "candidate": 1,
+      "review": 1,
+      "witness": 1,
+      "expected": 1,
+      "independent_minimum": 1,
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "current_scope": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "mixed",
+      "candidate": 1,
+      "review": 2,
+      "witness": 2,
+      "expected": 2,
+      "independent_minimum": 2,
+      "expect": {
+        "pair": false,
+        "review_pin": true,
+        "current_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}
