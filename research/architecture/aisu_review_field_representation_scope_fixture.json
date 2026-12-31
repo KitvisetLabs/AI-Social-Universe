@@ -1,0 +1,85 @@
+{
+  "round": "AISU-R232",
+  "scope": "synthetic field comparison only",
+  "cases": [
+    {
+      "id": "exact",
+      "label_mode": "raw",
+      "payload_mode": "semantic",
+      "candidate": {
+        "label": "x",
+        "payload": "{\"a\":1,\"b\":2}"
+      },
+      "witness": {
+        "label": "x",
+        "payload": "{\"a\":1,\"b\":2}"
+      }
+    },
+    {
+      "id": "allowed_payload_reorder",
+      "label_mode": "raw",
+      "payload_mode": "semantic",
+      "candidate": {
+        "label": "x",
+        "payload": "{\"b\":2,\"a\":1}"
+      },
+      "witness": {
+        "label": "x",
+        "payload": "{\"a\":1,\"b\":2}"
+      }
+    },
+    {
+      "id": "co_label_mode_downgrade",
+      "label_mode": "folded",
+      "payload_mode": "semantic",
+      "candidate": {
+        "label": "X",
+        "payload": "{\"a\":1,\"b\":2}"
+      },
+      "witness": {
+        "label": "X",
+        "payload": "{\"a\":1,\"b\":2}"
+      }
+    },
+    {
+      "id": "wrong_label",
+      "label_mode": "raw",
+      "payload_mode": "semantic",
+      "candidate": {
+        "label": "X",
+        "payload": "{\"a\":1,\"b\":2}"
+      },
+      "witness": {
+        "label": "X",
+        "payload": "{\"a\":1,\"b\":2}"
+      }
+    },
+    {
+      "id": "payload_duplicate",
+      "label_mode": "raw",
+      "payload_mode": "semantic",
+      "candidate": {
+        "label": "x",
+        "payload": "{\"a\":0,\"a\":1,\"b\":2}"
+      },
+      "witness": {
+        "label": "x",
+        "payload": "{\"a\":0,\"a\":1,\"b\":2}"
+      }
+    },
+    {
+      "id": "missing_payload",
+      "label_mode": "raw",
+      "payload_mode": "semantic",
+      "candidate": {
+        "label": "x",
+        "payload": null
+      },
+      "witness": {
+        "label": "x",
+        "payload": "{\"a\":1,\"b\":2}"
+      }
+    }
+  ],
+  "actual_authority": null
+}

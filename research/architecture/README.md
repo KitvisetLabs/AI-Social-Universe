@@ -1320,3 +1320,9 @@ Reproduce `python scripts/analyze_aisu_review_raw_json_scope.py`, `python -m uni
 ต่อจาก [R230](https://github.com/KitvisetLabs/AI-Social-Universe/commit/5412b2418119803059da4268cf0a22a1440945b7) 6 กรณีสังเคราะห์: ผ่านนิยามผู้ส่ง3/6 แต่ตรงนิยามอิสระ2/6; สลับลำดับคีย์ผ่าน semantic ที่ประกาศไว้ล่วงหน้า แต่งาน raw ไม่อนุญาตเปลี่ยนโหมดเป็น semantic แม้ทั้งคู่สอดคล้อง; คีย์ซ้ำและเอกสารขาดไม่ผ่าน. ไม่มีสิทธิ ตัวตน อำนาจ การอนุญาตหรือใช้งานจริง. M01/M11/M17 ต่อไปแยก mode per field กับทั้ง document. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_declared_representation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_declared_representation_scope.py' -v`; [fixture](./aisu_review_declared_representation_scope_fixture.json).
+
+## AISU-R232: ขอบเขตการเปรียบเทียบแต่ละฟิลด์ไม่เหมือนกัน
+
+ต่อจาก [R231](https://github.com/KitvisetLabs/AI-Social-Universe/commit/d55cf10fbc70812ccde37d5cac98b7e82f1a46b1) 6 กรณีสังเคราะห์: label ต้องคงตัวพิมพ์ตรง ส่วน JSON payload เปรียบความหมายโดยปฏิเสธคีย์ซ้ำตามขอบเขตที่ประกาศแยก. payload ตรง4/6 เกณฑ์ผู้ส่ง3/6 และอิสระ2/6. เปลี่ยน label เป็นโหมดไม่แยกตัวพิมพ์พร้อมกันแม้ payload ถูกไม่ผ่าน; คีย์ซ้ำและขาด payload ไม่ผ่าน. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจหรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจนโยบายต่อฟิลด์ที่ขาด. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_field_representation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_field_representation_scope.py' -v`; [fixture](./aisu_review_field_representation_scope_fixture.json).
