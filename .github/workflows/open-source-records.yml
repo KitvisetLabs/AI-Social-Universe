@@ -1236,3 +1236,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_hash_serialization_declaration.py
           python -m unittest discover -s scripts -p 'test_aisu_review_hash_serialization_declaration.py' -v
+
+      - name: Check aisu review hash declaration schema exact
+        run: |
+          python scripts/analyze_aisu_review_hash_declaration_schema_exact.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_hash_declaration_schema_exact.py' -v

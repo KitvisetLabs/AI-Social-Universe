@@ -1652,3 +1652,9 @@ Reproduce `python scripts/analyze_aisu_review_segment_envelope_digest_scope.py`,
 6 กรณีสังเคราะห์จาก R280 exact workflow prefixes. Self claim5/6, algorithm exact4/6, serialization exact3/6, actual independent digest2/6, strict1/6. SHA256 alias คืน digest เดียวแต่ declaration ไม่ตรง; SHA512, pretty/insertion serialization และ stale claim ไม่รับรอง context. ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_hash_serialization_declaration.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_hash_serialization_declaration.py' -v`; [fixture](./aisu_review_hash_serialization_declaration_fixture.json).
+
+## AISU-R287: closed hash declaration schema ไม่รับ alias หรือ field เพิ่มเอง
+
+8 กรณี synthetic expected algorithm sha256, serialization compact-sorted-utf8, version int1. Loose defaults/case projection8/8, unique exact keys4/8, required typed values4/8, strict map2/8, ordered exact1/8. Duplicate, case key/value, unknown trusted field, missing/string version ไม่ใช่ declaration เดิม. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_hash_declaration_schema_exact.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_hash_declaration_schema_exact.py' -v`; [fixture](./aisu_review_hash_declaration_schema_exact_fixture.json).

@@ -1,0 +1,169 @@
+{
+  "scope": "Synthetic closed hash declaration schema, exact policy not authority",
+  "expected": [
+    [
+      "algorithm",
+      "sha256"
+    ],
+    [
+      "serialization",
+      "compact-sorted-utf8"
+    ],
+    [
+      "version",
+      1
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "pairs": [
+        [
+          "algorithm",
+          "sha256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "version",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "pairs": [
+        [
+          "algorithm",
+          "sha512"
+        ],
+        [
+          "algorithm",
+          "sha256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "version",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "case-key",
+      "pairs": [
+        [
+          "Algorithm",
+          "sha256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "version",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "case-value",
+      "pairs": [
+        [
+          "algorithm",
+          "SHA256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "version",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "unknown-field",
+      "pairs": [
+        [
+          "algorithm",
+          "sha256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "version",
+          1
+        ],
+        [
+          "trusted",
+          true
+        ]
+      ]
+    },
+    {
+      "id": "missing-version",
+      "pairs": [
+        [
+          "algorithm",
+          "sha256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ]
+      ]
+    },
+    {
+      "id": "text-version",
+      "pairs": [
+        [
+          "algorithm",
+          "sha256"
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "version",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "pairs": [
+        [
+          "version",
+          1
+        ],
+        [
+          "serialization",
+          "compact-sorted-utf8"
+        ],
+        [
+          "algorithm",
+          "sha256"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "loose_default_projection": 8,
+    "unique_exact_keys": 4,
+    "exact_required_values": 4,
+    "strict_map": 2,
+    "strict_order": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
