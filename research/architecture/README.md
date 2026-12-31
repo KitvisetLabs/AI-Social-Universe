@@ -1448,3 +1448,9 @@ Reproduce `python scripts/analyze_aisu_review_key_value_normalization_scope.py`,
 ต่อจาก R251, 6 กรณีสังเคราะห์เก็บคู่ key/value ดิบก่อนสร้าง dictionary: raw collision1/6, NFC2/6, NFKC4/6; NFKC set ตรง canonical5/6 แต่ strict exact key gate1/6. สองกรณี fullwidth collision สลับลำดับยังต้อง hold; การใช้ dictionary หลัง normalize อาจทับค่า X หรือ A ตามลำดับ. ไม่มีตัวตน สิทธิ อำนาจ หรือ deployment จริง. ต่อไปตรวจการเก็บ witness แยกจาก projection. PR3 unmerged; M01/M11/M17; A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_field_key_normalization_collision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_field_key_normalization_collision.py' -v`; [fixture](./aisu_review_field_key_normalization_collision_fixture.json).
+
+## AISU-R253: อิสระของ raw ordered witness ต่อ normalized projection
+
+ต่อจาก R252 เก็บ witness คู่ดิบตามลำดับแยกจาก candidate และ projection. 6 กรณีสังเคราะห์ projection หลัง NFKC key/NFC value ตรง5/6 แต่ raw ordered witness ตรง1/6, exact unique key-set4/6, gate รวม1/6. การสลับลำดับ alias ที่เข้ากันได้ ชน key แล้วทับค่า และรูป accent แยกอาจให้ projection เดียวกันโดยไม่เท่ากับ witness อิสระ. เปรียบเทียบเอกสารเท่านั้น ไม่มี identity/authorization/permission/deployment จริง. M01/M11/M17; PR3 unmerged, A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_projection_witness_preservation.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_projection_witness_preservation.py' -v`; [fixture](./aisu_review_projection_witness_preservation_fixture.json).

@@ -1,0 +1,110 @@
+{
+  "scope": "Synthetic documentary projection only; independent witness pinned explicitly, never computed from candidate",
+  "witness": [
+    [
+      "label",
+      "Café"
+    ],
+    [
+      "note",
+      "B"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "pairs": [
+        [
+          "label",
+          "Café"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "reorder",
+      "pairs": [
+        [
+          "note",
+          "B"
+        ],
+        [
+          "label",
+          "Café"
+        ]
+      ]
+    },
+    {
+      "id": "alias",
+      "pairs": [
+        [
+          "ｌａｂｅｌ",
+          "Café"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "overwrite",
+      "pairs": [
+        [
+          "label",
+          "X"
+        ],
+        [
+          "ｌａｂｅｌ",
+          "Café"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "decomposed",
+      "pairs": [
+        [
+          "label",
+          "Café"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "changed",
+      "pairs": [
+        [
+          "label",
+          "Z"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    }
+  ],
+  "projection_expected": {
+    "label": "Café",
+    "note": "B"
+  },
+  "expected": {
+    "normalized_projection": 5,
+    "raw_ordered_witness": 1,
+    "exact_key_set": 4,
+    "exact_gate": 1
+  },
+  "actual_identity": null,
+  "actual_permission": null,
+  "actual_deployment": null
+}

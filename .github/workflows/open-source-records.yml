@@ -1066,3 +1066,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_field_key_normalization_collision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_field_key_normalization_collision.py' -v
+
+      - name: Check aisu review projection witness preservation
+        run: |
+          python scripts/analyze_aisu_review_projection_witness_preservation.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_projection_witness_preservation.py' -v
