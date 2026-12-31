@@ -1,0 +1,56 @@
+{
+  "scope": "Synthetic document labels and types; no real authority",
+  "expected_context": {
+    "document": "42",
+    "revision": 1,
+    "purpose": "review-note"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "document": "42",
+      "revision": 1,
+      "purpose": "review-note"
+    },
+    {
+      "id": "numeric-document",
+      "document": 42,
+      "revision": 1,
+      "purpose": "review-note"
+    },
+    {
+      "id": "compatibility-document",
+      "document": "４２",
+      "revision": 1,
+      "purpose": "review-note"
+    },
+    {
+      "id": "boolean-revision",
+      "document": "42",
+      "revision": true,
+      "purpose": "review-note"
+    },
+    {
+      "id": "text-revision",
+      "document": "42",
+      "revision": "1",
+      "purpose": "review-note"
+    },
+    {
+      "id": "case-purpose",
+      "document": "42",
+      "revision": 1,
+      "purpose": "REVIEW-NOTE"
+    }
+  ],
+  "expected_counts": {
+    "loose_all": 6,
+    "strict_document": 4,
+    "strict_revision": 4,
+    "strict_purpose": 5,
+    "strict_all": 1
+  },
+  "actual_authority": null,
+  "actual_permission": null,
+  "actual_deployment": null
+}

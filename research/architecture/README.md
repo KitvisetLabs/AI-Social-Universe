@@ -1466,3 +1466,9 @@ Reproduce `python scripts/analyze_aisu_review_independent_digest_witness.py`, `p
 6 กรณีสังเคราะห์ยึด Git blob R253 อิสระ 18a92e16a02433e3a15cab1b41c2de27d7e173f8: digest ตรง5/6 แต่ document ID ตรง4/6, revision4/6, purpose5/6; รวมครบ1/6. ไบต์เดียวกันแต่คนละเอกสาร รุ่น หรือวัตถุประสงค์ไม่เท่ากับ context อิสระ. ไม่ใช่สิทธิจริง ตัวตนจริง ลายเซ็น หรือการใช้งานจริง. M01/M11/M17 PR3 unmerged; A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_digest_document_context.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_digest_document_context.py' -v`; [fixture](./aisu_review_digest_document_context_fixture.json).
+
+## AISU-R256: type และ alias ของ context ต้องไม่ถูกกลืนโดย coercion
+
+6 กรณีสังเคราะห์ expected document เป็น string "42", revision int1, purpose "review-note". โยนเป็นข้อความ+NFKC key, integer conversion, casefold purpose ทำให้ตรงทั้ง6/6 แต่ exact document4/6, revision4/6, purpose5/6, exact all1/6. bool true และ string "1" ไม่ใช่ int1; ตัวเลข42 หรือ fullwidth ４２ ไม่ใช่ข้อความ ASCII "42". เป็น negative controls เอกสารเท่านั้น ไม่ใช้อนุญาตตัวตนจริงหรือ deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_context_type_alias_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_context_type_alias_scope.py' -v`; [fixture](./aisu_review_context_type_alias_scope_fixture.json).
