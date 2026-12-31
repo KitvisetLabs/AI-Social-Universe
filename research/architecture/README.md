@@ -1538,3 +1538,9 @@ Reproduce `python scripts/analyze_aisu_review_json_trailing_duplicate_scope.py`,
 6 กรณีสังเคราะห์ default parse ตรง5/6, raw lexical global unique4/6, recursive decoded per-object unique3/6, raw exact1/6. ชื่อ doc กับ escaped \u0064oc หรือ label กับ escaped \u006cabel ต่างรูปเขียนแต่ชื่อ decoded เดียวกัน; ชื่อ label ซ้ำใน object คนละตัวไม่ใช่ duplicate ใน scope เดียว. Regex lexical baseline ใช้กับ fixture เท่านั้น ไม่ใช่ JSON parser. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_recursive_escaped_json_names.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_recursive_escaped_json_names.py' -v`; [fixture](./aisu_review_recursive_escaped_json_names_fixture.json).
+
+## AISU-R268: case-sensitive decoded names แยกจาก NFC/NFKC alias ใน nested object
+
+6 กรณี synthetic: decoded exact unique5/6, NFC4/6, NFKC3/6, NFKC+casefold1/6, raw exact1/6. ชื่อ label กับ Label ต่างกันตาม policy decoded case-sensitive; fullwidth alias และ accent แบบแยกต่างชนภายใต้ normalization ที่ต่างกัน. Escaped duplicate ชนหลัง decode แต่ชื่อใน object ต่างกันไม่ชน scope. ไม่มีการยกระดับสิทธิ/ตัวตน/authority/deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_nested_key_normalization_policy.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_key_normalization_policy.py' -v`; [fixture](./aisu_review_nested_key_normalization_policy_fixture.json).

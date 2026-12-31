@@ -1,0 +1,40 @@
+{
+  "scope": "Synthetic nested JSON keys; policy decoded exact case-sensitive, no normalization",
+  "expected_raw": "{\"doc\":{\"label\":\"A\",\"Label\":\"B\"}}",
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "{\"doc\":{\"label\":\"A\",\"Label\":\"B\"}}"
+    },
+    {
+      "id": "escaped-duplicate",
+      "raw": "{\"doc\":{\"label\":\"X\",\"\\u006cabel\":\"A\",\"Label\":\"B\"}}"
+    },
+    {
+      "id": "compat-alias",
+      "raw": "{\"doc\":{\"label\":\"A\",\"ｌａｂｅｌ\":\"A\"}}"
+    },
+    {
+      "id": "nfc-alias",
+      "raw": "{\"doc\":{\"Café\":1,\"Café\":2}}"
+    },
+    {
+      "id": "separate-scope",
+      "raw": "{\"a\":{\"label\":\"A\"},\"b\":{\"Label\":\"B\"}}"
+    },
+    {
+      "id": "escaped-single",
+      "raw": "{\"doc\":{\"\\u006cabel\":\"A\",\"Label\":\"B\"}}"
+    }
+  ],
+  "expected_counts": {
+    "decoded_unique": 5,
+    "nfc_unique": 4,
+    "nfkc_unique": 3,
+    "nfkc_casefold_unique": 1,
+    "exact_raw": 1
+  },
+  "actual_authority": null,
+  "actual_identity": null,
+  "actual_deployment": null
+}
