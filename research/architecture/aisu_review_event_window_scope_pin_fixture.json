@@ -1,0 +1,150 @@
+{
+  "task": "AISU-R212",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "453a18ca75116c49fdd110713878ef3588213f72",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "source_scope": "digest primitive, original toy; no standards text copied",
+  "scope": "synthetic exact window and interval independently fixed, not actual authority",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "window": "w2",
+        "start": 7,
+        "end": 8,
+        "events": []
+      },
+      "witness": {
+        "window": "w2",
+        "start": 7,
+        "end": 8,
+        "events": []
+      },
+      "expected": {
+        "pair": true,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "older_window",
+      "candidate": {
+        "window": "w1",
+        "start": 6,
+        "end": 7,
+        "events": []
+      },
+      "witness": {
+        "window": "w1",
+        "start": 6,
+        "end": 7,
+        "events": []
+      },
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "label_only",
+      "candidate": {
+        "window": "w3",
+        "start": 7,
+        "end": 8,
+        "events": []
+      },
+      "witness": {
+        "window": "w3",
+        "start": 7,
+        "end": 8,
+        "events": []
+      },
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "interval_only",
+      "candidate": {
+        "window": "w2",
+        "start": 6,
+        "end": 8,
+        "events": []
+      },
+      "witness": {
+        "window": "w2",
+        "start": 6,
+        "end": 8,
+        "events": []
+      },
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "co_injected",
+      "candidate": {
+        "window": "w2",
+        "start": 7,
+        "end": 8,
+        "events": [
+          {
+            "seq": 7,
+            "kind": "review"
+          }
+        ]
+      },
+      "witness": {
+        "window": "w2",
+        "start": 7,
+        "end": 8,
+        "events": [
+          {
+            "seq": 7,
+            "kind": "review"
+          }
+        ]
+      },
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_wrong",
+      "candidate": {
+        "window": "w2",
+        "start": 7,
+        "end": 8,
+        "events": []
+      },
+      "witness": {
+        "window": "w1",
+        "start": 6,
+        "end": 7,
+        "events": []
+      },
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "absent_both",
+      "candidate": null,
+      "witness": null,
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

@@ -861,3 +861,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_event_window_absence.py
           python -m unittest discover -s scripts -p 'test_aisu_review_event_window_absence.py' -v
+
+      - name: Check aisu review event window scope pin
+        run: |
+          python scripts/analyze_aisu_review_event_window_scope_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_event_window_scope_pin.py' -v
