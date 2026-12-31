@@ -1,0 +1,73 @@
+{
+  "round": "AISU-R251",
+  "scope": "synthetic documentary key and value normalization separation",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "key": "label",
+        "value": "Café"
+      },
+      "witness": {
+        "key": "label",
+        "value": "Café"
+      }
+    },
+    {
+      "id": "co_compat_key",
+      "candidate": {
+        "key": "ｌabel",
+        "value": "Café"
+      },
+      "witness": {
+        "key": "ｌabel",
+        "value": "Café"
+      }
+    },
+    {
+      "id": "co_decomposed_value",
+      "candidate": {
+        "key": "label",
+        "value": "Café"
+      },
+      "witness": {
+        "key": "label",
+        "value": "Café"
+      }
+    },
+    {
+      "id": "co_compat_value",
+      "candidate": {
+        "key": "label",
+        "value": "Ｃafé"
+      },
+      "witness": {
+        "key": "label",
+        "value": "Ｃafé"
+      }
+    },
+    {
+      "id": "witness_compat_key",
+      "candidate": {
+        "key": "label",
+        "value": "Café"
+      },
+      "witness": {
+        "key": "ｌabel",
+        "value": "Café"
+      }
+    },
+    {
+      "id": "co_both_normalized",
+      "candidate": {
+        "key": "ｌabel",
+        "value": "Café"
+      },
+      "witness": {
+        "key": "ｌabel",
+        "value": "Café"
+      }
+    }
+  ],
+  "actual_authority": null
+}

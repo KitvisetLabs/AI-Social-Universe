@@ -1436,3 +1436,9 @@ Reproduce `python scripts/analyze_aisu_review_unicode_sign_scope.py`, `python -m
 ต่อจาก [R249](https://github.com/KitvisetLabs/AI-Social-Universe/commit/df670cdb18c824a542e2056618f9989cbdc41344) 6 คู่ฉลากสังเคราะห์ เป้าหมาย Café: คู่ raw ตรง5/6, NFC ตรงเป้าทั้งคู่3/6, NFKC ตรงเป้าทั้งคู่4/6, รูปแบบอิสระดิบตรง1/6. ตัว accent แยกและประกอบตรงหลัง NFC; fullwidth C ตรงหลัง NFKC เท่านั้น; ตัวพิมพ์เล็กหรือ NBSP ท้ายไม่ตรงทั้งสอง. ไม่แปลงข้อมูลเพื่อรับหลักฐานโดยอัตโนมัติ. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจความแตกต่างระหว่าง field key และ value normalization. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_unicode_label_normalization_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_unicode_label_normalization_scope.py' -v`; [fixture](./aisu_review_unicode_label_normalization_scope_fixture.json).
+
+## AISU-R251: นโยบาย normalization ของชื่อฟิลด์และค่าต้องแยกกัน
+
+ต่อจาก [R250](https://github.com/KitvisetLabs/AI-Social-Universe/commit/2e32f50eb764b4660bd903d4c4ddfe90483101d8) 6 คู่สังเคราะห์: raw pair5/6, ชื่อ key ASCII ตรง3/6, ค่า NFC ตรง5/6, NFKC ทั้ง key/value ตรง6/6, ชื่อ key ตรงและค่า NFC ตรง2/6, ดิบตรงอิสระ1/6. fullwidth key ไม่ควรได้รับการแปลงให้เทียบเท่า key canonical เพียงเพราะ value ใช้ NFC. เป็นแบบทดสอบเอกสารสังเคราะห์ ไม่ใช่ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจการชนกันของ key หลัง normalization. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_key_value_normalization_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_key_value_normalization_scope.py' -v`; [fixture](./aisu_review_key_value_normalization_scope_fixture.json).
