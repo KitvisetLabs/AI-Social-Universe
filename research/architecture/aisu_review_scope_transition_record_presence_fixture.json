@@ -1,0 +1,105 @@
+{
+  "task": "AISU-R219",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "d530b6f5df0761e4f705aa88be5c26e0354333f7",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "scope": "synthetic transition record presence and label control, no real authorization",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "migrate"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "migrate"
+      },
+      "expected": {
+        "pair": true,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "both_absent",
+      "candidate": null,
+      "witness": null,
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "candidate_absent",
+      "candidate": null,
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "migrate"
+      },
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "co_relabel",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "replace"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "replace"
+      },
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "co_stale",
+      "candidate": {
+        "from": "w1-v1",
+        "to": "w2-v3",
+        "transition": "migrate"
+      },
+      "witness": {
+        "from": "w1-v1",
+        "to": "w2-v3",
+        "transition": "migrate"
+      },
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_wrong",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "migrate"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "transition": "replace"
+      },
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

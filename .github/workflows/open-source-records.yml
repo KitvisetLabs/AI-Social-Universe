@@ -896,3 +896,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_scope_version_succession.py
           python -m unittest discover -s scripts -p 'test_aisu_review_scope_version_succession.py' -v
+
+      - name: Check aisu review scope transition record presence
+        run: |
+          python scripts/analyze_aisu_review_scope_transition_record_presence.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_scope_transition_record_presence.py' -v
