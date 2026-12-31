@@ -1302,3 +1302,9 @@ Reproduce `python scripts/analyze_aisu_review_directional_context_scope.py`, `py
 สังเคราะห์ต่อจาก [R227](https://github.com/KitvisetLabs/AI-Social-Universe/commit/8044781facf2aecd8fd13a711f5b4a699f3bddf6) 6 กรณีไฟล์ชั่วคราว สร้างไฟล์เมื่อระบุและปล่อยให้ไม่มีเมื่อขาด. คู่ manifest ตรงหลักฐานอิสระ5/6 ไฟล์ทั้งสองมีจริง4/6 แต่ตรงตัวเนื้อหาอิสระ1/6. แยกขาดต้นทาง ขาดปลายทาง เอกสารค้างรุ่น และ witness ผิดจากกัน. เป็นไฟล์ทดสอบ ไม่ใช่ตัวตน สิทธิ อำนาจ การอนุญาตหรือระบบจริง. M01/M11/M17 ต่อไปตรวจเอกสารชื่อถูกแต่เนื้อหาไม่ตรง. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_source_document_presence_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_document_presence_scope.py' -v`; [fixture](./aisu_review_source_document_presence_scope_fixture.json).
+
+## AISU-R229: ชื่อเอกสารถูกต้องไม่ได้ยืนยันเนื้อหาหรือรุ่น
+
+สังเคราะห์ต่อจาก [R228](https://github.com/KitvisetLabs/AI-Social-Universe/commit/d12fc10ab74c95a80919c49353ab90c655193de6) 6 กรณีไฟล์ชั่วคราว JSON ที่อ่านกลับ: ทั้งคู่ตรงกัน4/6 ชื่อไฟล์ตรง3/6 แต่ชื่อและเนื้อหาตามหลักฐานอิสระ1/6. เปลี่ยน scope หรือย้อนรุ่นแม้ชื่อเดิมไม่ผ่าน และชื่อผิดแม้เนื้อหาเดิมไม่ผ่าน. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือใช้งานจริง. M01/M11/M17 ต่อไปแยกความเท่ากันของ JSON กับไบต์ดิบ. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_document_content_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_document_content_scope.py' -v`; [fixture](./aisu_review_document_content_scope_fixture.json).

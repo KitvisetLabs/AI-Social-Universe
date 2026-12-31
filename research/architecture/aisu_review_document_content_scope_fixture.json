@@ -1,0 +1,114 @@
+{
+  "round": "AISU-R229",
+  "scope": "original local synthetic files",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "review"
+        }
+      },
+      "witness": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "review"
+        }
+      }
+    },
+    {
+      "id": "co_altered_body",
+      "candidate": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "other"
+        }
+      },
+      "witness": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "other"
+        }
+      }
+    },
+    {
+      "id": "co_stale_version",
+      "candidate": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 0,
+          "scope": "review"
+        }
+      },
+      "witness": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 0,
+          "scope": "review"
+        }
+      }
+    },
+    {
+      "id": "co_wrong_name",
+      "candidate": {
+        "filename": "context-v0.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "review"
+        }
+      },
+      "witness": {
+        "filename": "context-v0.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "review"
+        }
+      }
+    },
+    {
+      "id": "wrong_witness",
+      "candidate": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "review"
+        }
+      },
+      "witness": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "other"
+        }
+      }
+    },
+    {
+      "id": "missing",
+      "candidate": {
+        "filename": "context-v1.json",
+        "body": {
+          "label": "x",
+          "version": 1,
+          "scope": "review"
+        }
+      },
+      "witness": null
+    }
+  ],
+  "actual_authority": null
+}
