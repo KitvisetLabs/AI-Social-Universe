@@ -1,0 +1,121 @@
+{
+  "round": "AISU-R238",
+  "scope": "synthetic documentary endpoint semantics only",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false,
+        "unit": "items"
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false,
+        "unit": "items"
+      }
+    },
+    {
+      "id": "co_upper_boundary",
+      "candidate": {
+        "n": 2,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": true,
+        "unit": "items"
+      },
+      "witness": {
+        "n": 2,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": true,
+        "unit": "items"
+      }
+    },
+    {
+      "id": "co_upper_mode_interior",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": true,
+        "unit": "items"
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": true,
+        "unit": "items"
+      }
+    },
+    {
+      "id": "co_lower_excluded",
+      "candidate": {
+        "n": 0,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": false,
+        "include_upper": false,
+        "unit": "items"
+      },
+      "witness": {
+        "n": 0,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": false,
+        "include_upper": false,
+        "unit": "items"
+      }
+    },
+    {
+      "id": "co_wrong_unit",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false,
+        "unit": "seconds"
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false,
+        "unit": "seconds"
+      }
+    },
+    {
+      "id": "witness_upper_mode",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false,
+        "unit": "items"
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": true,
+        "unit": "items"
+      }
+    }
+  ],
+  "actual_authority": null
+}

@@ -1356,3 +1356,9 @@ Reproduce `python scripts/analyze_aisu_review_numeric_unit_scope.py`, `python -m
 ต่อจาก [R236](https://github.com/KitvisetLabs/AI-Social-Universe/commit/b62feedfd9a886b94f3f29972c60f72e017da2e8) 6 กรณีสังเคราะห์: คู่เอกสารตรง5/6, ค่าตรงช่วงที่คู่ประกาศเอง5/6, ตรงช่วงอิสระ0–2 และขอบเขตประกาศ2/6, หน่วย items5/6, ครบทุกข้อ1/6. ขยายช่วงทั้งคู่ให้นับ3 ได้ หรือย่อช่วงให้พอดี1 ไม่ใช่การยืนยันขอบเขตเดิม. ไม่ใช่สิทธิ ตัวตน อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจการนับแบบรวม/ไม่รวมจุดปลายที่ประกาศแยก. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_numeric_declaration_bounds.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_declaration_bounds.py' -v`; [fixture](./aisu_review_numeric_declaration_bounds_fixture.json).
+
+## AISU-R238: จุดปลายของช่วงต้องตรงนิยามอิสระ
+
+ต่อจาก [R237](https://github.com/KitvisetLabs/AI-Social-Universe/commit/7621cec0ee7bd42a7abee45e3d9b51d6175eca63) 6 กรณีสังเคราะห์ ช่วงอิสระ [0,2): คู่ตรง5/6, ค่าผ่านช่วงประกาศเอง5/6, อยู่ในช่วงอิสระ5/6, นิยามจุดปลายตรง2/6, หน่วยตรง5/6 และครบทุกข้อ1/6. เปลี่ยนจุดปลายบนเป็นรวมทั้งคู่ทำให้ค่า2 ผ่านเองแต่ไม่ผ่านช่วงอิสระ; ค่าภายใน1 ไม่ยืนยันนิยามจุดปลาย. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจชนิด Boolean ของ flag จุดปลาย. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_numeric_endpoint_semantics.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_endpoint_semantics.py' -v`; [fixture](./aisu_review_numeric_endpoint_semantics_fixture.json).
