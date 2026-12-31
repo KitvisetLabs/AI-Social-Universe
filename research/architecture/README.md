@@ -1634,3 +1634,9 @@ Reproduce `python scripts/analyze_aisu_review_append_boundary_offset_scope.py`, 
 7 กรณี synthetic ตรึง R280 exact prefixes [0,68729),[68729,68977). Summed length ตรง4/7, full union5/7, disjoint complete3/7, exact ordered partition1/7. Overlap+tail gap อาจทำให้ความยาวรวมเท่าเดิม, shifted boundary/reverse ยังครอบคลุม disjoint แต่ไม่ตรง declaration อิสระ. ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_independent_range_partition_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_range_partition_scope.py' -v`; [fixture](./aisu_review_independent_range_partition_scope_fixture.json).
+
+## AISU-R284: per-segment digest ต้องผูก label/range อิสระ
+
+7 กรณี synthetic ตรึง R280 exact old/append bytes; digest SHA256 set ตรง5/7, actual label→digest map4/7, self claim6/7, ordered label/range3/7, strict1/7. สลับ label หรือ order, ย้าย boundary, เปลี่ยน bytes, claim ผิด และ duplicate แยกกัน; set/map อาจซ่อน duplicate หรือผิดลำดับ. ไม่รัน workflow ที่แก้สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_segment_label_digest_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_segment_label_digest_binding.py' -v`; [fixture](./aisu_review_segment_label_digest_binding_fixture.json).
