@@ -1314,3 +1314,9 @@ Reproduce `python scripts/analyze_aisu_review_document_content_scope.py`, `pytho
 สังเคราะห์ต่อจาก [R229](https://github.com/KitvisetLabs/AI-Social-Universe/commit/dbd24d29dfb2984bcd34a23d9ad17ef5c618cc00) 6 กรณีเขียนและอ่านไฟล์ bytes จริง. คู่ไบต์ตรง5/6; JSON parser ปกติตรงความหมาย5/6 แต่ parser ปฏิเสธคีย์ซ้ำเหลือ4/6 และไบต์อิสระตรง1/6. สลับลำดับคีย์/ช่องว่างเป็นเนื้อหาเดิมแต่ไม่ใช่ไบต์เดิม; คีย์ซ้ำไม่ยอมรับแม้ parser ปกติเลือกค่าท้ายตรง. ไม่มีข้อมูลจริง สิทธิ ตัวตน อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปแยกนโยบาย byte-preserving กับ semantic record ที่ประกาศอิสระ. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_raw_json_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_raw_json_scope.py' -v`; [fixture](./aisu_review_raw_json_scope_fixture.json).
+
+## AISU-R231: โหมดการรักษาไบต์ต้องประกาศแยกจากเนื้อหาเชิงความหมาย
+
+ต่อจาก [R230](https://github.com/KitvisetLabs/AI-Social-Universe/commit/5412b2418119803059da4268cf0a22a1440945b7) 6 กรณีสังเคราะห์: ผ่านนิยามผู้ส่ง3/6 แต่ตรงนิยามอิสระ2/6; สลับลำดับคีย์ผ่าน semantic ที่ประกาศไว้ล่วงหน้า แต่งาน raw ไม่อนุญาตเปลี่ยนโหมดเป็น semantic แม้ทั้งคู่สอดคล้อง; คีย์ซ้ำและเอกสารขาดไม่ผ่าน. ไม่มีสิทธิ ตัวตน อำนาจ การอนุญาตหรือใช้งานจริง. M01/M11/M17 ต่อไปแยก mode per field กับทั้ง document. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_declared_representation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_declared_representation_scope.py' -v`; [fixture](./aisu_review_declared_representation_scope_fixture.json).
