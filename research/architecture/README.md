@@ -1284,3 +1284,9 @@ Reproduce `python scripts/analyze_aisu_review_prefix_full_boundary_record.py`, `
 สังเคราะห์ต่อจาก [R224](https://github.com/KitvisetLabs/AI-Social-Universe/commit/0c4ed0d372f06f9d21d7b52cf5e255347a86665e) สามช่วง สองจุดต่อ 6 กรณี: คู่ตรงกัน5/6 เนื้อหาเต็ม4/6 ชุดจุดต่อตรง2/6 แต่ manifest อิสระที่เรียงลำดับตรง1/6. สองเอกสารที่สลับจุดต่อพร้อมกันผ่านเฉพาะชุด; จุดต่อซ้ำหรือขาดไม่ผ่าน; ช่วงซ้ำไม่ครบตามประกาศ. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจบริบทของแต่ละจุดต่อ. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_multi_boundary_manifest.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_multi_boundary_manifest.py' -v`; [fixture](./aisu_review_multi_boundary_manifest_fixture.json).
+
+## AISU-R226: ป้ายบริบทอิสระต้องผูกกับจุดต่อแต่ละตำแหน่ง
+
+กรณีสังเคราะห์ต่อจาก [R225](https://github.com/KitvisetLabs/AI-Social-Universe/commit/e89d3350cb727b8f3f1b7d0dd0f6e08f51044bd0) 6 กรณี: คู่เอกสารตรง5/6 จุดต่อตรง4/6 มีบริบทไม่ซ้ำครบ2/6 แต่ตำแหน่งบริบทตรง manifest อิสระ1/6. สลับบริบทพร้อมกันทั้งคู่ผ่าน uniqueness แต่ไม่ผ่านตัวผูกบริบท; ซ้ำหรือขาดไม่ผ่าน. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจแยกขอบเขตบริบทของเอกสารต้นทาง/ปลายทาง. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_boundary_context_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_boundary_context_binding.py' -v`; [fixture](./aisu_review_boundary_context_binding_fixture.json).

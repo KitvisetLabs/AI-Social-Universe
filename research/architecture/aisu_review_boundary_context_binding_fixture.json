@@ -1,0 +1,217 @@
+{
+  "round": "AISU-R226",
+  "scope": "original synthetic documentary records",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w2"
+        ]
+      },
+      "witness": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w2"
+        ]
+      }
+    },
+    {
+      "id": "co_swap_context",
+      "candidate": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w2",
+          "w1"
+        ]
+      },
+      "witness": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w2",
+          "w1"
+        ]
+      }
+    },
+    {
+      "id": "co_reuse_context",
+      "candidate": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w1"
+        ]
+      },
+      "witness": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w1"
+        ]
+      }
+    },
+    {
+      "id": "co_missing_context",
+      "candidate": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          null
+        ]
+      },
+      "witness": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          null
+        ]
+      }
+    },
+    {
+      "id": "co_wrong_edges",
+      "candidate": {
+        "edges": [
+          [
+            "a",
+            "c"
+          ],
+          [
+            "c",
+            "b"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w2"
+        ]
+      },
+      "witness": {
+        "edges": [
+          [
+            "a",
+            "c"
+          ],
+          [
+            "c",
+            "b"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w2"
+        ]
+      }
+    },
+    {
+      "id": "witness_wrong",
+      "candidate": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w1",
+          "w2"
+        ]
+      },
+      "witness": {
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ],
+        "contexts": [
+          "w2",
+          "w1"
+        ]
+      }
+    }
+  ],
+  "actual_authority": null
+}
