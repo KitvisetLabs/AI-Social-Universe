@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R235",
+  "scope": "synthetic JSON numbers only",
+  "cases": [
+    {
+      "id": "canonical_int",
+      "candidate": "{\"n\":0}",
+      "witness": "{\"n\":0}"
+    },
+    {
+      "id": "co_neg_zero",
+      "candidate": "{\"n\":-0}",
+      "witness": "{\"n\":-0}"
+    },
+    {
+      "id": "co_decimal",
+      "candidate": "{\"n\":0.0}",
+      "witness": "{\"n\":0.0}"
+    },
+    {
+      "id": "co_exp",
+      "candidate": "{\"n\":0e0}",
+      "witness": "{\"n\":0e0}"
+    },
+    {
+      "id": "co_bool",
+      "candidate": "{\"n\":false}",
+      "witness": "{\"n\":false}"
+    },
+    {
+      "id": "witness_negative_zero",
+      "candidate": "{\"n\":0}",
+      "witness": "{\"n\":-0}"
+    }
+  ],
+  "actual_authority": null
+}

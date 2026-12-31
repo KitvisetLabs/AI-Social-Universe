@@ -1338,3 +1338,9 @@ Reproduce `python scripts/analyze_aisu_review_missing_field_policy_scope.py`, `p
 สังเคราะห์ต่อจาก [R233](https://github.com/KitvisetLabs/AI-Social-Universe/commit/0d3455c842d83afcbe3a9fbaca172a97d4db16d2) 6 กรณี. คู่เอกสารตรงกัน6/6 ฟิลด์มี5/6 การเปรียบเทียบ Python แบบไม่ตรวจชนิดยอมรับ integer0 และ Boolean false รวม2/6 แต่ระบุชนิด int อิสระยอมรับ1/6. สตริงว่าง null ไม่มีฟิลด์ และสตริง "0" ไม่ใช่ integer0. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจหรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจตัวเลขศูนย์ที่ต่างรูปแบบกับชนิด. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_null_empty_typed_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_null_empty_typed_scope.py' -v`; [fixture](./aisu_review_null_empty_typed_scope_fixture.json).
+
+## AISU-R235: การตีความตัวเลขศูนย์ไม่เท่ากับรูปแบบตัวเลขเดิม
+
+สังเคราะห์ต่อจาก [R234](https://github.com/KitvisetLabs/AI-Social-Universe/commit/94b595731ee82ca63383b970072cfeb88b167173) 6 กรณี JSON: คู่ไบต์ตรง5/6 ค่าที่ parser เปรียบเท่าศูนย์6/6 ชนิด int3/6 แต่ตรงไบต์อิสระ1/6. -0 ได้ int0 แต่รูปแบบต่าง; 0.0 และ 0e0 เป็น float; false เป็น Boolean; witness รูปแบบต่างไม่ผ่าน byte-preserving policy. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปแยกชนิดตัวเลขกับเงื่อนไขหน่วย. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_numeric_representation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_representation_scope.py' -v`; [fixture](./aisu_review_numeric_representation_scope_fixture.json).
