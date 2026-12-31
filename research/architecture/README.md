@@ -1350,3 +1350,9 @@ Reproduce `python scripts/analyze_aisu_review_numeric_representation_scope.py`, 
 สืบต่อจาก [R235](https://github.com/KitvisetLabs/AI-Social-Universe/commit/ef9b36144330f20f4950f3941b9b55aabedf26af) 6 กรณีสังเคราะห์: คู่ไบต์ตรง5/6, ค่าศูนย์แบบหลวม6/6, int อิสระ4/6, หน่วย items อิสระ3/6 แต่ครบทุกข้อ1/6. การเปลี่ยนหน่วยพร้อมกันหรือไม่มีหน่วยไม่ผ่าน แม้ค่าตรง; decimal/Boolean ไม่ผ่านชนิด int. เป็นเพียงการตรวจเอกสารสังเคราะห์ ไม่ใช่ตัวตน อำนาจ สิทธิ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจขอบเขตตัวเลขตามหน่วย. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_numeric_unit_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_unit_scope.py' -v`; [fixture](./aisu_review_numeric_unit_scope_fixture.json).
+
+## AISU-R237: ขอบเขตที่ประกาศเองต้องตรงขอบเขตอิสระ
+
+ต่อจาก [R236](https://github.com/KitvisetLabs/AI-Social-Universe/commit/b62feedfd9a886b94f3f29972c60f72e017da2e8) 6 กรณีสังเคราะห์: คู่เอกสารตรง5/6, ค่าตรงช่วงที่คู่ประกาศเอง5/6, ตรงช่วงอิสระ0–2 และขอบเขตประกาศ2/6, หน่วย items5/6, ครบทุกข้อ1/6. ขยายช่วงทั้งคู่ให้นับ3 ได้ หรือย่อช่วงให้พอดี1 ไม่ใช่การยืนยันขอบเขตเดิม. ไม่ใช่สิทธิ ตัวตน อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจการนับแบบรวม/ไม่รวมจุดปลายที่ประกาศแยก. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_numeric_declaration_bounds.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_declaration_bounds.py' -v`; [fixture](./aisu_review_numeric_declaration_bounds_fixture.json).
