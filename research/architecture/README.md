@@ -1676,3 +1676,9 @@ Reproduce `python scripts/analyze_aisu_review_independent_protocol_digest_matrix
 7 กรณี synthetic independent matrix. Last-wins map4/7, unique pair4/7, strict unique matrix2/7, exact ordered1/7. Duplicate เดิมหรือ conflict ก่อน row canonical ถูก last-wins กลบ; conflict หลังเปลี่ยนค่า. ไม่รับ duplicate แม้ map สุดท้ายตรง และไม่อ้าง compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_independent_matrix_duplicate_rows.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_matrix_duplicate_rows.py' -v`; [fixture](./aisu_review_independent_matrix_duplicate_rows_fixture.json).
+
+## AISU-R291: typed matrix pair IDs ต้องแยก Boolean alias
+
+6 กรณี synthetic: loose last-wins map5/6, unique loose pair3/6, typed int pair3/6, strict unique map2/6, exact order1/6. Boolean true เทียบ int1 ได้ใน Python dict แต่ไม่ใช่ ID int; duplicate/conflicting aliases ไม่รับแม้ map สุดท้ายตรง. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_typed_matrix_pair_aliases.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_typed_matrix_pair_aliases.py' -v`; [fixture](./aisu_review_typed_matrix_pair_aliases_fixture.json).
