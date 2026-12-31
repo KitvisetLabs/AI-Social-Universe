@@ -1472,3 +1472,9 @@ Reproduce `python scripts/analyze_aisu_review_digest_document_context.py`, `pyth
 6 กรณีสังเคราะห์ expected document เป็น string "42", revision int1, purpose "review-note". โยนเป็นข้อความ+NFKC key, integer conversion, casefold purpose ทำให้ตรงทั้ง6/6 แต่ exact document4/6, revision4/6, purpose5/6, exact all1/6. bool true และ string "1" ไม่ใช่ int1; ตัวเลข42 หรือ fullwidth ４２ ไม่ใช่ข้อความ ASCII "42". เป็น negative controls เอกสารเท่านั้น ไม่ใช้อนุญาตตัวตนจริงหรือ deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_context_type_alias_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_context_type_alias_scope.py' -v`; [fixture](./aisu_review_context_type_alias_scope_fixture.json).
+
+## AISU-R257: missing และ explicit null เป็นคนละ witness
+
+6 กรณีสังเคราะห์ expected document "D", annotation null ที่ระบุชัด. การใช้ get default ทำให้ตรง4/6 แต่ exact keys3/6, explicit null4/6, exact document4/6, รวม1/6. ไม่มี key annotation ไม่ใช่ null ที่ตั้งใจระบุ; document หายไปไม่อาจเติมจาก default แล้วรับ evidence. เป็น documentary scope เท่านั้น ไม่มี identity/authority/permission/deployment. M01/M11/M17, PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_missing_null_context_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_missing_null_context_scope.py' -v`; [fixture](./aisu_review_missing_null_context_scope_fixture.json).

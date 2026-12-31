@@ -1,0 +1,60 @@
+{
+  "scope": "Synthetic documentary field presence; explicit null denotes no annotation, not authority",
+  "expected_context": {
+    "document": "D",
+    "annotation": null
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "document": "D",
+        "annotation": null
+      }
+    },
+    {
+      "id": "missing-annotation",
+      "fields": {
+        "document": "D"
+      }
+    },
+    {
+      "id": "empty-annotation",
+      "fields": {
+        "document": "D",
+        "annotation": ""
+      }
+    },
+    {
+      "id": "missing-document",
+      "fields": {
+        "annotation": null
+      }
+    },
+    {
+      "id": "null-document",
+      "fields": {
+        "document": null,
+        "annotation": null
+      }
+    },
+    {
+      "id": "extra-field",
+      "fields": {
+        "document": "D",
+        "annotation": null,
+        "extra": 0
+      }
+    }
+  ],
+  "expected_counts": {
+    "loose_defaults": 4,
+    "exact_keys": 3,
+    "explicit_null": 4,
+    "exact_document": 4,
+    "strict_all": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

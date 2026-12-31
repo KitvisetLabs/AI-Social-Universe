@@ -1086,3 +1086,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_context_type_alias_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_context_type_alias_scope.py' -v
+
+      - name: Check aisu review missing null context scope
+        run: |
+          python scripts/analyze_aisu_review_missing_null_context_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_missing_null_context_scope.py' -v
