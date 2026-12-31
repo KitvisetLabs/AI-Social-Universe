@@ -1604,3 +1604,9 @@ Reproduce `python scripts/analyze_aisu_review_witness_manifest_exact_scope.py`, 
 8 กรณี synthetic ตรึง R277 commit 4e26d86aa58415a1b9876210e9edb46505678561 และ blob8e99011b71b415c5c4f1e7c1dabd84675eab757e. Loose case/path normalization/prefix revision match6/8, repo exact6/8, path exact6/8, full revision exact6/8, blob claim7/8, actual pinned source bytes8/8, strict tuple1/8. Case alias, ./ path, abbreviated/uppercase revision และ repo อื่นไม่ใช่ documentary tuple เดิมภายใต้ policy นี้; ไม่อ้างความแตกต่างของ repo จริงจาก case alias. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_source_repository_manifest_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_repository_manifest_scope.py' -v`; [fixture](./aisu_review_source_repository_manifest_scope_fixture.json).
+
+## AISU-R279: actual same blob สอง commit ไม่เท่ากับ documentary revision ที่กำหนด
+
+ตรวจ GitHub readback path aisu_review_witness_manifest_exact_scope_fixture.json ที่ R277 commit4e26d86aa58415a1b9876210e9edb46505678561 และ R278 commit98ae0d880a46e4d3d10e356f8b9184e4590f7828 ได้ bytes เท่ากันและ blob8e99011b71b415c5c4f1e7c1dabd84675eab757e. 5 กรณี documentary candidate รวม path/repo projection สมมติ: claimed blob4/5, observed exact tuple2/5, expected revision4/5, strict expected envelope1/5. ไม่อ้างว่า synthetic path/repo มีอยู่จริง; blob เดียวกันไม่ยืนยัน revision scope หรือ authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_same_blob_revision_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_same_blob_revision_scope.py' -v`; [fixture](./aisu_review_same_blob_revision_scope_fixture.json).
