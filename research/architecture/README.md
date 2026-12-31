@@ -1382,3 +1382,9 @@ Reproduce `python scripts/analyze_aisu_review_numeric_flag_type_scope.py`, `pyth
 ต่อจาก [R240](https://github.com/KitvisetLabs/AI-Social-Universe/commit/8dd777ccb279f317c01bc6ea6707e8c8f48b01fa) 6 คู่ JSON สังเคราะห์: ไบต์คู่ตรง5/6, float parser อยู่ในช่วง [0,2) 4/6, Decimal parser ที่ไม่เสียตัวเลขต้นฉบับ5/6, int จริง1/6 และครบคู่/ชนิด1/6. 1.999999999999999999 ปัดเป็น2.0 เมื่อใช้ float แต่ Decimal ยังต่ำกว่า2; 2.000000000000000001 สูงกว่า2 ใน Decimal และไม่ผ่านทั้งสอง. 1/1.0/1e0 เป็นคนละตัวแทนแม้ค่าตรง; decimal membership ไม่ได้แทน policy จำนวนเต็ม. ไม่มีสิทธิ ตัวตน อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจขอบเขตตัวเลขขนาดใหญ่ต่อความแม่นยำ. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_decimal_parser_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_decimal_parser_scope.py' -v`; [fixture](./aisu_review_decimal_parser_scope_fixture.json).
+
+## AISU-R242: จำนวนเต็มขนาดใหญ่ต้องไม่ผ่านเพียงการเทียบ binary64
+
+ต่อจาก [R241](https://github.com/KitvisetLabs/AI-Social-Universe/commit/57cbb5bc061ea813fc454ff78050d13ef4dacd9d) 6 คู่ JSON สังเคราะห์ เป้าหมายอิสระ 9007199254740993: คู่ไบต์ตรง5/6, เทียบ binary64 ตรง5/6, เทียบค่า Decimal/จำนวนเต็มแม่นยำ3/6, int ตรงเป้า1/6 และผ่านครบ1/6. 9007199254740992 และ 9007199254740993 เป็นคนละค่า แต่ binary64 ให้ค่าเดียวกัน; แม้ Decimal รักษาค่าได้ก็ไม่ใช่การยืนยันชนิด int. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจการแปลง representation และ round-trip. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_large_integer_exact_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_large_integer_exact_scope.py' -v`; [fixture](./aisu_review_large_integer_exact_scope_fixture.json).

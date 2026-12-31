@@ -1011,3 +1011,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_decimal_parser_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_decimal_parser_scope.py' -v
+
+      - name: Check aisu review large integer exact scope
+        run: |
+          python scripts/analyze_aisu_review_large_integer_exact_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_large_integer_exact_scope.py' -v

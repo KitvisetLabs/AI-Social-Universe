@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R242",
+  "scope": "synthetic large numeric documentary equality",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "{\"n\":9007199254740993}",
+      "witness": "{\"n\":9007199254740993}"
+    },
+    {
+      "id": "co_lower",
+      "candidate": "{\"n\":9007199254740992}",
+      "witness": "{\"n\":9007199254740992}"
+    },
+    {
+      "id": "witness_lower",
+      "candidate": "{\"n\":9007199254740993}",
+      "witness": "{\"n\":9007199254740992}"
+    },
+    {
+      "id": "co_decimal",
+      "candidate": "{\"n\":9007199254740993.0}",
+      "witness": "{\"n\":9007199254740993.0}"
+    },
+    {
+      "id": "co_exponent",
+      "candidate": "{\"n\":9007199254740993e0}",
+      "witness": "{\"n\":9007199254740993e0}"
+    },
+    {
+      "id": "co_upper",
+      "candidate": "{\"n\":9007199254740994}",
+      "witness": "{\"n\":9007199254740994}"
+    }
+  ],
+  "actual_authority": null
+}
