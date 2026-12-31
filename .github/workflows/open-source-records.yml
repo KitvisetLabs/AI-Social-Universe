@@ -1186,3 +1186,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_edge_witness_independent_blob_binding.py
           python -m unittest discover -s scripts -p 'test_aisu_review_edge_witness_independent_blob_binding.py' -v
+
+      - name: Check aisu review witness manifest exact scope
+        run: |
+          python scripts/analyze_aisu_review_witness_manifest_exact_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_witness_manifest_exact_scope.py' -v

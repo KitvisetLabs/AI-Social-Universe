@@ -1592,3 +1592,9 @@ Reproduce `python scripts/analyze_aisu_review_migration_adjacent_witness_pins.py
 7 กรณี synthetic ตรึง source fixture R275 Git blob df859b41af899aa287461f365809995bdecfcc42 จาก commit5b999e717b520fc29c008e206e1b048f42623578 แล้วคำนวณ SHA256 expected edges แบบ JSON serialization ที่ระบุ. Self digest ตรง6/7, adjacency5/7, declared pin2/7, actual independent digest1/7, strict combined1/7. Self-ref/middle hash ที่คำนวณใหม่ไม่เท่ากับ pin จาก blob อิสระ; ไม่ใช่ลายเซ็นหรือ compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_edge_witness_independent_blob_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_edge_witness_independent_blob_binding.py' -v`; [fixture](./aisu_review_edge_witness_independent_blob_binding_fixture.json).
+
+## AISU-R277: manifest pin ต้องตรง path/revision/blob อิสระ
+
+7 กรณี synthetic อ้าง exact R276 prior commit c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042 blob b2d577e2a16f1a7c140057137fb23d45e5ef06bb. ตรวจ path5/7, revision5/7, declared blob6/7, actual source bytes7/7 แต่ strict manifest1/7. ไบต์ที่ถูก pin อย่างเดียวไม่ยืนยัน candidate path/revision; shortened revision และ extra authority field ไม่ผ่าน. ไม่ใช่ลายเซ็น/compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_witness_manifest_exact_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_witness_manifest_exact_scope.py' -v`; [fixture](./aisu_review_witness_manifest_exact_scope_fixture.json).

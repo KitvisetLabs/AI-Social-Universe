@@ -1,0 +1,76 @@
+{
+  "scope": "Synthetic witness manifest declarations checked against independent prior Git pin",
+  "expected_manifest": {
+    "path": "research/architecture/aisu_review_edge_witness_independent_blob_binding_fixture.json",
+    "revision": "c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042",
+    "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "manifest": {
+        "path": "research/architecture/aisu_review_edge_witness_independent_blob_binding_fixture.json",
+        "revision": "c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042",
+        "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb"
+      }
+    },
+    {
+      "id": "wrong-path",
+      "manifest": {
+        "path": "research/architecture/other.json",
+        "revision": "c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042",
+        "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb"
+      }
+    },
+    {
+      "id": "different-revision",
+      "manifest": {
+        "path": "research/architecture/aisu_review_edge_witness_independent_blob_binding_fixture.json",
+        "revision": "5b999e717b520fc29c008e206e1b048f42623578",
+        "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb"
+      }
+    },
+    {
+      "id": "wrong-blob",
+      "manifest": {
+        "path": "research/architecture/aisu_review_edge_witness_independent_blob_binding_fixture.json",
+        "revision": "c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042",
+        "git_blob": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "id": "short-revision",
+      "manifest": {
+        "path": "research/architecture/aisu_review_edge_witness_independent_blob_binding_fixture.json",
+        "revision": "c2487e1",
+        "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb"
+      }
+    },
+    {
+      "id": "missing-path",
+      "manifest": {
+        "revision": "c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042",
+        "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb"
+      }
+    },
+    {
+      "id": "extra-authority",
+      "manifest": {
+        "path": "research/architecture/aisu_review_edge_witness_independent_blob_binding_fixture.json",
+        "revision": "c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042",
+        "git_blob": "b2d577e2a16f1a7c140057137fb23d45e5ef06bb",
+        "authority": true
+      }
+    }
+  ],
+  "expected_counts": {
+    "path_match": 5,
+    "revision_match": 5,
+    "claimed_blob_match": 6,
+    "actual_source_blob_match": 7,
+    "strict_manifest": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
