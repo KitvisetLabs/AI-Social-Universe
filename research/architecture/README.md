@@ -1364,3 +1364,9 @@ Reproduce `python scripts/analyze_aisu_review_numeric_declaration_bounds.py`, `p
 Reproduce `python scripts/analyze_aisu_review_numeric_endpoint_semantics.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_endpoint_semantics.py' -v`; [fixture](./aisu_review_numeric_endpoint_semantics_fixture.json).
 
 [แนวทางวิจัย 16 คิวและการส่งต่องาน](../../OWNER_RESEARCH_PROCESSING_2026-12-31.md) — A10 คิวหลักเดิม ไม่ใช้เครดิตจาก B5 แทน.
+
+## AISU-R239: ธงรวมจุดปลายต้องเป็น Boolean จริง
+
+ต่อจาก R238 ([head ก่อนเพิ่มคู่มือ](https://github.com/KitvisetLabs/AI-Social-Universe/commit/c7bf8b800a05836e4125b149df27860687d12ff8)) 6 กรณีสังเคราะห์: Python เปรียบคู่แบบหลวมตรง6/6, truthiness ผ่าน5/6, equality true/false ผ่าน4/6 แต่ชนิด Boolean จริง1/6 และครบทุกข้อ1/6. ตัวเลข1/0 เท่ากับ true/false แบบหลวม; null เป็น falsey; string false เป็น truthy; ไม่มีสิทธิ ตัวตน อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจชนิดค่าช่วงกับธง Boolean พร้อมกัน. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_endpoint_boolean_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_endpoint_boolean_scope.py' -v`; [fixture](./aisu_review_endpoint_boolean_scope_fixture.json).
