@@ -1394,3 +1394,9 @@ Reproduce `python scripts/analyze_aisu_review_large_integer_exact_scope.py`, `py
 ต่อจาก [R242](https://github.com/KitvisetLabs/AI-Social-Universe/commit/76be79addb68f6cfd8a103455d9a3fd3a9efd4ca) 6 ตัวแทน JSON สังเคราะห์: float เท่ากับ1 ทั้ง6, Decimal เท่ากับ1 เพียง4, float แปลงกลับไบต์เดิม1, Decimal แปลงกลับไบต์เดิม5, แต่ตรงไบต์ canonical อิสระ1. 1e0 แปลงกลับเป็น1 แม้ค่าตรง; ค่าข้าง1 ทั้งสองถูก float ปัดเป็น1.0. ไม่ใช่ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ representation ของจำนวนเต็มหลังแปลงกลับในคู่เอกสาร. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_decimal_roundtrip_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_decimal_roundtrip_scope.py' -v`; [fixture](./aisu_review_decimal_roundtrip_scope_fixture.json).
+
+## AISU-R244: ศูนย์มีเครื่องหมายและรูปแบบที่ไม่เท่ากัน
+
+ต่อจาก [R243](https://github.com/KitvisetLabs/AI-Social-Universe/commit/cdbc9251c167f6b20e6106750877ca0e1852df03) 6 JSON สังเคราะห์: 0,-0,0.0,-0.0,0e0,-0e0. ค่าเท่าศูนย์6/6, int2/6; default parser พบเครื่องหมายลบ2/6 (เสีย -0), float และ Decimal3/6; แปลงกลับไบต์เดิม default3/6 float2/6 Decimal4/6; canonical อิสระ1/6. การรักษาเครื่องหมายไม่ใช่การรักษาไบต์; integer equality ไม่บอกเครื่องหมายเดิม. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ representation เครื่องหมายร่วมกับ witness. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_signed_zero_roundtrip_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_signed_zero_roundtrip_scope.py' -v`; [fixture](./aisu_review_signed_zero_roundtrip_scope_fixture.json).
