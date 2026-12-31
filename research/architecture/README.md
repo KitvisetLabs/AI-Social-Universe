@@ -1484,3 +1484,9 @@ Reproduce `python scripts/analyze_aisu_review_missing_null_context_scope.py`, `p
 7 กรณีสังเคราะห์ expected annotations [] ต้องปรากฏชัด. falsy default6/7, key ปรากฏ6/7, type list2/7, exact explicit empty array1/7. Missing, null, "", {}, false ไม่เท่ากับ []; [null] เป็น list แต่ไม่ว่าง. เป็นการตรวจเอกสารไม่ใช่สิทธิ อำนาจ ตัวตนจริง หรือ deployment. M01/M11/M17, PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_annotation_empty_collection_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_annotation_empty_collection_scope.py' -v`; [fixture](./aisu_review_annotation_empty_collection_scope_fixture.json).
+
+## AISU-R259: annotation member ชนิดและลำดับต้องตรง witness
+
+8 กรณีสังเคราะห์ expected ["alpha","1"] ตามลำดับ. type list7/8, สมาชิก string ทุกตัว4/8, coercion เป็นข้อความและ sort ตรง3/8, exact ordered1/8. สลับลำดับหรือเลข int1 อาจตรงหลัง coercion/sort แต่ไม่ใช่ witness; bool/null/blank/duplicate/object ไม่ใช่หลักฐานเดียวกัน. ใช้ตรวจเอกสารสังเคราะห์เท่านั้น ไม่มีตัวตนจริง อำนาจ หรือ deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_annotation_member_order_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_annotation_member_order_scope.py' -v`; [fixture](./aisu_review_annotation_member_order_scope_fixture.json).
