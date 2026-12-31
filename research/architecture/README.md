@@ -1272,3 +1272,9 @@ Reproduce `python scripts/analyze_aisu_review_ordered_manifest_scope.py`, `pytho
 สังเคราะห์ต่อจาก [R222](https://github.com/KitvisetLabs/AI-Social-Universe/commit/a1ebbb56b1bf076476f1707c07dc55e050606a57): 6 กรณีเอกสารสามขั้นตอนและ prefix สองขั้นตอน. คู่เอกสารตรงกัน 5/6 ผ่านขอบเขตผู้ส่ง3/6 แต่ผ่านขอบเขตอิสระ2/6. สองเอกสารตัดขั้นตอนท้ายตรงกันไม่ผ่าน full; เปลี่ยนชื่อขอบเขตเป็น prefix ทั้งคู่ผ่านเฉพาะเกณฑ์ผู้ส่ง; ส่วนเกินและเอกสารขาดไม่ผ่าน. ขอบเขต prefix ที่ประกาศล่วงหน้าถูกต้องแต่ไม่ใช่หลักฐานจบงานครบชุด. ไม่มีสิทธิ ตัวตน อำนาจ การอนุญาตหรือระบบจริง. M01/M11/M17 ถัดไปตรวจรอยต่อ prefix/full ที่มี record อิสระ. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_prefix_completion_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_prefix_completion_scope.py' -v`; [fixture](./aisu_review_prefix_completion_scope_fixture.json).
+
+## AISU-R224: จุดต่อเอกสารย่อยต้องมีบันทึกอิสระแม้เนื้อหาครบ
+
+กรณีสังเคราะห์ 6 ต่อจาก [R223](https://github.com/KitvisetLabs/AI-Social-Universe/commit/2244f4aae210ea639dbd2a0a56dcef5159598b05): prefix สองขั้น+suffix หนึ่งขั้น. คู่เอกสารตรงกัน4/6, เมื่อต่อเนื้อหาตรงเต็ม3/6, แต่จุดต่ออิสระตรง1/6. จุดต่อผิดหรือไม่มี แม้เนื้อหาครบไม่ผ่าน; ขั้นตอนซ้ำไม่ผ่าน completeness. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาต การใช้งานจริงหรือคุณธรรม. M01/M11/M17 ต่อไปตรวจจุดต่อหลายช่วงและการซ้ำของขั้นตอน. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_prefix_full_boundary_record.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_prefix_full_boundary_record.py' -v`; [fixture](./aisu_review_prefix_full_boundary_record_fixture.json).

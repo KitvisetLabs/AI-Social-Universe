@@ -1,0 +1,138 @@
+{
+  "round": "AISU-R224",
+  "scope": "local synthetic documentation only",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s2-to-s3"
+      },
+      "witness": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s2-to-s3"
+      }
+    },
+    {
+      "id": "co_wrong_boundary",
+      "candidate": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s1-to-s3"
+      },
+      "witness": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s1-to-s3"
+      }
+    },
+    {
+      "id": "co_absent_boundary",
+      "candidate": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": null
+      },
+      "witness": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": null
+      }
+    },
+    {
+      "id": "co_overlap",
+      "candidate": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s2",
+          "s3"
+        ],
+        "boundary": "s2-to-s3"
+      },
+      "witness": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s2",
+          "s3"
+        ],
+        "boundary": "s2-to-s3"
+      }
+    },
+    {
+      "id": "wrong_witness",
+      "candidate": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s2-to-s3"
+      },
+      "witness": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s1-to-s3"
+      }
+    },
+    {
+      "id": "missing",
+      "candidate": {
+        "prefix": [
+          "s1",
+          "s2"
+        ],
+        "suffix": [
+          "s3"
+        ],
+        "boundary": "s2-to-s3"
+      },
+      "witness": null
+    }
+  ],
+  "actual_authority": null
+}

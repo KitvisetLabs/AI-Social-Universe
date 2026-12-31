@@ -921,3 +921,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_prefix_completion_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_prefix_completion_scope.py' -v
+
+      - name: Check aisu review prefix full boundary record
+        run: |
+          python scripts/analyze_aisu_review_prefix_full_boundary_record.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_prefix_full_boundary_record.py' -v
