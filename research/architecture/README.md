@@ -1502,3 +1502,9 @@ Reproduce `python scripts/analyze_aisu_review_nested_member_field_scope.py`, `py
 7 กรณีสังเคราะห์: last-wins ตรง4/7, NFKC last-wins5/7, raw unique4/7, strict ordered exact1/7. Duplicate ก่อน/หลังอาจเปลี่ยนผลตามลำดับ; duplicate ค่าเดิมก็ยังไม่ใช่ witness เดียว; fullwidth alias ไม่ใช่ raw canonical. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_nested_duplicate_label_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_duplicate_label_scope.py' -v`; [fixture](./aisu_review_nested_duplicate_label_scope_fixture.json).
+
+## AISU-R262: label canonical ต้องเก็บ namespace ของ source แยกจาก projection
+
+7 กรณีสังเคราะห์ NFKC label projection ตรง7/7 แต่ unique normalized label5/7, unique (source,label)6/7 และ exact ordered1/7. แหล่งต่างกันอาจมีชื่อ canonical เดียวกันแต่ต้องเก็บต้นทางแยก; ชนภายในแหล่งเดียวกัน hold; สลับแหล่ง/ลำดับไม่ได้รับรอง witness เดิม. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_nested_source_label_collision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_source_label_collision.py' -v`; [fixture](./aisu_review_nested_source_label_collision_fixture.json).
