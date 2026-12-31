@@ -1526,3 +1526,9 @@ Reproduce `python scripts/analyze_aisu_review_source_delimiter_tuple_scope.py`, 
 7 กรณีสังเคราะห์ raw ["Café","A|B"] 14 codepoints แต่15 UTF-8 bytes. Byte-length declaration ตรง6/7, parsed tuple4/7, NFKC tuple6/7, raw bytes2/7, strict frame1/7. Escape/space/decomposed/fullwidth อาจมีความหมายเชิงข้อความเดียวกัน แต่ไม่ใช่ raw witness; raw ตรงแต่ประกาศ14 แทน15 ต้อง hold. ไม่ใช่ตัวตน/สิทธิ/authority/deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_json_tuple_byte_frame_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_json_tuple_byte_frame_scope.py' -v`; [fixture](./aisu_review_json_tuple_byte_frame_scope_fixture.json).
+
+## AISU-R266: prefix JSON parse และชื่อ field ซ้ำไม่ใช่ frame ตรง
+
+8 กรณีสังเคราะห์ object ที่บรรจุ tuple ["A","B"]: prefix decoder ตรง6/8, full default parser ตรง5/8, full unique-name parser ผ่าน5/8 แต่ raw exact1/8. Trailing object หลัง JSON แรกไม่ใช่ frame เดียว; duplicate key แม้ค่าซ้ำหรือ last-wins ตรงก็ต้อง hold. การ parse ได้ไม่เท่ากับ raw witness หรืออำนาจจริง. ไม่มีตัวตน สิทธิ หรือ deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_json_trailing_duplicate_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_json_trailing_duplicate_scope.py' -v`; [fixture](./aisu_review_json_trailing_duplicate_scope_fixture.json).
