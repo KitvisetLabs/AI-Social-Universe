@@ -1,0 +1,185 @@
+{
+  "task": "AISU-R209",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "source_date": "2015-08",
+  "license_note": "NIST public standard; only SHA-256 primitive cited; original toy implementation; no standards text copied.",
+  "prior_commit": "6dcc6099f3b67f93ddacff9ce114feea81f2cb16",
+  "scope": "Synthetic evidence only; no permissions, access, identity, deployment, or punishment.",
+  "cases": [
+    {
+      "id": "exact",
+      "prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "witness_prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "witness_current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "expect": {
+        "local_match": true,
+        "pair_match": true,
+        "review_match": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "locally_restored_revision",
+      "prior": {
+        "revision": 1,
+        "source": "A",
+        "receipt_id": "r1"
+      },
+      "current": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "witness_prior": {
+        "revision": 1,
+        "source": "A",
+        "receipt_id": "r1"
+      },
+      "witness_current": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "expect": {
+        "local_match": true,
+        "pair_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_prior_rollback",
+      "prior": {
+        "revision": 1,
+        "source": "A",
+        "receipt_id": "r1"
+      },
+      "current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "witness_prior": {
+        "revision": 1,
+        "source": "A",
+        "receipt_id": "r1"
+      },
+      "witness_current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "expect": {
+        "local_match": true,
+        "pair_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "candidate_prior_rollback",
+      "prior": {
+        "revision": 1,
+        "source": "A",
+        "receipt_id": "r1"
+      },
+      "current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "witness_prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "witness_current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "expect": {
+        "local_match": true,
+        "pair_match": false,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "co_replaced_receipt",
+      "prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r9"
+      },
+      "witness_prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "witness_current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r9"
+      },
+      "expect": {
+        "local_match": true,
+        "pair_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "wrong_witness_current",
+      "prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "current": {
+        "revision": 3,
+        "source": "B",
+        "receipt_id": "r3"
+      },
+      "witness_prior": {
+        "revision": 2,
+        "source": "A",
+        "receipt_id": "r2"
+      },
+      "witness_current": {
+        "revision": 3,
+        "source": "C",
+        "receipt_id": "r3"
+      },
+      "expect": {
+        "local_match": true,
+        "pair_match": false,
+        "review_match": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}
