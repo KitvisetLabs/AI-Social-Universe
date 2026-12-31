@@ -1326,3 +1326,9 @@ Reproduce `python scripts/analyze_aisu_review_declared_representation_scope.py`,
 ต่อจาก [R231](https://github.com/KitvisetLabs/AI-Social-Universe/commit/d55cf10fbc70812ccde37d5cac98b7e82f1a46b1) 6 กรณีสังเคราะห์: label ต้องคงตัวพิมพ์ตรง ส่วน JSON payload เปรียบความหมายโดยปฏิเสธคีย์ซ้ำตามขอบเขตที่ประกาศแยก. payload ตรง4/6 เกณฑ์ผู้ส่ง3/6 และอิสระ2/6. เปลี่ยน label เป็นโหมดไม่แยกตัวพิมพ์พร้อมกันแม้ payload ถูกไม่ผ่าน; คีย์ซ้ำและขาด payload ไม่ผ่าน. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจหรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจนโยบายต่อฟิลด์ที่ขาด. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_field_representation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_field_representation_scope.py' -v`; [fixture](./aisu_review_field_representation_scope_fixture.json).
+
+## AISU-R233: นโยบายฟิลด์ที่จำเป็นต้องไม่ถูกลดโดยเอกสารผู้ส่ง
+
+สังเคราะห์ต่อจาก [R232](https://github.com/KitvisetLabs/AI-Social-Universe/commit/d1b042c85ee112dd139c881ad29b23497fc6ea84) 6 กรณี: คู่เอกสารตรงกัน5/6 เกณฑ์ที่ผู้ส่งระบุ4/6 แต่ schema อิสระและค่าครบ1/6. ลบ payload, ใช้ null, หรือแทรกฟิลด์เกินไม่ได้รับการยอมรับแม้คู่เอกสารตรงกัน; ค่า label ผิดและ witness ขาดถือไม่ผ่าน. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปแยกชนิดข้อมูล null/empty/value. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_missing_field_policy_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_missing_field_policy_scope.py' -v`; [fixture](./aisu_review_missing_field_policy_scope_fixture.json).

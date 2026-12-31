@@ -1,0 +1,106 @@
+{
+  "round": "AISU-R233",
+  "scope": "synthetic only",
+  "cases": [
+    {
+      "id": "exact",
+      "required": [
+        "label",
+        "payload"
+      ],
+      "candidate": {
+        "label": "x",
+        "payload": {
+          "a": 1
+        }
+      },
+      "witness": {
+        "label": "x",
+        "payload": {
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "co_missing_payload",
+      "required": [
+        "label"
+      ],
+      "candidate": {
+        "label": "x"
+      },
+      "witness": {
+        "label": "x"
+      }
+    },
+    {
+      "id": "co_null_payload",
+      "required": [
+        "label"
+      ],
+      "candidate": {
+        "label": "x",
+        "payload": null
+      },
+      "witness": {
+        "label": "x",
+        "payload": null
+      }
+    },
+    {
+      "id": "co_extra_field",
+      "required": [
+        "label",
+        "payload"
+      ],
+      "candidate": {
+        "label": "x",
+        "payload": {
+          "a": 1
+        },
+        "surplus": true
+      },
+      "witness": {
+        "label": "x",
+        "payload": {
+          "a": 1
+        },
+        "surplus": true
+      }
+    },
+    {
+      "id": "wrong_label",
+      "required": [
+        "label",
+        "payload"
+      ],
+      "candidate": {
+        "label": "y",
+        "payload": {
+          "a": 1
+        }
+      },
+      "witness": {
+        "label": "y",
+        "payload": {
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "missing_witness",
+      "required": [
+        "label",
+        "payload"
+      ],
+      "candidate": {
+        "label": "x",
+        "payload": {
+          "a": 1
+        }
+      },
+      "witness": null
+    }
+  ],
+  "actual_authority": null
+}
