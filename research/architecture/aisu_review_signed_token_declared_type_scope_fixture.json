@@ -1,0 +1,73 @@
+{
+  "round": "AISU-R246",
+  "scope": "synthetic documentary signed token and declared type",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "token": "-0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "-0",
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "co_positive",
+      "candidate": {
+        "token": "0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "0",
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "co_wrong_type",
+      "candidate": {
+        "token": "-0",
+        "declared_type": "decimal"
+      },
+      "witness": {
+        "token": "-0",
+        "declared_type": "decimal"
+      }
+    },
+    {
+      "id": "co_decimal_token",
+      "candidate": {
+        "token": "-0.0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "-0.0",
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "witness_type",
+      "candidate": {
+        "token": "-0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "-0",
+        "declared_type": "decimal"
+      }
+    },
+    {
+      "id": "witness_token",
+      "candidate": {
+        "token": "-0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "-0e0",
+        "declared_type": "int"
+      }
+    }
+  ],
+  "actual_authority": null
+}
