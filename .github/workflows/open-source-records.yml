@@ -1206,3 +1206,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_same_path_distinct_blob_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_same_path_distinct_blob_scope.py' -v
+
+      - name: Check aisu review workflow prefix mutation scope
+        run: |
+          python scripts/analyze_aisu_review_workflow_prefix_mutation_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_workflow_prefix_mutation_scope.py' -v

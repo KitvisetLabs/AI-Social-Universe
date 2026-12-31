@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic in-memory mutation controls over independently pinned workflow documentary bytes; no workflow execution or permission",
+  "pins_path": "research/architecture/aisu_review_same_path_distinct_blob_scope_fixture.json",
+  "pins_blob": "b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c",
+  "cases": [
+    {
+      "id": "canonical",
+      "transform": "none"
+    },
+    {
+      "id": "old-mutated",
+      "transform": "old"
+    },
+    {
+      "id": "append-mutated",
+      "transform": "append"
+    },
+    {
+      "id": "truncated",
+      "transform": "truncate"
+    },
+    {
+      "id": "trailing",
+      "transform": "trailing"
+    },
+    {
+      "id": "both-mutated",
+      "transform": "both"
+    },
+    {
+      "id": "old-only",
+      "transform": "old-only"
+    }
+  ],
+  "expected_counts": {
+    "old_prefix_exact": 5,
+    "append_segment_exact": 2,
+    "full_length_exact": 4,
+    "full_blob_exact": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

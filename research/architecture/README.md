@@ -1616,3 +1616,9 @@ Reproduce `python scripts/analyze_aisu_review_same_blob_revision_scope.py`, `pyt
 GitHub readback .github/workflows/open-source-records.yml ที่ R278 commit98ae0d880a46e4d3d10e356f8b9184e4590f7828 blob c8f25b6c2192eff222153dfe01c1d03b452b0412 และ R279 commit71de81bd67cc20acdc2dd800373ff564c3d7e589 blob5752992ac0226c23e11f254d73c78e0b56b1683b. Prefix ก่อนหน้าเหมือนเดิม และเพิ่ม248 byte ตาม step check R279; CI ตรวจ exact Git blob สอง prefix โดยไม่อ้างว่า current path เป็น revision เก่า. Path เดียวไม่ใช่ pin เนื้อหาเดียว; ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_same_path_distinct_blob_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_same_path_distinct_blob_scope.py' -v`; [fixture](./aisu_review_same_path_distinct_blob_scope_fixture.json).
+
+## AISU-R281: ทดสอบ mutation เฉพาะ byte prefix/append ในหน่วยความจำ
+
+ตรึง R280 fixture blob b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c ซึ่งบันทึก workflow สอง revision และ exact prefixes 68729/68977 bytes. 7 กรณีสังเคราะห์ mutation ในหน่วยความจำเท่านั้น: old prefix ตรง5/7, append segment2/7, full length4/7, full blob1/7, strict1/7. แก้ old, append, both, ตัดท้าย, เพิ่มท้ายหรือ old-only แยกกัน ไม่รัน workflow ที่แก้สมมติ ไม่อ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_workflow_prefix_mutation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_workflow_prefix_mutation_scope.py' -v`; [fixture](./aisu_review_workflow_prefix_mutation_scope_fixture.json).
