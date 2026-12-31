@@ -1,0 +1,77 @@
+{
+  "scope": "Synthetic independent byte append offset/length metadata over prior pinned documentary workflow bytes",
+  "pins_path": "research/architecture/aisu_review_same_path_distinct_blob_scope_fixture.json",
+  "pins_blob": "b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c",
+  "expected_boundary": {
+    "offset": 68729,
+    "length": 248
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "boundary": {
+        "offset": 68729,
+        "length": 248
+      },
+      "mutate": false
+    },
+    {
+      "id": "start-early",
+      "boundary": {
+        "offset": 68728,
+        "length": 249
+      },
+      "mutate": false
+    },
+    {
+      "id": "start-late",
+      "boundary": {
+        "offset": 68730,
+        "length": 247
+      },
+      "mutate": false
+    },
+    {
+      "id": "short",
+      "boundary": {
+        "offset": 68729,
+        "length": 247
+      },
+      "mutate": false
+    },
+    {
+      "id": "text-offset",
+      "boundary": {
+        "offset": "68729",
+        "length": 248
+      },
+      "mutate": false
+    },
+    {
+      "id": "old-byte-mutation",
+      "boundary": {
+        "offset": 68729,
+        "length": 248
+      },
+      "mutate": true
+    },
+    {
+      "id": "extra-field",
+      "boundary": {
+        "offset": 68729,
+        "length": 248,
+        "verified": true
+      },
+      "mutate": false
+    }
+  ],
+  "expected_counts": {
+    "coerced_end_match": 6,
+    "typed_values_match": 3,
+    "full_blob_match": 6,
+    "strict_boundary": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

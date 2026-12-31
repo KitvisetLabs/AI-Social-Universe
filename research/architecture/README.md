@@ -1622,3 +1622,9 @@ Reproduce `python scripts/analyze_aisu_review_same_path_distinct_blob_scope.py`,
 ตรึง R280 fixture blob b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c ซึ่งบันทึก workflow สอง revision และ exact prefixes 68729/68977 bytes. 7 กรณีสังเคราะห์ mutation ในหน่วยความจำเท่านั้น: old prefix ตรง5/7, append segment2/7, full length4/7, full blob1/7, strict1/7. แก้ old, append, both, ตัดท้าย, เพิ่มท้ายหรือ old-only แยกกัน ไม่รัน workflow ที่แก้สมมติ ไม่อ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_workflow_prefix_mutation_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_workflow_prefix_mutation_scope.py' -v`; [fixture](./aisu_review_workflow_prefix_mutation_scope_fixture.json).
+
+## AISU-R282: exact append offset/length แยกจาก end ที่บวกได้เท่ากัน
+
+7 กรณี synthetic ตรึง R280 fixture blob b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c และ exact old/new bytes. Expected offset68729,length248,end68977; end หลัง coercion ตรง6/7, typed offset/length3/7, full blob6/7, strict boundary1/7. เลื่อน offset และชดเชย length, string offset, extra field และ mutation byte ในหน่วยความจำไม่ผ่าน; ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_append_boundary_offset_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_append_boundary_offset_scope.py' -v`; [fixture](./aisu_review_append_boundary_offset_scope_fixture.json).
