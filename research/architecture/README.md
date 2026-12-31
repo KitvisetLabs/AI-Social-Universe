@@ -1442,3 +1442,9 @@ Reproduce `python scripts/analyze_aisu_review_unicode_label_normalization_scope.
 ต่อจาก [R250](https://github.com/KitvisetLabs/AI-Social-Universe/commit/2e32f50eb764b4660bd903d4c4ddfe90483101d8) 6 คู่สังเคราะห์: raw pair5/6, ชื่อ key ASCII ตรง3/6, ค่า NFC ตรง5/6, NFKC ทั้ง key/value ตรง6/6, ชื่อ key ตรงและค่า NFC ตรง2/6, ดิบตรงอิสระ1/6. fullwidth key ไม่ควรได้รับการแปลงให้เทียบเท่า key canonical เพียงเพราะ value ใช้ NFC. เป็นแบบทดสอบเอกสารสังเคราะห์ ไม่ใช่ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจการชนกันของ key หลัง normalization. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_key_value_normalization_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_key_value_normalization_scope.py' -v`; [fixture](./aisu_review_key_value_normalization_scope_fixture.json).
+
+## AISU-R252: ชื่อ key ต่างกันอาจชนหลัง normalization
+
+ต่อจาก R251, 6 กรณีสังเคราะห์เก็บคู่ key/value ดิบก่อนสร้าง dictionary: raw collision1/6, NFC2/6, NFKC4/6; NFKC set ตรง canonical5/6 แต่ strict exact key gate1/6. สองกรณี fullwidth collision สลับลำดับยังต้อง hold; การใช้ dictionary หลัง normalize อาจทับค่า X หรือ A ตามลำดับ. ไม่มีตัวตน สิทธิ อำนาจ หรือ deployment จริง. ต่อไปตรวจการเก็บ witness แยกจาก projection. PR3 unmerged; M01/M11/M17; A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_field_key_normalization_collision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_field_key_normalization_collision.py' -v`; [fixture](./aisu_review_field_key_normalization_collision_fixture.json).
