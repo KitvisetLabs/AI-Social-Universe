@@ -1176,3 +1176,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_migration_edge_context_binding.py
           python -m unittest discover -s scripts -p 'test_aisu_review_migration_edge_context_binding.py' -v
+
+      - name: Check aisu review migration adjacent witness pins
+        run: |
+          python scripts/analyze_aisu_review_migration_adjacent_witness_pins.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_migration_adjacent_witness_pins.py' -v

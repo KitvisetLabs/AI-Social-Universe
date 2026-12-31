@@ -1580,3 +1580,9 @@ Reproduce `python scripts/analyze_aisu_review_migration_chain_exact_edges.py`, `
 7 กรณี synthetic expected endpoints และ review ref พร้อม doc/source revision อิสระ. Ordered endpoints6/7, ordered doc/source context3/7, ordered review5/7, strict chain1/7. Doc ผิด, source revision ผิดหรือสลับ, review ผิด และ field compatible เพิ่มเองไม่ใช่ witness เดิม; metadata ไม่พิสูจน์ compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_migration_edge_context_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_migration_edge_context_binding.py' -v`; [fixture](./aisu_review_migration_edge_context_binding_fixture.json).
+
+## AISU-R275: predecessor/successor witness ที่ต่อกันเองยังไม่ใช่ pin อิสระ
+
+8 กรณี synthetic expected w1→w2→w3 กับ review M1/M2. Ordered endpoints6/8, adjacent linked5/8, ordered independent pins2/8, strict chain1/8. เปลี่ยน middle ทั้งสองเป็น w9 ทำให้ต่อกันได้แต่ไม่ตรง witness อิสระ; reverse/skip/start/end/ref ต่างต้อง hold. ไม่พิสูจน์ compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_migration_adjacent_witness_pins.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_migration_adjacent_witness_pins.py' -v`; [fixture](./aisu_review_migration_adjacent_witness_pins_fixture.json).
