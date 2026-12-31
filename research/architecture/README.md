@@ -1296,3 +1296,9 @@ Reproduce `python scripts/analyze_aisu_review_boundary_context_binding.py`, `pyt
 สังเคราะห์ต่อจาก [R226](https://github.com/KitvisetLabs/AI-Social-Universe/commit/aca77c2df66643078a7dfde0d0ab477b7b39664b) 6 กรณี: เอกสารคู่ตรง5/6 จุดต่อถูก4/6 บริบทต่างกัน3/6 แต่บทบาท+เวอร์ชันตรงหลักฐานอิสระ1/6. สลับต้นทาง/ปลายทางทั้งคู่หรือปลายทางค้างรุ่นแม้ต่างบริบทยังไม่ผ่าน; กลับทิศและใช้บทบาทซ้ำไม่ผ่าน. ไม่มีสิทธิ ตัวตน อำนาจ การอนุญาตหรือระบบจริง. M01/M11/M17 ต่อไปตรวจบทบาทและข้อมูลต้นฉบับที่ขาดแยกกัน. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_directional_context_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_directional_context_scope.py' -v`; [fixture](./aisu_review_directional_context_scope_fixture.json).
+
+## AISU-R228: เอกสารต้นทางและปลายทางต้องมีหลักฐานจริงในชุดทดสอบ
+
+สังเคราะห์ต่อจาก [R227](https://github.com/KitvisetLabs/AI-Social-Universe/commit/8044781facf2aecd8fd13a711f5b4a699f3bddf6) 6 กรณีไฟล์ชั่วคราว สร้างไฟล์เมื่อระบุและปล่อยให้ไม่มีเมื่อขาด. คู่ manifest ตรงหลักฐานอิสระ5/6 ไฟล์ทั้งสองมีจริง4/6 แต่ตรงตัวเนื้อหาอิสระ1/6. แยกขาดต้นทาง ขาดปลายทาง เอกสารค้างรุ่น และ witness ผิดจากกัน. เป็นไฟล์ทดสอบ ไม่ใช่ตัวตน สิทธิ อำนาจ การอนุญาตหรือระบบจริง. M01/M11/M17 ต่อไปตรวจเอกสารชื่อถูกแต่เนื้อหาไม่ตรง. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_source_document_presence_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_document_presence_scope.py' -v`; [fixture](./aisu_review_source_document_presence_scope_fixture.json).
