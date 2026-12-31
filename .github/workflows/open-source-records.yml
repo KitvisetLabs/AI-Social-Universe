@@ -1041,3 +1041,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_token_schema_preparse_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_token_schema_preparse_scope.py' -v
+
+      - name: Check aisu review token whitespace scope
+        run: |
+          python scripts/analyze_aisu_review_token_whitespace_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_token_whitespace_scope.py' -v

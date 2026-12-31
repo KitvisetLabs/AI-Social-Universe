@@ -1418,3 +1418,9 @@ Reproduce `python scripts/analyze_aisu_review_signed_token_declared_type_scope.p
 ต่อจาก [R246](https://github.com/KitvisetLabs/AI-Social-Universe/commit/c438bada8ff7bba6bd537af6cec6425ac5b2dd06) 6 คู่สังเคราะห์: คู่เอกสารตรง5/6 แต่ token เป็นข้อความทั้งคู่3/6, declared type เป็นข้อความ int ทั้งคู่5/6, schema ครบ2/6, parse เป็น int ทั้งคู่1/6 และ token -0 อิสระครบ1/6. null/ตัวเลข/array ต้องไม่ถูกแปลงเป็นข้อความเอง การประกาศ int เป็นตัวเลขก็ไม่ผ่าน; ข้อความ malformed ผ่าน schema แต่ parser ปฏิเสธ. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ whitespace/padded token ที่ parser ยอมรับแต่รูปแบบไม่ตรง. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_token_schema_preparse_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_token_schema_preparse_scope.py' -v`; [fixture](./aisu_review_token_schema_preparse_scope_fixture.json).
+
+## AISU-R248: ช่องว่างที่ parser ยอมรับไม่ใช่ token ต้นฉบับ
+
+ต่อจาก [R247](https://github.com/KitvisetLabs/AI-Social-Universe/commit/93296e63ce9c0979ef297484fc1b1c02c16098a8) 6 คู่สังเคราะห์: คู่ไบต์ตรง5/6, strip แล้วตรง -0 ทั้งคู่5/6, JSON parser ให้ int0 ทั้งคู่4/6, ตรง token อิสระทั้งคู่1/6. ช่องว่าง ASCII หน้า/ท้ายอาจผ่าน parser แต่ NBSP ไม่ผ่านแม้ strip ออกได้; ช่องว่างภายใน - 0 ไม่ผ่าน. ไม่แก้ token ก่อนตรวจหลักฐาน. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ Unicode minus และ ASCII sign แยก. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_token_whitespace_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_token_whitespace_scope.py' -v`; [fixture](./aisu_review_token_whitespace_scope_fixture.json).
