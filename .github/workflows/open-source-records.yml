@@ -1116,3 +1116,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_nested_source_label_collision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_nested_source_label_collision.py' -v
+
+      - name: Check aisu review source canonicalization collision
+        run: |
+          python scripts/analyze_aisu_review_source_canonicalization_collision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_canonicalization_collision.py' -v

@@ -1508,3 +1508,9 @@ Reproduce `python scripts/analyze_aisu_review_nested_duplicate_label_scope.py`, 
 7 กรณีสังเคราะห์ NFKC label projection ตรง7/7 แต่ unique normalized label5/7, unique (source,label)6/7 และ exact ordered1/7. แหล่งต่างกันอาจมีชื่อ canonical เดียวกันแต่ต้องเก็บต้นทางแยก; ชนภายในแหล่งเดียวกัน hold; สลับแหล่ง/ลำดับไม่ได้รับรอง witness เดิม. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_nested_source_label_collision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_source_label_collision.py' -v`; [fixture](./aisu_review_nested_source_label_collision_fixture.json).
+
+## AISU-R263: canonicalization ของ source string ทำให้ namespace ต่างชนกันได้
+
+7 กรณีสังเคราะห์ raw คู่ (source,label) ไม่ซ้ำ7/7 แต่ canonical pair set ตรง6/7, unique canonical5/7, raw source set4/7, strict ordered1/7. Fullwidth source และ label อาจชนกันหลัง NFKC แม้ raw ไม่ซ้ำ; raw source แยกจาก projection และไม่รับเป็น authority. ไม่มีตัวตน สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_source_canonicalization_collision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_canonicalization_collision.py' -v`; [fixture](./aisu_review_source_canonicalization_collision_fixture.json).
