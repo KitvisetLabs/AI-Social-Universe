@@ -1460,3 +1460,9 @@ Reproduce `python scripts/analyze_aisu_review_projection_witness_preservation.py
 Git blob pin ของ fixture R253 อ่านจาก commit c2fe3bf8d522f354075d416fc24fd1d30aa837e0 คือ 18a92e16a02433e3a15cab1b41c2de27d7e173f8. 6 กรณี synthetic: digest ที่ประกาศตรง bytes candidate5/6, digest ที่ประกาศตรง pin2/6, digest ของ bytes ตรง pin1/6, รวม1/6; เพิ่ม newline, minify, reverse cases, แก้ scope แล้วคำนวณ digest ใหม่อาจตรง self-claim แต่ไม่ตรง pin อิสระ. เป็นการตรวจความคงเดิมของ blob ไม่ใช่ลายเซ็นหรืออำนาจจริง/permission/deployment. M01/M11/M17, PR3 unmerged, A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_independent_digest_witness.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_witness.py' -v`; [fixture](./aisu_review_independent_digest_witness_fixture.json).
+
+## AISU-R255: context เอกสารและ revision ต้องตรงแยกจาก digest
+
+6 กรณีสังเคราะห์ยึด Git blob R253 อิสระ 18a92e16a02433e3a15cab1b41c2de27d7e173f8: digest ตรง5/6 แต่ document ID ตรง4/6, revision4/6, purpose5/6; รวมครบ1/6. ไบต์เดียวกันแต่คนละเอกสาร รุ่น หรือวัตถุประสงค์ไม่เท่ากับ context อิสระ. ไม่ใช่สิทธิจริง ตัวตนจริง ลายเซ็น หรือการใช้งานจริง. M01/M11/M17 PR3 unmerged; A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_digest_document_context.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_digest_document_context.py' -v`; [fixture](./aisu_review_digest_document_context_fixture.json).
