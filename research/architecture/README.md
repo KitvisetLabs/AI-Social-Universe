@@ -1550,3 +1550,9 @@ Reproduce `python scripts/analyze_aisu_review_nested_key_normalization_policy.py
 6 กรณี synthetic expected ชื่อ key exact และ value NFC. Self-declared policy ทำให้ match5/6 แต่ payload ภายใต้ policy อิสระ3/6, declaration ตรง3/6, combined2/6 (canonical และ decomposed value ที่อนุญาต). Fullwidth key/value และเปลี่ยน policy แม้ payload เท่าเดิมไม่ผ่าน. เป็นการตรวจเอกสาร ไม่ใช่ตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_independent_mixed_normalization_policy.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_mixed_normalization_policy.py' -v`; [fixture](./aisu_review_independent_mixed_normalization_policy_fixture.json).
+
+## AISU-R270: declaration ของ policy ต้องมีชื่อ/ชนิด/ค่าที่อิสระและไม่ซ้ำ
+
+8 กรณี synthetic expected pairs keys=exact, values=NFC. Last-wins map ตรง4/8, NFKC last-wins6/8, unique exact key names5/8, strict declaration map2/8 (canonical/reordered), raw ordered1/8. Duplicate field แม้ค่าเดิม, fullwidth alias, int และชื่อ policy ไม่รู้จักต้อง hold; map order ต่างจาก raw witness order. ไม่ใช่สิทธิจริงหรือ authority/deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_policy_declaration_schema_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_policy_declaration_schema_scope.py' -v`; [fixture](./aisu_review_policy_declaration_schema_scope_fixture.json).
