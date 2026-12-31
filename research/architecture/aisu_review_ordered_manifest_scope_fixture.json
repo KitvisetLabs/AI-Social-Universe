@@ -1,0 +1,142 @@
+{
+  "round": "AISU-R222",
+  "scope": "synthetic documentary handoff only",
+  "cases": [
+    {
+      "id": "ordered_exact",
+      "mode": "ordered",
+      "candidate": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ]
+    },
+    {
+      "id": "ordered_reversed",
+      "mode": "ordered",
+      "candidate": [
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ]
+    },
+    {
+      "id": "unordered_reversed",
+      "mode": "unordered",
+      "candidate": [
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ]
+    },
+    {
+      "id": "co_mode_downgrade",
+      "mode": "unordered",
+      "candidate": [
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ]
+    },
+    {
+      "id": "wrong_mapping",
+      "mode": "ordered",
+      "candidate": [
+        [
+          "old-a",
+          "new-b"
+        ],
+        [
+          "old-b",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-b"
+        ],
+        [
+          "old-b",
+          "new-a"
+        ]
+      ]
+    },
+    {
+      "id": "missing",
+      "mode": "ordered",
+      "candidate": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ],
+      "witness": null
+    }
+  ],
+  "actual_authority": null
+}

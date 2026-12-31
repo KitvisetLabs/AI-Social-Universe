@@ -1260,3 +1260,9 @@ Reproduce `python scripts/analyze_aisu_review_scope_translation_manifest.py`, `p
 กรณีสังเคราะห์เท่านั้น: R220 ขยายเป็น 2 คู่ป้ายสมมติและ 6 กรณี เอกสารเรียงลำดับตรงกัน 4/6 ชุดตรงกัน 5/6 แต่เส้นทางซ้ำและปลายทางชนกันไม่ผ่านความเป็นหนึ่งต่อหนึ่ง แม้สองเอกสารตรงกัน; สลับปลายทางทั้งสองแม้หนึ่งต่อหนึ่งยังผิดคู่ที่ประกาศไว้ ส่วนลำดับกลับกันผ่านเฉพาะนิยามชุดไม่เรียงลำดับที่ประกาศล่วงหน้า จึงตรงหลักฐานอิสระ 2/6 ไม่ได้ใช้สำหรับเหตุการณ์ที่ต้องเรียงลำดับ. [R220](https://github.com/KitvisetLabs/AI-Social-Universe/commit/11710ea0229e1b5142f7816190049e93a7c89b56); M01/M11/M17 ต่อไปทดสอบ manifest ที่ประกาศลำดับแยกจากชุด. ไม่พิสูจน์สิทธิจริง ตัวตน อำนาจ การอนุญาต คุณธรรม หรือการใช้งานระบบ. PR3 ยังไม่ merge [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_translation_route_uniqueness.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_translation_route_uniqueness.py' -v`; [fixture](./aisu_review_translation_route_uniqueness_fixture.json).
+
+## AISU-R222: แยก manifest แบบเรียงลำดับกับแบบชุด
+
+กรณีสังเคราะห์ 6 กรณี ต่อจาก [R221](https://github.com/KitvisetLabs/AI-Social-Universe/commit/84e2dcd4b99386509d8da735f51c95c0d31ad590): เปรียบเทียบป้ายสมมติ 2 คู่ที่ต้องคงลำดับหรือไม่ต้องเรียงตามขอบเขตที่ประกาศไว้ต่างหาก. ตรงตามนิยามผู้ส่ง 3/6 แต่ตรงขอบเขตอิสระ 2/6; การเปลี่ยนโหมด ordered เป็น unordered พร้อมกลับลำดับทำให้ผ่านเฉพาะเกณฑ์ผู้ส่ง แต่ไม่ผ่าน manifest อิสระ. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือการใช้งานจริง. M01/M11/M17 ต่อไปทดสอบ prefix scope กับ full sequence; PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_ordered_manifest_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_ordered_manifest_scope.py' -v`; [fixture](./aisu_review_ordered_manifest_scope_fixture.json).
