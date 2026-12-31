@@ -1646,3 +1646,9 @@ Reproduce `python scripts/analyze_aisu_review_segment_label_digest_binding.py`, 
 7 กรณี synthetic ตรึง R280 prior workflow prefixes; expected SHA256 ของรายการ envelope {label,offset,length,digest} ตาม JSON serialization และ order ที่ระบุ. Self envelope claim6/7, content digest set5/7, declared independent pin2/7, actual envelope pin1/7, strict1/7. สลับ label/reorder/shift/byte mutation/extra field/stale claim แยกกัน; digest set หรือ self hash ไม่รับรอง context. ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_segment_envelope_digest_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_segment_envelope_digest_scope.py' -v`; [fixture](./aisu_review_segment_envelope_digest_scope_fixture.json).
+
+## AISU-R286: hash algorithm และ serialization declaration ต้องตรง pin อิสระ
+
+6 กรณีสังเคราะห์จาก R280 exact workflow prefixes. Self claim5/6, algorithm exact4/6, serialization exact3/6, actual independent digest2/6, strict1/6. SHA256 alias คืน digest เดียวแต่ declaration ไม่ตรง; SHA512, pretty/insertion serialization และ stale claim ไม่รับรอง context. ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_hash_serialization_declaration.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_hash_serialization_declaration.py' -v`; [fixture](./aisu_review_hash_serialization_declaration_fixture.json).

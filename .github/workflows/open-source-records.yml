@@ -1231,3 +1231,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_segment_envelope_digest_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_segment_envelope_digest_scope.py' -v
+
+      - name: Check aisu review hash serialization declaration
+        run: |
+          python scripts/analyze_aisu_review_hash_serialization_declaration.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_hash_serialization_declaration.py' -v
