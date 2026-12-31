@@ -1490,3 +1490,9 @@ Reproduce `python scripts/analyze_aisu_review_annotation_empty_collection_scope.
 8 กรณีสังเคราะห์ expected ["alpha","1"] ตามลำดับ. type list7/8, สมาชิก string ทุกตัว4/8, coercion เป็นข้อความและ sort ตรง3/8, exact ordered1/8. สลับลำดับหรือเลข int1 อาจตรงหลัง coercion/sort แต่ไม่ใช่ witness; bool/null/blank/duplicate/object ไม่ใช่หลักฐานเดียวกัน. ใช้ตรวจเอกสารสังเคราะห์เท่านั้น ไม่มีตัวตนจริง อำนาจ หรือ deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_annotation_member_order_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_annotation_member_order_scope.py' -v`; [fixture](./aisu_review_annotation_member_order_scope_fixture.json).
+
+## AISU-R260: field scope ภายใน member แบบซ้อนต้องตรงตามชนิดและลำดับ
+
+7 กรณีสังเคราะห์ expected list ของ object label/revision. ทุก member เป็น dict6/7, projection เฉพาะสอง field ตรง3/7, key exact4/7, รวมชนิดและลำดับ exact1/7. Extra field ถูกทิ้งจาก projection หรือ bool true เทียบ int1 ได้ แต่ไม่ใช่ witness เท่ากัน. Missing/reverse/nested value/mixed type แยกกัน. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_nested_member_field_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_member_field_scope.py' -v`; [fixture](./aisu_review_nested_member_field_scope_fixture.json).

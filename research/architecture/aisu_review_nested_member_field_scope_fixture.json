@@ -1,0 +1,114 @@
+{
+  "scope": "Synthetic nested documentary annotations only",
+  "expected": [
+    {
+      "label": "A",
+      "revision": 1
+    },
+    {
+      "label": "B",
+      "revision": 2
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "members": [
+        {
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "members": [
+        {
+          "label": "A",
+          "revision": 1,
+          "extra": "X"
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "bool",
+      "members": [
+        {
+          "label": "A",
+          "revision": true
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "members": [
+        {
+          "label": "B",
+          "revision": 2
+        },
+        {
+          "label": "A",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "members": [
+        {
+          "label": "A"
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "nested-value",
+      "members": [
+        {
+          "label": "A",
+          "revision": {
+            "value": 1
+          }
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "members": [
+        "A",
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    }
+  ],
+  "expected_counts": {
+    "dict_members": 6,
+    "loose_projection": 3,
+    "exact_keys": 4,
+    "strict_all": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}
