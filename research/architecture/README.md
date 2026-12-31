@@ -1586,3 +1586,9 @@ Reproduce `python scripts/analyze_aisu_review_migration_edge_context_binding.py`
 8 กรณี synthetic expected w1→w2→w3 กับ review M1/M2. Ordered endpoints6/8, adjacent linked5/8, ordered independent pins2/8, strict chain1/8. เปลี่ยน middle ทั้งสองเป็น w9 ทำให้ต่อกันได้แต่ไม่ตรง witness อิสระ; reverse/skip/start/end/ref ต่างต้อง hold. ไม่พิสูจน์ compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_migration_adjacent_witness_pins.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_migration_adjacent_witness_pins.py' -v`; [fixture](./aisu_review_migration_adjacent_witness_pins_fixture.json).
+
+## AISU-R276: edge context digest อิสระจาก candidate-derived chain hash
+
+7 กรณี synthetic ตรึง source fixture R275 Git blob df859b41af899aa287461f365809995bdecfcc42 จาก commit5b999e717b520fc29c008e206e1b048f42623578 แล้วคำนวณ SHA256 expected edges แบบ JSON serialization ที่ระบุ. Self digest ตรง6/7, adjacency5/7, declared pin2/7, actual independent digest1/7, strict combined1/7. Self-ref/middle hash ที่คำนวณใหม่ไม่เท่ากับ pin จาก blob อิสระ; ไม่ใช่ลายเซ็นหรือ compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_edge_witness_independent_blob_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_edge_witness_independent_blob_binding.py' -v`; [fixture](./aisu_review_edge_witness_independent_blob_binding_fixture.json).
