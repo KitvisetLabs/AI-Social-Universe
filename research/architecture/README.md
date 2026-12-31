@@ -1376,3 +1376,9 @@ Reproduce `python scripts/analyze_aisu_review_endpoint_boolean_scope.py`, `pytho
 ต่อจาก [R239](https://github.com/KitvisetLabs/AI-Social-Universe/commit/0cdb04698f1a875230aa7a3969960367153b86db) 6 กรณีสังเคราะห์ คู่หลวมตรง6/6 แต่ตัวเลข int จริงในช่วงอิสระ2/6, ธง Boolean จริง3/6 และครบทั้งคู่1/6. การแทนเลขด้วย Boolean หรือธงด้วยเลข แม้ Python เปรียบว่าตรง ไม่ยืนยันขอบเขต. ไม่มีตัวตน สิทธิ อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจตัวเลขชนิดทศนิยมที่ส่งมาใน JSON โดยเก็บชนิด parser. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_numeric_flag_type_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_flag_type_scope.py' -v`; [fixture](./aisu_review_numeric_flag_type_scope_fixture.json).
+
+## AISU-R241: ความแม่นยำทศนิยมไม่เท่ากับชนิดจำนวนเต็ม
+
+ต่อจาก [R240](https://github.com/KitvisetLabs/AI-Social-Universe/commit/8dd777ccb279f317c01bc6ea6707e8c8f48b01fa) 6 คู่ JSON สังเคราะห์: ไบต์คู่ตรง5/6, float parser อยู่ในช่วง [0,2) 4/6, Decimal parser ที่ไม่เสียตัวเลขต้นฉบับ5/6, int จริง1/6 และครบคู่/ชนิด1/6. 1.999999999999999999 ปัดเป็น2.0 เมื่อใช้ float แต่ Decimal ยังต่ำกว่า2; 2.000000000000000001 สูงกว่า2 ใน Decimal และไม่ผ่านทั้งสอง. 1/1.0/1e0 เป็นคนละตัวแทนแม้ค่าตรง; decimal membership ไม่ได้แทน policy จำนวนเต็ม. ไม่มีสิทธิ ตัวตน อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจขอบเขตตัวเลขขนาดใหญ่ต่อความแม่นยำ. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_decimal_parser_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_decimal_parser_scope.py' -v`; [fixture](./aisu_review_decimal_parser_scope_fixture.json).
