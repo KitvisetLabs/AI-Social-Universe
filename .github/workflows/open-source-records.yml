@@ -981,3 +981,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_numeric_representation_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_numeric_representation_scope.py' -v
+
+      - name: Check aisu review numeric unit scope
+        run: |
+          python scripts/analyze_aisu_review_numeric_unit_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_numeric_unit_scope.py' -v
