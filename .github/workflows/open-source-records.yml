@@ -886,3 +886,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_namespace_key_collision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_namespace_key_collision.py' -v
+
+      - name: Check aisu review opaque id version scope
+        run: |
+          python scripts/analyze_aisu_review_opaque_id_version_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_opaque_id_version_scope.py' -v
