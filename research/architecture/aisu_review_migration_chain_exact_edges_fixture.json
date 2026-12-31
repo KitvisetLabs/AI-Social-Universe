@@ -1,0 +1,136 @@
+{
+  "scope": "Synthetic migration chain documentary edge records only; no compatibility implication",
+  "expected_edges": [
+    [
+      1,
+      2,
+      "M-1"
+    ],
+    [
+      2,
+      3,
+      "M-2"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "edges": [
+        [
+          1,
+          2,
+          "M-1"
+        ],
+        [
+          2,
+          3,
+          "M-2"
+        ]
+      ]
+    },
+    {
+      "id": "skip",
+      "edges": [
+        [
+          1,
+          3,
+          "M-skip"
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "edges": [
+        [
+          2,
+          3,
+          "M-2"
+        ],
+        [
+          1,
+          2,
+          "M-1"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "edges": [
+        [
+          1,
+          2,
+          "M-1"
+        ],
+        [
+          1,
+          2,
+          "M-1"
+        ],
+        [
+          2,
+          3,
+          "M-2"
+        ]
+      ]
+    },
+    {
+      "id": "wrong-ref",
+      "edges": [
+        [
+          1,
+          2,
+          "M-X"
+        ],
+        [
+          2,
+          3,
+          "M-2"
+        ]
+      ]
+    },
+    {
+      "id": "extra-edge",
+      "edges": [
+        [
+          1,
+          2,
+          "M-1"
+        ],
+        [
+          2,
+          3,
+          "M-2"
+        ],
+        [
+          1,
+          3,
+          "M-skip"
+        ]
+      ]
+    },
+    {
+      "id": "bool-endpoint",
+      "edges": [
+        [
+          true,
+          2,
+          "M-1"
+        ],
+        [
+          2,
+          3,
+          "M-2"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "loose_reachable": 7,
+    "strict_endpoint_order": 2,
+    "typed_edge_set_match": 3,
+    "strict_chain": 1
+  },
+  "actual_compatibility": null,
+  "actual_migration": null,
+  "actual_authority": null
+}

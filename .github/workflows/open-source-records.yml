@@ -1166,3 +1166,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_policy_migration_metadata.py
           python -m unittest discover -s scripts -p 'test_aisu_review_policy_migration_metadata.py' -v
+
+      - name: Check aisu review migration chain exact edges
+        run: |
+          python scripts/analyze_aisu_review_migration_chain_exact_edges.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_migration_chain_exact_edges.py' -v

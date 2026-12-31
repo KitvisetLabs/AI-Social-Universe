@@ -1568,3 +1568,9 @@ Reproduce `python scripts/analyze_aisu_review_policy_version_unknown_fields.py`,
 7 กรณี synthetic expected doc-note from1 to2 review M-1. Loose increment1 ตรง6/7, exact int endpoints4/7, review reference6/7, strict metadata1/7. คู่2→3, bool from, missing review, other policy หรือ field compatible ที่ candidate เพิ่มเองไม่ใช่ witness เดิม; แม้ metadata ผ่านก็ไม่ยืนยัน compatibility หรือ migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_policy_migration_metadata.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_policy_migration_metadata.py' -v`; [fixture](./aisu_review_policy_migration_metadata_fixture.json).
+
+## AISU-R273: chain migration ต้องตรง edge และ reference อิสระ ไม่รับ transitive skip
+
+7 กรณี synthetic expected edges1→2 M-1,2→3 M-2. Loose graph reachable7/7 แต่ typed ordered endpoint2/7, typed edge set3/7, strict chain1/7. Skip direct/reorder/duplicate/wrong review/extra/bool endpoint ไม่ใช่ chain witness เดิม; reachability ไม่พิสูจน์ compatibility หรือ migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_migration_chain_exact_edges.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_migration_chain_exact_edges.py' -v`; [fixture](./aisu_review_migration_chain_exact_edges_fixture.json).
