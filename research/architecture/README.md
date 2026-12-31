@@ -1400,3 +1400,9 @@ Reproduce `python scripts/analyze_aisu_review_decimal_roundtrip_scope.py`, `pyth
 ต่อจาก [R243](https://github.com/KitvisetLabs/AI-Social-Universe/commit/cdbc9251c167f6b20e6106750877ca0e1852df03) 6 JSON สังเคราะห์: 0,-0,0.0,-0.0,0e0,-0e0. ค่าเท่าศูนย์6/6, int2/6; default parser พบเครื่องหมายลบ2/6 (เสีย -0), float และ Decimal3/6; แปลงกลับไบต์เดิม default3/6 float2/6 Decimal4/6; canonical อิสระ1/6. การรักษาเครื่องหมายไม่ใช่การรักษาไบต์; integer equality ไม่บอกเครื่องหมายเดิม. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ representation เครื่องหมายร่วมกับ witness. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_signed_zero_roundtrip_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_signed_zero_roundtrip_scope.py' -v`; [fixture](./aisu_review_signed_zero_roundtrip_scope_fixture.json).
+
+## AISU-R245: คู่ witness เครื่องหมายศูนย์ไม่ใช่คู่ไบต์เดียวกัน
+
+ต่อจาก [R244](https://github.com/KitvisetLabs/AI-Social-Universe/commit/b6cfd5c370ab4e0079643e7b9e356d7e9dab1c23) 6 คู่ JSON สังเคราะห์ นโยบายไบต์อิสระ -0: ค่าเท่าศูนย์6/6, คู่ไบต์ตรง4/6, default parser พบลบทั้งคู่2/6, float/Decimal พบลบทั้งคู่4/6, ตรง canonical คู่1/6. คู่ -0/-0.0 รักษาเครื่องหมายใน float/Decimal แต่ไม่ตรงไบต์ witness; default parser เสียเครื่องหมาย -0. ไม่ใช่ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ witness ที่เก็บ token กับชนิดแยก. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_signed_zero_witness_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_signed_zero_witness_scope.py' -v`; [fixture](./aisu_review_signed_zero_witness_scope_fixture.json).
