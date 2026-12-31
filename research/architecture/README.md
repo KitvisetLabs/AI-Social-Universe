@@ -1278,3 +1278,9 @@ Reproduce `python scripts/analyze_aisu_review_prefix_completion_scope.py`, `pyth
 กรณีสังเคราะห์ 6 ต่อจาก [R223](https://github.com/KitvisetLabs/AI-Social-Universe/commit/2244f4aae210ea639dbd2a0a56dcef5159598b05): prefix สองขั้น+suffix หนึ่งขั้น. คู่เอกสารตรงกัน4/6, เมื่อต่อเนื้อหาตรงเต็ม3/6, แต่จุดต่ออิสระตรง1/6. จุดต่อผิดหรือไม่มี แม้เนื้อหาครบไม่ผ่าน; ขั้นตอนซ้ำไม่ผ่าน completeness. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาต การใช้งานจริงหรือคุณธรรม. M01/M11/M17 ต่อไปตรวจจุดต่อหลายช่วงและการซ้ำของขั้นตอน. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_prefix_full_boundary_record.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_prefix_full_boundary_record.py' -v`; [fixture](./aisu_review_prefix_full_boundary_record_fixture.json).
+
+## AISU-R225: จุดต่อหลายช่วงต้องรักษาลำดับ ไม่ใช่เพียงชุดป้าย
+
+สังเคราะห์ต่อจาก [R224](https://github.com/KitvisetLabs/AI-Social-Universe/commit/0c4ed0d372f06f9d21d7b52cf5e255347a86665e) สามช่วง สองจุดต่อ 6 กรณี: คู่ตรงกัน5/6 เนื้อหาเต็ม4/6 ชุดจุดต่อตรง2/6 แต่ manifest อิสระที่เรียงลำดับตรง1/6. สองเอกสารที่สลับจุดต่อพร้อมกันผ่านเฉพาะชุด; จุดต่อซ้ำหรือขาดไม่ผ่าน; ช่วงซ้ำไม่ครบตามประกาศ. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจบริบทของแต่ละจุดต่อ. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_multi_boundary_manifest.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_multi_boundary_manifest.py' -v`; [fixture](./aisu_review_multi_boundary_manifest_fixture.json).
