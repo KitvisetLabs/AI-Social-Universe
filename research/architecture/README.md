@@ -1370,3 +1370,9 @@ Reproduce `python scripts/analyze_aisu_review_numeric_endpoint_semantics.py`, `p
 ต่อจาก R238 ([head ก่อนเพิ่มคู่มือ](https://github.com/KitvisetLabs/AI-Social-Universe/commit/c7bf8b800a05836e4125b149df27860687d12ff8)) 6 กรณีสังเคราะห์: Python เปรียบคู่แบบหลวมตรง6/6, truthiness ผ่าน5/6, equality true/false ผ่าน4/6 แต่ชนิด Boolean จริง1/6 และครบทุกข้อ1/6. ตัวเลข1/0 เท่ากับ true/false แบบหลวม; null เป็น falsey; string false เป็น truthy; ไม่มีสิทธิ ตัวตน อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจชนิดค่าช่วงกับธง Boolean พร้อมกัน. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_endpoint_boolean_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_endpoint_boolean_scope.py' -v`; [fixture](./aisu_review_endpoint_boolean_scope_fixture.json).
+
+## AISU-R240: ตัวเลขในช่วงและธง Boolean ต้องถูกชนิดทั้งคู่
+
+ต่อจาก [R239](https://github.com/KitvisetLabs/AI-Social-Universe/commit/0cdb04698f1a875230aa7a3969960367153b86db) 6 กรณีสังเคราะห์ คู่หลวมตรง6/6 แต่ตัวเลข int จริงในช่วงอิสระ2/6, ธง Boolean จริง3/6 และครบทั้งคู่1/6. การแทนเลขด้วย Boolean หรือธงด้วยเลข แม้ Python เปรียบว่าตรง ไม่ยืนยันขอบเขต. ไม่มีตัวตน สิทธิ อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจตัวเลขชนิดทศนิยมที่ส่งมาใน JSON โดยเก็บชนิด parser. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_numeric_flag_type_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_flag_type_scope.py' -v`; [fixture](./aisu_review_numeric_flag_type_scope_fixture.json).
