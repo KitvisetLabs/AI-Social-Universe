@@ -1,0 +1,95 @@
+{
+  "scope": "Synthetic exact source tuple repository/path/revision/blob, no production access claim",
+  "expected_manifest": {
+    "repo": "KitvisetLabs/AI-Social-Universe",
+    "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+    "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+    "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "manifest": {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "case-repo",
+      "manifest": {
+        "repo": "kitvisetlabs/ai-social-universe",
+        "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "fork",
+      "manifest": {
+        "repo": "Example-Lab/AI-Social-Universe",
+        "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "dot-path",
+      "manifest": {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "path": "./research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "case-path",
+      "manifest": {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "path": "RESEARCH/ARCHITECTURE/AISU_REVIEW_WITNESS_MANIFEST_EXACT_SCOPE_FIXTURE.JSON",
+        "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "upper-revision",
+      "manifest": {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4E26D86AA58415A1B9876210E9EDB46505678561",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "short-revision",
+      "manifest": {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4e26d86",
+        "git_blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+      }
+    },
+    {
+      "id": "wrong-blob",
+      "manifest": {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+        "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+        "git_blob": "0000000000000000000000000000000000000000"
+      }
+    }
+  ],
+  "expected_counts": {
+    "loose_alias_match": 6,
+    "repo_exact": 6,
+    "path_exact": 6,
+    "revision_exact": 6,
+    "blob_claim_exact": 7,
+    "source_blob_match": 8,
+    "strict_tuple": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

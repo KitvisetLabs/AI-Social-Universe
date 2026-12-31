@@ -1598,3 +1598,9 @@ Reproduce `python scripts/analyze_aisu_review_edge_witness_independent_blob_bind
 7 กรณี synthetic อ้าง exact R276 prior commit c2487e1b102cd49b5e7d0a8ab42357eb2c8e8042 blob b2d577e2a16f1a7c140057137fb23d45e5ef06bb. ตรวจ path5/7, revision5/7, declared blob6/7, actual source bytes7/7 แต่ strict manifest1/7. ไบต์ที่ถูก pin อย่างเดียวไม่ยืนยัน candidate path/revision; shortened revision และ extra authority field ไม่ผ่าน. ไม่ใช่ลายเซ็น/compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_witness_manifest_exact_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_witness_manifest_exact_scope.py' -v`; [fixture](./aisu_review_witness_manifest_exact_scope_fixture.json).
+
+## AISU-R278: exact source tuple repository/path/full revision/blob แยกจาก alias
+
+8 กรณี synthetic ตรึง R277 commit 4e26d86aa58415a1b9876210e9edb46505678561 และ blob8e99011b71b415c5c4f1e7c1dabd84675eab757e. Loose case/path normalization/prefix revision match6/8, repo exact6/8, path exact6/8, full revision exact6/8, blob claim7/8, actual pinned source bytes8/8, strict tuple1/8. Case alias, ./ path, abbreviated/uppercase revision และ repo อื่นไม่ใช่ documentary tuple เดิมภายใต้ policy นี้; ไม่อ้างความแตกต่างของ repo จริงจาก case alias. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_source_repository_manifest_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_repository_manifest_scope.py' -v`; [fixture](./aisu_review_source_repository_manifest_scope_fixture.json).
