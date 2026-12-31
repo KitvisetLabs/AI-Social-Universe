@@ -1,0 +1,31 @@
+{
+  "round": "AISU-R243",
+  "scope": "synthetic documentary decimal raw roundtrip",
+  "cases": [
+    {
+      "id": "case1",
+      "raw": "{\"n\":1}"
+    },
+    {
+      "id": "case2",
+      "raw": "{\"n\":1.0}"
+    },
+    {
+      "id": "case3",
+      "raw": "{\"n\":1e0}"
+    },
+    {
+      "id": "case4",
+      "raw": "{\"n\":1.00}"
+    },
+    {
+      "id": "case5",
+      "raw": "{\"n\":0.999999999999999999}"
+    },
+    {
+      "id": "case6",
+      "raw": "{\"n\":1.000000000000000001}"
+    }
+  ],
+  "actual_authority": null
+}

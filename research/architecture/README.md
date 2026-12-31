@@ -1388,3 +1388,9 @@ Reproduce `python scripts/analyze_aisu_review_decimal_parser_scope.py`, `python 
 ต่อจาก [R241](https://github.com/KitvisetLabs/AI-Social-Universe/commit/57cbb5bc061ea813fc454ff78050d13ef4dacd9d) 6 คู่ JSON สังเคราะห์ เป้าหมายอิสระ 9007199254740993: คู่ไบต์ตรง5/6, เทียบ binary64 ตรง5/6, เทียบค่า Decimal/จำนวนเต็มแม่นยำ3/6, int ตรงเป้า1/6 และผ่านครบ1/6. 9007199254740992 และ 9007199254740993 เป็นคนละค่า แต่ binary64 ให้ค่าเดียวกัน; แม้ Decimal รักษาค่าได้ก็ไม่ใช่การยืนยันชนิด int. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจการแปลง representation และ round-trip. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_large_integer_exact_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_large_integer_exact_scope.py' -v`; [fixture](./aisu_review_large_integer_exact_scope_fixture.json).
+
+## AISU-R243: การแปลงกลับทศนิยมไม่ยืนยันไบต์ต้นฉบับ
+
+ต่อจาก [R242](https://github.com/KitvisetLabs/AI-Social-Universe/commit/76be79addb68f6cfd8a103455d9a3fd3a9efd4ca) 6 ตัวแทน JSON สังเคราะห์: float เท่ากับ1 ทั้ง6, Decimal เท่ากับ1 เพียง4, float แปลงกลับไบต์เดิม1, Decimal แปลงกลับไบต์เดิม5, แต่ตรงไบต์ canonical อิสระ1. 1e0 แปลงกลับเป็น1 แม้ค่าตรง; ค่าข้าง1 ทั้งสองถูก float ปัดเป็น1.0. ไม่ใช่ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ representation ของจำนวนเต็มหลังแปลงกลับในคู่เอกสาร. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_decimal_roundtrip_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_decimal_roundtrip_scope.py' -v`; [fixture](./aisu_review_decimal_roundtrip_scope_fixture.json).
