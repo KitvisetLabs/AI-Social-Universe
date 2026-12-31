@@ -1308,3 +1308,9 @@ Reproduce `python scripts/analyze_aisu_review_source_document_presence_scope.py`
 สังเคราะห์ต่อจาก [R228](https://github.com/KitvisetLabs/AI-Social-Universe/commit/d12fc10ab74c95a80919c49353ab90c655193de6) 6 กรณีไฟล์ชั่วคราว JSON ที่อ่านกลับ: ทั้งคู่ตรงกัน4/6 ชื่อไฟล์ตรง3/6 แต่ชื่อและเนื้อหาตามหลักฐานอิสระ1/6. เปลี่ยน scope หรือย้อนรุ่นแม้ชื่อเดิมไม่ผ่าน และชื่อผิดแม้เนื้อหาเดิมไม่ผ่าน. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือใช้งานจริง. M01/M11/M17 ต่อไปแยกความเท่ากันของ JSON กับไบต์ดิบ. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_document_content_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_document_content_scope.py' -v`; [fixture](./aisu_review_document_content_scope_fixture.json).
+
+## AISU-R230: ความเท่ากันของ JSON และไบต์ดิบเป็นคนละหลักฐาน
+
+สังเคราะห์ต่อจาก [R229](https://github.com/KitvisetLabs/AI-Social-Universe/commit/dbd24d29dfb2984bcd34a23d9ad17ef5c618cc00) 6 กรณีเขียนและอ่านไฟล์ bytes จริง. คู่ไบต์ตรง5/6; JSON parser ปกติตรงความหมาย5/6 แต่ parser ปฏิเสธคีย์ซ้ำเหลือ4/6 และไบต์อิสระตรง1/6. สลับลำดับคีย์/ช่องว่างเป็นเนื้อหาเดิมแต่ไม่ใช่ไบต์เดิม; คีย์ซ้ำไม่ยอมรับแม้ parser ปกติเลือกค่าท้ายตรง. ไม่มีข้อมูลจริง สิทธิ ตัวตน อำนาจ หรือการใช้งานจริง. M01/M11/M17 ต่อไปแยกนโยบาย byte-preserving กับ semantic record ที่ประกาศอิสระ. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_raw_json_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_raw_json_scope.py' -v`; [fixture](./aisu_review_raw_json_scope_fixture.json).

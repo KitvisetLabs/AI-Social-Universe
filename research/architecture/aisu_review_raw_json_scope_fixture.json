@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R230",
+  "scope": "local original synthetic byte files",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": "{\"label\":\"x\",\"version\":1}",
+      "witness": "{\"label\":\"x\",\"version\":1}"
+    },
+    {
+      "id": "co_reordered",
+      "candidate": "{\"version\":1,\"label\":\"x\"}",
+      "witness": "{\"version\":1,\"label\":\"x\"}"
+    },
+    {
+      "id": "co_whitespace",
+      "candidate": "{\"label\": \"x\", \"version\": 1}",
+      "witness": "{\"label\": \"x\", \"version\": 1}"
+    },
+    {
+      "id": "co_wrong_value",
+      "candidate": "{\"label\":\"x\",\"version\":0}",
+      "witness": "{\"label\":\"x\",\"version\":0}"
+    },
+    {
+      "id": "co_duplicate_key",
+      "candidate": "{\"label\":\"y\",\"label\":\"x\",\"version\":1}",
+      "witness": "{\"label\":\"y\",\"label\":\"x\",\"version\":1}"
+    },
+    {
+      "id": "witness_reordered",
+      "candidate": "{\"label\":\"x\",\"version\":1}",
+      "witness": "{\"version\":1,\"label\":\"x\"}"
+    }
+  ],
+  "actual_authority": null
+}
