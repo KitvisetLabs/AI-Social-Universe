@@ -1682,3 +1682,9 @@ Reproduce `python scripts/analyze_aisu_review_independent_matrix_duplicate_rows.
 6 กรณี synthetic: loose last-wins map5/6, unique loose pair3/6, typed int pair3/6, strict unique map2/6, exact order1/6. Boolean true เทียบ int1 ได้ใน Python dict แต่ไม่ใช่ ID int; duplicate/conflicting aliases ไม่รับแม้ map สุดท้ายตรง. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_typed_matrix_pair_aliases.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_typed_matrix_pair_aliases.py' -v`; [fixture](./aisu_review_typed_matrix_pair_aliases_fixture.json).
+
+## AISU-R292: matrix source namespace แยก typed pair context
+
+6 กรณี synthetic S1/S2 มีคู่1→2 เหมือนกันแต่ digest ต่าง. Pair-only map5/6, context map4/6, typed unique4/6, strict context2/6, exact order1/6. Scope source สลับ/ผิด, Boolean alias หรือ duplicate ไม่รับแม้ projection ตรง. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_matrix_source_namespace_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_matrix_source_namespace_scope.py' -v`; [fixture](./aisu_review_matrix_source_namespace_scope_fixture.json).
