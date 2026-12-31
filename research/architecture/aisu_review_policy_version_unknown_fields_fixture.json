@@ -1,0 +1,83 @@
+{
+  "scope": "Synthetic independent policy identity/version and closed field set",
+  "expected": {
+    "policy_id": "doc-note",
+    "version": 1,
+    "keys": "exact",
+    "values": "NFC"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "policy_id": "doc-note",
+        "version": 1,
+        "keys": "exact",
+        "values": "NFC"
+      }
+    },
+    {
+      "id": "unknown-field",
+      "fields": {
+        "policy_id": "doc-note",
+        "version": 1,
+        "keys": "exact",
+        "values": "NFC",
+        "extension": "unknown"
+      }
+    },
+    {
+      "id": "old-version",
+      "fields": {
+        "policy_id": "doc-note",
+        "version": 0,
+        "keys": "exact",
+        "values": "NFC"
+      }
+    },
+    {
+      "id": "text-version",
+      "fields": {
+        "policy_id": "doc-note",
+        "version": "1",
+        "keys": "exact",
+        "values": "NFC"
+      }
+    },
+    {
+      "id": "boolean-version",
+      "fields": {
+        "policy_id": "doc-note",
+        "version": true,
+        "keys": "exact",
+        "values": "NFC"
+      }
+    },
+    {
+      "id": "missing-version",
+      "fields": {
+        "policy_id": "doc-note",
+        "keys": "exact",
+        "values": "NFC"
+      }
+    },
+    {
+      "id": "other-id",
+      "fields": {
+        "policy_id": "other-note",
+        "version": 1,
+        "keys": "exact",
+        "values": "NFC"
+      }
+    }
+  ],
+  "expected_counts": {
+    "loose_projection": 5,
+    "exact_key_set": 5,
+    "exact_version_integer": 3,
+    "strict_all": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

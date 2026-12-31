@@ -1556,3 +1556,9 @@ Reproduce `python scripts/analyze_aisu_review_independent_mixed_normalization_po
 8 กรณี synthetic expected pairs keys=exact, values=NFC. Last-wins map ตรง4/8, NFKC last-wins6/8, unique exact key names5/8, strict declaration map2/8 (canonical/reordered), raw ordered1/8. Duplicate field แม้ค่าเดิม, fullwidth alias, int และชื่อ policy ไม่รู้จักต้อง hold; map order ต่างจาก raw witness order. ไม่ใช่สิทธิจริงหรือ authority/deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_policy_declaration_schema_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_policy_declaration_schema_scope.py' -v`; [fixture](./aisu_review_policy_declaration_schema_scope_fixture.json).
+
+## AISU-R271: policy ID/version และ unknown field ต้องตรง declaration อิสระ
+
+7 กรณี synthetic expected policy ID doc-note, version int1, keys exact, values NFC. Projection ที่เติม default/ละ unknown field/แปลง int ตรง5/7, exact field set5/7, version int1 จริง3/7, strict combined1/7. Unknown extension, version หาย, string หรือ bool1 และ ID ต่างต้อง hold. ไม่ใช่สิทธิ ตัวตน อำนาจ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_policy_version_unknown_fields.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_policy_version_unknown_fields.py' -v`; [fixture](./aisu_review_policy_version_unknown_fields_fixture.json).

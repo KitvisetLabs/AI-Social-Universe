@@ -1156,3 +1156,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_policy_declaration_schema_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_policy_declaration_schema_scope.py' -v
+
+      - name: Check aisu review policy version unknown fields
+        run: |
+          python scripts/analyze_aisu_review_policy_version_unknown_fields.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_version_unknown_fields.py' -v
