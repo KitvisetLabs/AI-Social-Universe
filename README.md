@@ -98,3 +98,7 @@ See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY
 
 ## Cross-disciplinary research direction (2026-12-30)
 - [Owner-directed research, primary sources, open AI watch and handoff](docs/CROSS_DISCIPLINARY_DIRECTIONS_2026-12-30.md) — parallel research agenda; evidence categories and qualified review remain independent.
+
+## แนวทางการดำเนินงานและส่งต่อ A11 + B5
+
+[แนวทางวิจัย 16 คิวหลักของเจ้าของโครงการ](OWNER_RESEARCH_PROCESSING_2026-12-31.md) — งานเดิมทั้ง 11 โครงการและงานสำคัญเพิ่ม 5 คิวแยกกัน ติดตามความคืบหน้าจริงและไม่ลงเครดิตซ้ำ.

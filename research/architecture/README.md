@@ -1362,3 +1362,5 @@ Reproduce `python scripts/analyze_aisu_review_numeric_declaration_bounds.py`, `p
 ต่อจาก [R237](https://github.com/KitvisetLabs/AI-Social-Universe/commit/7621cec0ee7bd42a7abee45e3d9b51d6175eca63) 6 กรณีสังเคราะห์ ช่วงอิสระ [0,2): คู่ตรง5/6, ค่าผ่านช่วงประกาศเอง5/6, อยู่ในช่วงอิสระ5/6, นิยามจุดปลายตรง2/6, หน่วยตรง5/6 และครบทุกข้อ1/6. เปลี่ยนจุดปลายบนเป็นรวมทั้งคู่ทำให้ค่า2 ผ่านเองแต่ไม่ผ่านช่วงอิสระ; ค่าภายใน1 ไม่ยืนยันนิยามจุดปลาย. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจชนิด Boolean ของ flag จุดปลาย. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_numeric_endpoint_semantics.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_numeric_endpoint_semantics.py' -v`; [fixture](./aisu_review_numeric_endpoint_semantics_fixture.json).
+
+[แนวทางวิจัย 16 คิวและการส่งต่องาน](../../OWNER_RESEARCH_PROCESSING_2026-12-31.md) — A10 คิวหลักเดิม ไม่ใช้เครดิตจาก B5 แทน.
