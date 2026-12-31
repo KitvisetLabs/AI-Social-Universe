@@ -1226,3 +1226,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_segment_label_digest_binding.py
           python -m unittest discover -s scripts -p 'test_aisu_review_segment_label_digest_binding.py' -v
+
+      - name: Check aisu review segment envelope digest scope
+        run: |
+          python scripts/analyze_aisu_review_segment_envelope_digest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_segment_envelope_digest_scope.py' -v

@@ -1640,3 +1640,9 @@ Reproduce `python scripts/analyze_aisu_review_independent_range_partition_scope.
 7 กรณี synthetic ตรึง R280 exact old/append bytes; digest SHA256 set ตรง5/7, actual label→digest map4/7, self claim6/7, ordered label/range3/7, strict1/7. สลับ label หรือ order, ย้าย boundary, เปลี่ยน bytes, claim ผิด และ duplicate แยกกัน; set/map อาจซ่อน duplicate หรือผิดลำดับ. ไม่รัน workflow ที่แก้สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_segment_label_digest_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_segment_label_digest_binding.py' -v`; [fixture](./aisu_review_segment_label_digest_binding_fixture.json).
+
+## AISU-R285: envelope digest ครอบคลุม label/range/content digest/order
+
+7 กรณี synthetic ตรึง R280 prior workflow prefixes; expected SHA256 ของรายการ envelope {label,offset,length,digest} ตาม JSON serialization และ order ที่ระบุ. Self envelope claim6/7, content digest set5/7, declared independent pin2/7, actual envelope pin1/7, strict1/7. สลับ label/reorder/shift/byte mutation/extra field/stale claim แยกกัน; digest set หรือ self hash ไม่รับรอง context. ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_segment_envelope_digest_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_segment_envelope_digest_scope.py' -v`; [fixture](./aisu_review_segment_envelope_digest_scope_fixture.json).
