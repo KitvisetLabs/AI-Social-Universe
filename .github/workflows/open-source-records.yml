@@ -1121,3 +1121,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_source_canonicalization_collision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_source_canonicalization_collision.py' -v
+
+      - name: Check aisu review source delimiter tuple scope
+        run: |
+          python scripts/analyze_aisu_review_source_delimiter_tuple_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_delimiter_tuple_scope.py' -v

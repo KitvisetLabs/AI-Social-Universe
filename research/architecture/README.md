@@ -1514,3 +1514,9 @@ Reproduce `python scripts/analyze_aisu_review_nested_source_label_collision.py`,
 7 กรณีสังเคราะห์ raw คู่ (source,label) ไม่ซ้ำ7/7 แต่ canonical pair set ตรง6/7, unique canonical5/7, raw source set4/7, strict ordered1/7. Fullwidth source และ label อาจชนกันหลัง NFKC แม้ raw ไม่ซ้ำ; raw source แยกจาก projection และไม่รับเป็น authority. ไม่มีตัวตน สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_source_canonicalization_collision.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_canonicalization_collision.py' -v`; [fixture](./aisu_review_source_canonicalization_collision_fixture.json).
+
+## AISU-R264: delimiter ไม่สามารถแทน tuple (source,label) ได้โดยไม่สูญเสียข้อมูล
+
+6 กรณีสังเคราะห์ tuple ("A|B","C") และ ("A","B|C") ได้ข้อความ join "A|B|C" เดียวกัน; joined set ตรง5/6 แต่ tuple set ตรง3/6; unique joined4/6, unique tuple5/6, strict ordered1/6. Tuple exact แยกส่วนและลำดับต้องเก็บไว้ ไม่ใช้ delimiter projection เป็น authority. ไม่มีตัวตน สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_source_delimiter_tuple_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_delimiter_tuple_scope.py' -v`; [fixture](./aisu_review_source_delimiter_tuple_scope_fixture.json).
