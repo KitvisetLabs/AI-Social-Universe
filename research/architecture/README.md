@@ -1290,3 +1290,9 @@ Reproduce `python scripts/analyze_aisu_review_multi_boundary_manifest.py`, `pyth
 กรณีสังเคราะห์ต่อจาก [R225](https://github.com/KitvisetLabs/AI-Social-Universe/commit/e89d3350cb727b8f3f1b7d0dd0f6e08f51044bd0) 6 กรณี: คู่เอกสารตรง5/6 จุดต่อตรง4/6 มีบริบทไม่ซ้ำครบ2/6 แต่ตำแหน่งบริบทตรง manifest อิสระ1/6. สลับบริบทพร้อมกันทั้งคู่ผ่าน uniqueness แต่ไม่ผ่านตัวผูกบริบท; ซ้ำหรือขาดไม่ผ่าน. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจแยกขอบเขตบริบทของเอกสารต้นทาง/ปลายทาง. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_boundary_context_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_boundary_context_binding.py' -v`; [fixture](./aisu_review_boundary_context_binding_fixture.json).
+
+## AISU-R227: บริบทต้นทางกับปลายทางไม่สามารถสลับบทบาทได้
+
+สังเคราะห์ต่อจาก [R226](https://github.com/KitvisetLabs/AI-Social-Universe/commit/aca77c2df66643078a7dfde0d0ab477b7b39664b) 6 กรณี: เอกสารคู่ตรง5/6 จุดต่อถูก4/6 บริบทต่างกัน3/6 แต่บทบาท+เวอร์ชันตรงหลักฐานอิสระ1/6. สลับต้นทาง/ปลายทางทั้งคู่หรือปลายทางค้างรุ่นแม้ต่างบริบทยังไม่ผ่าน; กลับทิศและใช้บทบาทซ้ำไม่ผ่าน. ไม่มีสิทธิ ตัวตน อำนาจ การอนุญาตหรือระบบจริง. M01/M11/M17 ต่อไปตรวจบทบาทและข้อมูลต้นฉบับที่ขาดแยกกัน. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_directional_context_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_directional_context_scope.py' -v`; [fixture](./aisu_review_directional_context_scope_fixture.json).
