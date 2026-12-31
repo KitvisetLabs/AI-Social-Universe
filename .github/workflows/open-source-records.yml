@@ -1246,3 +1246,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_known_protocol_version_gate.py
           python -m unittest discover -s scripts -p 'test_aisu_review_known_protocol_version_gate.py' -v
+
+      - name: Check aisu review independent protocol digest matrix
+        run: |
+          python scripts/analyze_aisu_review_independent_protocol_digest_matrix.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_protocol_digest_matrix.py' -v

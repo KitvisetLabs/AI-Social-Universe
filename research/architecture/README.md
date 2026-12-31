@@ -1664,3 +1664,9 @@ Reproduce `python scripts/analyze_aisu_review_hash_declaration_schema_exact.py`,
 8 กรณี synthetic expected doc-hash version int1 algorithm sha256. Loose defaults/int coercion5/8, exact protocol7/8, exact int1 version4/8, strict known protocol1/8. String/bool, unknown version, case alias, other algorithm, missing/extra fields ไม่รับเป็น protocol ที่ทราบ. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_known_protocol_version_gate.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_known_protocol_version_gate.py' -v`; [fixture](./aisu_review_known_protocol_version_gate_fixture.json).
+
+## AISU-R289: independent documented protocol pair/digest/review matrix
+
+8 กรณี synthetic matrix มี 1→1 D11/R11 และ1→2 D12/R12 เท่านั้น. Loose pair6/8, typed pair5/8, typed pair+digest+review3/8, strict documentary2/8. Reverse/unknown version/bool/wrong digest/ref/extra compatible field ไม่รับ; matrix เป็นแบบทดสอบเอกสาร ไม่ใช่การรับรอง compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_independent_protocol_digest_matrix.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_protocol_digest_matrix.py' -v`; [fixture](./aisu_review_independent_protocol_digest_matrix_fixture.json).

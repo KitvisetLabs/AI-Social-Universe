@@ -1,0 +1,101 @@
+{
+  "scope": "Synthetic independently stipulated documentary matrix; not actual compatibility",
+  "matrix": [
+    {
+      "from": 1,
+      "to": 1,
+      "digest": "D11",
+      "review": "R11"
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "digest": "D12",
+      "review": "R12"
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "from": 1,
+        "to": 2,
+        "digest": "D12",
+        "review": "R12"
+      }
+    },
+    {
+      "id": "same-version",
+      "fields": {
+        "from": 1,
+        "to": 1,
+        "digest": "D11",
+        "review": "R11"
+      }
+    },
+    {
+      "id": "reverse",
+      "fields": {
+        "from": 2,
+        "to": 1,
+        "digest": "D12",
+        "review": "R12"
+      }
+    },
+    {
+      "id": "unknown",
+      "fields": {
+        "from": 1,
+        "to": 3,
+        "digest": "D12",
+        "review": "R12"
+      }
+    },
+    {
+      "id": "wrong-digest",
+      "fields": {
+        "from": 1,
+        "to": 2,
+        "digest": "D11",
+        "review": "R12"
+      }
+    },
+    {
+      "id": "bool",
+      "fields": {
+        "from": true,
+        "to": 2,
+        "digest": "D12",
+        "review": "R12"
+      }
+    },
+    {
+      "id": "extra-field",
+      "fields": {
+        "from": 1,
+        "to": 2,
+        "digest": "D12",
+        "review": "R12",
+        "compatible": true
+      }
+    },
+    {
+      "id": "wrong-review",
+      "fields": {
+        "from": 1,
+        "to": 2,
+        "digest": "D12",
+        "review": "R11"
+      }
+    }
+  ],
+  "expected_counts": {
+    "loose_pair": 6,
+    "typed_pair": 5,
+    "typed_pair_digest_review": 3,
+    "strict_document": 2
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
