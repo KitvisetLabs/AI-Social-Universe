@@ -1,0 +1,164 @@
+{
+  "scope": "Synthetic migration edge documentary context; no authority or actual compatibility",
+  "expected_edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "review": "M-1",
+      "doc": "D1",
+      "source_revision": "s1"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "review": "M-2",
+      "doc": "D2",
+      "source_revision": "s2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-1",
+          "doc": "D1",
+          "source_revision": "s1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s2"
+        }
+      ]
+    },
+    {
+      "id": "wrong-doc",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-1",
+          "doc": "D9",
+          "source_revision": "s1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s2"
+        }
+      ]
+    },
+    {
+      "id": "wrong-revision",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-1",
+          "doc": "D1",
+          "source_revision": "s1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s1"
+        }
+      ]
+    },
+    {
+      "id": "swap-source",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-1",
+          "doc": "D1",
+          "source_revision": "s2"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s1"
+        }
+      ]
+    },
+    {
+      "id": "wrong-review",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-X",
+          "doc": "D1",
+          "source_revision": "s1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s2"
+        }
+      ]
+    },
+    {
+      "id": "reorder",
+      "edges": [
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s2"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-1",
+          "doc": "D1",
+          "source_revision": "s1"
+        }
+      ]
+    },
+    {
+      "id": "extra-field",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "review": "M-1",
+          "doc": "D1",
+          "source_revision": "s1",
+          "compatible": true
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "review": "M-2",
+          "doc": "D2",
+          "source_revision": "s2"
+        }
+      ]
+    }
+  ],
+  "expected_counts": {
+    "ordered_endpoints": 6,
+    "ordered_context": 3,
+    "ordered_review": 5,
+    "strict_chain": 1
+  },
+  "actual_compatibility": null,
+  "actual_migration": null,
+  "actual_authority": null
+}

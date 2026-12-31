@@ -1574,3 +1574,9 @@ Reproduce `python scripts/analyze_aisu_review_policy_migration_metadata.py`, `py
 7 กรณี synthetic expected edges1→2 M-1,2→3 M-2. Loose graph reachable7/7 แต่ typed ordered endpoint2/7, typed edge set3/7, strict chain1/7. Skip direct/reorder/duplicate/wrong review/extra/bool endpoint ไม่ใช่ chain witness เดิม; reachability ไม่พิสูจน์ compatibility หรือ migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_migration_chain_exact_edges.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_migration_chain_exact_edges.py' -v`; [fixture](./aisu_review_migration_chain_exact_edges_fixture.json).
+
+## AISU-R274: edge migration ต้องตรง document/source revision ต่อ edge
+
+7 กรณี synthetic expected endpoints และ review ref พร้อม doc/source revision อิสระ. Ordered endpoints6/7, ordered doc/source context3/7, ordered review5/7, strict chain1/7. Doc ผิด, source revision ผิดหรือสลับ, review ผิด และ field compatible เพิ่มเองไม่ใช่ witness เดิม; metadata ไม่พิสูจน์ compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_migration_edge_context_binding.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_migration_edge_context_binding.py' -v`; [fixture](./aisu_review_migration_edge_context_binding_fixture.json).

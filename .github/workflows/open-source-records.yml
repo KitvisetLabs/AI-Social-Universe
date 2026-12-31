@@ -1171,3 +1171,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_migration_chain_exact_edges.py
           python -m unittest discover -s scripts -p 'test_aisu_review_migration_chain_exact_edges.py' -v
+
+      - name: Check aisu review migration edge context binding
+        run: |
+          python scripts/analyze_aisu_review_migration_edge_context_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_migration_edge_context_binding.py' -v
