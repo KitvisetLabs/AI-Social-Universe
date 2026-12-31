@@ -1,0 +1,267 @@
+{
+  "task": "AISU-R214",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "74a70c0fd600adf60d38bc42670f1e8b153b3dc8",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "scope": "original synthetic half-open attribution and independent exact event scope, no actual authority",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": []
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        }
+      ],
+      "witness": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": []
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "within": true,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "left",
+      "candidate": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "within": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "candidate": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        }
+      ],
+      "witness": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "within": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "candidate": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": []
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": []
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "within": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "relabel_tick",
+      "candidate": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 6,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 6,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "within": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_only_left",
+      "candidate": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": []
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        }
+      ],
+      "witness": [
+        {
+          "lo": 6,
+          "hi": 7,
+          "events": [
+            {
+              "tick": 7,
+              "id": "event7"
+            }
+          ]
+        },
+        {
+          "lo": 7,
+          "hi": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": false,
+        "within": true,
+        "review": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

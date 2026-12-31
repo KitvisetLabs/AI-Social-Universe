@@ -871,3 +871,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_adjacent_window_coverage.py
           python -m unittest discover -s scripts -p 'test_aisu_review_adjacent_window_coverage.py' -v
+
+      - name: Check aisu review boundary event attribution
+        run: |
+          python scripts/analyze_aisu_review_boundary_event_attribution.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_boundary_event_attribution.py' -v
