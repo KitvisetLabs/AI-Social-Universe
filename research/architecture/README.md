@@ -1610,3 +1610,9 @@ Reproduce `python scripts/analyze_aisu_review_source_repository_manifest_scope.p
 ตรวจ GitHub readback path aisu_review_witness_manifest_exact_scope_fixture.json ที่ R277 commit4e26d86aa58415a1b9876210e9edb46505678561 และ R278 commit98ae0d880a46e4d3d10e356f8b9184e4590f7828 ได้ bytes เท่ากันและ blob8e99011b71b415c5c4f1e7c1dabd84675eab757e. 5 กรณี documentary candidate รวม path/repo projection สมมติ: claimed blob4/5, observed exact tuple2/5, expected revision4/5, strict expected envelope1/5. ไม่อ้างว่า synthetic path/repo มีอยู่จริง; blob เดียวกันไม่ยืนยัน revision scope หรือ authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_same_blob_revision_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_same_blob_revision_scope.py' -v`; [fixture](./aisu_review_same_blob_revision_scope_fixture.json).
+
+## AISU-R280: same path แต่ต่าง revision/bytes ที่ตรวจได้จริง
+
+GitHub readback .github/workflows/open-source-records.yml ที่ R278 commit98ae0d880a46e4d3d10e356f8b9184e4590f7828 blob c8f25b6c2192eff222153dfe01c1d03b452b0412 และ R279 commit71de81bd67cc20acdc2dd800373ff564c3d7e589 blob5752992ac0226c23e11f254d73c78e0b56b1683b. Prefix ก่อนหน้าเหมือนเดิม และเพิ่ม248 byte ตาม step check R279; CI ตรวจ exact Git blob สอง prefix โดยไม่อ้างว่า current path เป็น revision เก่า. Path เดียวไม่ใช่ pin เนื้อหาเดียว; ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_same_path_distinct_blob_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_same_path_distinct_blob_scope.py' -v`; [fixture](./aisu_review_same_path_distinct_blob_scope_fixture.json).

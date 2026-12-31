@@ -1,0 +1,29 @@
+{
+  "scope": "Actual GitHub workflow path readback at exact revisions; documentary integrity only",
+  "repo": "KitvisetLabs/AI-Social-Universe",
+  "path": ".github/workflows/open-source-records.yml",
+  "observations": [
+    {
+      "commit": "98ae0d880a46e4d3d10e356f8b9184e4590f7828",
+      "blob": "c8f25b6c2192eff222153dfe01c1d03b452b0412",
+      "byte_length": 68729
+    },
+    {
+      "commit": "71de81bd67cc20acdc2dd800373ff564c3d7e589",
+      "blob": "5752992ac0226c23e11f254d73c78e0b56b1683b",
+      "byte_length": 68977
+    }
+  ],
+  "append_delta": "\n      - name: Check aisu review same blob revision scope\n        run: |\n          python scripts/analyze_aisu_review_same_blob_revision_scope.py\n          python -m unittest discover -s scripts -p 'test_aisu_review_same_blob_revision_scope.py' -v\n",
+  "expected": {
+    "prefix_match": true,
+    "blob_distinct": true,
+    "delta_bytes": 248,
+    "old_blob_exact": true,
+    "new_blob_exact": true,
+    "actual_authority": null
+  },
+  "actual_compatibility": null,
+  "actual_migration": null,
+  "actual_authority": null
+}
