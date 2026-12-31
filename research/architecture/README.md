@@ -1670,3 +1670,9 @@ Reproduce `python scripts/analyze_aisu_review_known_protocol_version_gate.py`, `
 8 กรณี synthetic matrix มี 1→1 D11/R11 และ1→2 D12/R12 เท่านั้น. Loose pair6/8, typed pair5/8, typed pair+digest+review3/8, strict documentary2/8. Reverse/unknown version/bool/wrong digest/ref/extra compatible field ไม่รับ; matrix เป็นแบบทดสอบเอกสาร ไม่ใช่การรับรอง compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_independent_protocol_digest_matrix.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_protocol_digest_matrix.py' -v`; [fixture](./aisu_review_independent_protocol_digest_matrix_fixture.json).
+
+## AISU-R290: duplicate/conflicting matrix row ต้อง hold ก่อน last-wins
+
+7 กรณี synthetic independent matrix. Last-wins map4/7, unique pair4/7, strict unique matrix2/7, exact ordered1/7. Duplicate เดิมหรือ conflict ก่อน row canonical ถูก last-wins กลบ; conflict หลังเปลี่ยนค่า. ไม่รับ duplicate แม้ map สุดท้ายตรง และไม่อ้าง compatibility/migration/authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_independent_matrix_duplicate_rows.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_matrix_duplicate_rows.py' -v`; [fixture](./aisu_review_independent_matrix_duplicate_rows_fixture.json).
