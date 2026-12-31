@@ -1412,3 +1412,9 @@ Reproduce `python scripts/analyze_aisu_review_signed_zero_witness_scope.py`, `py
 ต่อจาก [R245](https://github.com/KitvisetLabs/AI-Social-Universe/commit/5e1975567f00a8c690caa07f367bf2b7608bf68a) 6 คู่สังเคราะห์ เก็บ token เป็นข้อความและ declared type แยก: คู่เอกสารตรง4/6, token คู่ตรง5/6, ประกาศ int ทั้งคู่4/6, parser ได้ int ทั้งคู่4/6, เครื่องหมายลบทั้งคู่5/6, token -0 อิสระทั้งคู่3/6, ครบ1/6. token ตรงทั้งคู่แต่ประกาศ decimal ไม่ผ่าน; ประกาศ int ทั้งคู่แต่ token -0.0 ไม่ผ่าน. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจรูปแบบข้อมูล token และชนิดที่ไม่ใช่ชนิดข้อความ. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_signed_token_declared_type_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_signed_token_declared_type_scope.py' -v`; [fixture](./aisu_review_signed_token_declared_type_scope_fixture.json).
+
+## AISU-R247: ตรวจชนิดฟิลด์ก่อน parser ตัวเลข
+
+ต่อจาก [R246](https://github.com/KitvisetLabs/AI-Social-Universe/commit/c438bada8ff7bba6bd537af6cec6425ac5b2dd06) 6 คู่สังเคราะห์: คู่เอกสารตรง5/6 แต่ token เป็นข้อความทั้งคู่3/6, declared type เป็นข้อความ int ทั้งคู่5/6, schema ครบ2/6, parse เป็น int ทั้งคู่1/6 และ token -0 อิสระครบ1/6. null/ตัวเลข/array ต้องไม่ถูกแปลงเป็นข้อความเอง การประกาศ int เป็นตัวเลขก็ไม่ผ่าน; ข้อความ malformed ผ่าน schema แต่ parser ปฏิเสธ. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ whitespace/padded token ที่ parser ยอมรับแต่รูปแบบไม่ตรง. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_token_schema_preparse_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_token_schema_preparse_scope.py' -v`; [fixture](./aisu_review_token_schema_preparse_scope_fixture.json).

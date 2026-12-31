@@ -1,0 +1,75 @@
+{
+  "round": "AISU-R247",
+  "scope": "synthetic documentary token field types before parsing",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "token": "-0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "-0",
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "co_number",
+      "candidate": {
+        "token": 0,
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": 0,
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "co_null",
+      "candidate": {
+        "token": null,
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": null,
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "co_declared_number",
+      "candidate": {
+        "token": "-0",
+        "declared_type": 1
+      },
+      "witness": {
+        "token": "-0",
+        "declared_type": 1
+      }
+    },
+    {
+      "id": "witness_array",
+      "candidate": {
+        "token": "-0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": [
+          "-0"
+        ],
+        "declared_type": "int"
+      }
+    },
+    {
+      "id": "co_malformed",
+      "candidate": {
+        "token": "- 0",
+        "declared_type": "int"
+      },
+      "witness": {
+        "token": "- 0",
+        "declared_type": "int"
+      }
+    }
+  ],
+  "actual_authority": null
+}
