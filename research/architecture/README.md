@@ -1266,3 +1266,9 @@ Reproduce `python scripts/analyze_aisu_review_translation_route_uniqueness.py`, 
 กรณีสังเคราะห์ 6 กรณี ต่อจาก [R221](https://github.com/KitvisetLabs/AI-Social-Universe/commit/84e2dcd4b99386509d8da735f51c95c0d31ad590): เปรียบเทียบป้ายสมมติ 2 คู่ที่ต้องคงลำดับหรือไม่ต้องเรียงตามขอบเขตที่ประกาศไว้ต่างหาก. ตรงตามนิยามผู้ส่ง 3/6 แต่ตรงขอบเขตอิสระ 2/6; การเปลี่ยนโหมด ordered เป็น unordered พร้อมกลับลำดับทำให้ผ่านเฉพาะเกณฑ์ผู้ส่ง แต่ไม่ผ่าน manifest อิสระ. ไม่มีตัวตน สิทธิ อำนาจ การอนุญาตหรือการใช้งานจริง. M01/M11/M17 ต่อไปทดสอบ prefix scope กับ full sequence; PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_ordered_manifest_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_ordered_manifest_scope.py' -v`; [fixture](./aisu_review_ordered_manifest_scope_fixture.json).
+
+## AISU-R223: ขอบเขตเอกสารส่วนต้นไม่ใช่เอกสารครบชุด
+
+สังเคราะห์ต่อจาก [R222](https://github.com/KitvisetLabs/AI-Social-Universe/commit/a1ebbb56b1bf076476f1707c07dc55e050606a57): 6 กรณีเอกสารสามขั้นตอนและ prefix สองขั้นตอน. คู่เอกสารตรงกัน 5/6 ผ่านขอบเขตผู้ส่ง3/6 แต่ผ่านขอบเขตอิสระ2/6. สองเอกสารตัดขั้นตอนท้ายตรงกันไม่ผ่าน full; เปลี่ยนชื่อขอบเขตเป็น prefix ทั้งคู่ผ่านเฉพาะเกณฑ์ผู้ส่ง; ส่วนเกินและเอกสารขาดไม่ผ่าน. ขอบเขต prefix ที่ประกาศล่วงหน้าถูกต้องแต่ไม่ใช่หลักฐานจบงานครบชุด. ไม่มีสิทธิ ตัวตน อำนาจ การอนุญาตหรือระบบจริง. M01/M11/M17 ถัดไปตรวจรอยต่อ prefix/full ที่มี record อิสระ. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_prefix_completion_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_prefix_completion_scope.py' -v`; [fixture](./aisu_review_prefix_completion_scope_fixture.json).

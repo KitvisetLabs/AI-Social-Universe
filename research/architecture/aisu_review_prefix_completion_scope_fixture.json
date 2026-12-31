@@ -1,0 +1,83 @@
+{
+  "round": "AISU-R223",
+  "scope": "synthetic documentary records",
+  "cases": [
+    {
+      "id": "full",
+      "mode": "full",
+      "candidate": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "witness": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "prefix_expected",
+      "mode": "prefix",
+      "candidate": [
+        "s1",
+        "s2"
+      ],
+      "witness": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "co_truncated",
+      "mode": "full",
+      "candidate": [
+        "s1",
+        "s2"
+      ],
+      "witness": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "co_relabel",
+      "mode": "prefix",
+      "candidate": [
+        "s1",
+        "s2"
+      ],
+      "witness": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "overlong",
+      "mode": "full",
+      "candidate": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "witness": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "missing",
+      "mode": "full",
+      "candidate": null,
+      "witness": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "actual_authority": null
+}
