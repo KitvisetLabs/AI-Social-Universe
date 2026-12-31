@@ -1454,3 +1454,9 @@ Reproduce `python scripts/analyze_aisu_review_field_key_normalization_collision.
 ต่อจาก R252 เก็บ witness คู่ดิบตามลำดับแยกจาก candidate และ projection. 6 กรณีสังเคราะห์ projection หลัง NFKC key/NFC value ตรง5/6 แต่ raw ordered witness ตรง1/6, exact unique key-set4/6, gate รวม1/6. การสลับลำดับ alias ที่เข้ากันได้ ชน key แล้วทับค่า และรูป accent แยกอาจให้ projection เดียวกันโดยไม่เท่ากับ witness อิสระ. เปรียบเทียบเอกสารเท่านั้น ไม่มี identity/authorization/permission/deployment จริง. M01/M11/M17; PR3 unmerged, A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_projection_witness_preservation.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_projection_witness_preservation.py' -v`; [fixture](./aisu_review_projection_witness_preservation_fixture.json).
+
+## AISU-R254: digest ที่ self-claim ตรงไม่ใช่ witness ที่ pin อิสระ
+
+Git blob pin ของ fixture R253 อ่านจาก commit c2fe3bf8d522f354075d416fc24fd1d30aa837e0 คือ 18a92e16a02433e3a15cab1b41c2de27d7e173f8. 6 กรณี synthetic: digest ที่ประกาศตรง bytes candidate5/6, digest ที่ประกาศตรง pin2/6, digest ของ bytes ตรง pin1/6, รวม1/6; เพิ่ม newline, minify, reverse cases, แก้ scope แล้วคำนวณ digest ใหม่อาจตรง self-claim แต่ไม่ตรง pin อิสระ. เป็นการตรวจความคงเดิมของ blob ไม่ใช่ลายเซ็นหรืออำนาจจริง/permission/deployment. M01/M11/M17, PR3 unmerged, A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_independent_digest_witness.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_witness.py' -v`; [fixture](./aisu_review_independent_digest_witness_fixture.json).
