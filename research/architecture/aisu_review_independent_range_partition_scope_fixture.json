@@ -1,0 +1,121 @@
+{
+  "scope": "Synthetic half-open ranges over independently pinned workflow prefix, no execution",
+  "pins_path": "research/architecture/aisu_review_same_path_distinct_blob_scope_fixture.json",
+  "pins_blob": "b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c",
+  "expected_ranges": [
+    [
+      0,
+      68729
+    ],
+    [
+      68729,
+      68977
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "ranges": [
+        [
+          0,
+          68729
+        ],
+        [
+          68729,
+          68977
+        ]
+      ]
+    },
+    {
+      "id": "overlap",
+      "ranges": [
+        [
+          0,
+          68730
+        ],
+        [
+          68729,
+          68977
+        ]
+      ]
+    },
+    {
+      "id": "gap",
+      "ranges": [
+        [
+          0,
+          68728
+        ],
+        [
+          68729,
+          68977
+        ]
+      ]
+    },
+    {
+      "id": "shift-boundary",
+      "ranges": [
+        [
+          0,
+          68728
+        ],
+        [
+          68728,
+          68977
+        ]
+      ]
+    },
+    {
+      "id": "reverse",
+      "ranges": [
+        [
+          68729,
+          68977
+        ],
+        [
+          0,
+          68729
+        ]
+      ]
+    },
+    {
+      "id": "same-summed-length-overlap-tail-gap",
+      "ranges": [
+        [
+          0,
+          68729
+        ],
+        [
+          68728,
+          68976
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "ranges": [
+        [
+          0,
+          68729
+        ],
+        [
+          68729,
+          68977
+        ],
+        [
+          68729,
+          68977
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "summed_length_match": 4,
+    "full_union": 5,
+    "disjoint_complete": 3,
+    "exact_ordered_partition": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

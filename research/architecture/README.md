@@ -1628,3 +1628,9 @@ Reproduce `python scripts/analyze_aisu_review_workflow_prefix_mutation_scope.py`
 7 กรณี synthetic ตรึง R280 fixture blob b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c และ exact old/new bytes. Expected offset68729,length248,end68977; end หลัง coercion ตรง6/7, typed offset/length3/7, full blob6/7, strict boundary1/7. เลื่อน offset และชดเชย length, string offset, extra field และ mutation byte ในหน่วยความจำไม่ผ่าน; ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_append_boundary_offset_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_append_boundary_offset_scope.py' -v`; [fixture](./aisu_review_append_boundary_offset_scope_fixture.json).
+
+## AISU-R283: independent half-open byte ranges ไม่เท่ากับรวมความยาวหรือ union
+
+7 กรณี synthetic ตรึง R280 exact prefixes [0,68729),[68729,68977). Summed length ตรง4/7, full union5/7, disjoint complete3/7, exact ordered partition1/7. Overlap+tail gap อาจทำให้ความยาวรวมเท่าเดิม, shifted boundary/reverse ยังครอบคลุม disjoint แต่ไม่ตรง declaration อิสระ. ไม่รัน workflow สมมติหรืออ้าง authority/compatibility/migration. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_independent_range_partition_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_range_partition_scope.py' -v`; [fixture](./aisu_review_independent_range_partition_scope_fixture.json).
