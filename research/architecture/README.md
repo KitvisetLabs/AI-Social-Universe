@@ -1424,3 +1424,9 @@ Reproduce `python scripts/analyze_aisu_review_token_schema_preparse_scope.py`, `
 ต่อจาก [R247](https://github.com/KitvisetLabs/AI-Social-Universe/commit/93296e63ce9c0979ef297484fc1b1c02c16098a8) 6 คู่สังเคราะห์: คู่ไบต์ตรง5/6, strip แล้วตรง -0 ทั้งคู่5/6, JSON parser ให้ int0 ทั้งคู่4/6, ตรง token อิสระทั้งคู่1/6. ช่องว่าง ASCII หน้า/ท้ายอาจผ่าน parser แต่ NBSP ไม่ผ่านแม้ strip ออกได้; ช่องว่างภายใน - 0 ไม่ผ่าน. ไม่แก้ token ก่อนตรวจหลักฐาน. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ Unicode minus และ ASCII sign แยก. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_token_whitespace_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_token_whitespace_scope.py' -v`; [fixture](./aisu_review_token_whitespace_scope_fixture.json).
+
+## AISU-R249: เครื่องหมาย Unicode ที่ดูคล้ายกันไม่ใช่ ASCII canonical
+
+ต่อจาก [R248](https://github.com/KitvisetLabs/AI-Social-Universe/commit/137650990eaa6cb566acad03fa18d30ccc13945f) 6 คู่สังเคราะห์: คู่ไบต์ตรง5/6, NFKC ตรง -0 ทั้งคู่3/6, parser JSON ตรง int0 ทั้งคู่1/6, ตรง canonical อิสระ1/6. fullwidth minus และ fullwidth digit กลับเป็น ASCII หลัง normalize แต่ Unicode minus U+2212 และ en dash ไม่ใช่ ASCII; ไม่ normalize เพื่อรับหลักฐานใหม่โดยอัตโนมัติ. ไม่มีตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปตรวจ Unicode normalization กับ witness scope ของฟิลด์ข้อความอื่น. PR3 unmerged [governance](../../GOVERNANCE.md). A10 original core ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_unicode_sign_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_unicode_sign_scope.py' -v`; [fixture](./aisu_review_unicode_sign_scope_fixture.json).
