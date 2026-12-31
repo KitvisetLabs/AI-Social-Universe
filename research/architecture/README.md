@@ -1496,3 +1496,9 @@ Reproduce `python scripts/analyze_aisu_review_annotation_member_order_scope.py`,
 7 กรณีสังเคราะห์ expected list ของ object label/revision. ทุก member เป็น dict6/7, projection เฉพาะสอง field ตรง3/7, key exact4/7, รวมชนิดและลำดับ exact1/7. Extra field ถูกทิ้งจาก projection หรือ bool true เทียบ int1 ได้ แต่ไม่ใช่ witness เท่ากัน. Missing/reverse/nested value/mixed type แยกกัน. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_nested_member_field_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_member_field_scope.py' -v`; [fixture](./aisu_review_nested_member_field_scope_fixture.json).
+
+## AISU-R261: duplicate label ใน nested annotation ไม่เท่ากับ projection หลัง last-wins
+
+7 กรณีสังเคราะห์: last-wins ตรง4/7, NFKC last-wins5/7, raw unique4/7, strict ordered exact1/7. Duplicate ก่อน/หลังอาจเปลี่ยนผลตามลำดับ; duplicate ค่าเดิมก็ยังไม่ใช่ witness เดียว; fullwidth alias ไม่ใช่ raw canonical. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_nested_duplicate_label_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_duplicate_label_scope.py' -v`; [fixture](./aisu_review_nested_duplicate_label_scope_fixture.json).

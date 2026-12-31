@@ -1,0 +1,127 @@
+{
+  "scope": "Synthetic nested annotation label uniqueness only",
+  "expected": [
+    {
+      "label": "A",
+      "revision": 1
+    },
+    {
+      "label": "B",
+      "revision": 2
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        {
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "reordered",
+      "rows": [
+        {
+          "label": "B",
+          "revision": 2
+        },
+        {
+          "label": "A",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "duplicate-before",
+      "rows": [
+        {
+          "label": "A",
+          "revision": 0
+        },
+        {
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "duplicate-after",
+      "rows": [
+        {
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "label": "B",
+          "revision": 2
+        },
+        {
+          "label": "A",
+          "revision": 0
+        }
+      ]
+    },
+    {
+      "id": "duplicate-identical",
+      "rows": [
+        {
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "label": "B",
+          "revision": 2
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "compatibility-alias",
+      "rows": [
+        {
+          "label": "Ａ",
+          "revision": 1
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "wrong-revision",
+      "rows": [
+        {
+          "label": "A",
+          "revision": 2
+        },
+        {
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    }
+  ],
+  "expected_counts": {
+    "last_wins_match": 4,
+    "normalized_last_wins_match": 5,
+    "unique_raw": 4,
+    "strict_ordered": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}
