@@ -1332,3 +1332,9 @@ Reproduce `python scripts/analyze_aisu_review_field_representation_scope.py`, `p
 สังเคราะห์ต่อจาก [R232](https://github.com/KitvisetLabs/AI-Social-Universe/commit/d1b042c85ee112dd139c881ad29b23497fc6ea84) 6 กรณี: คู่เอกสารตรงกัน5/6 เกณฑ์ที่ผู้ส่งระบุ4/6 แต่ schema อิสระและค่าครบ1/6. ลบ payload, ใช้ null, หรือแทรกฟิลด์เกินไม่ได้รับการยอมรับแม้คู่เอกสารตรงกัน; ค่า label ผิดและ witness ขาดถือไม่ผ่าน. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจ หรือใช้งานจริง. M01/M11/M17 ต่อไปแยกชนิดข้อมูล null/empty/value. PR3 unmerged [governance](../../GOVERNANCE.md).
 
 Reproduce `python scripts/analyze_aisu_review_missing_field_policy_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_missing_field_policy_scope.py' -v`; [fixture](./aisu_review_missing_field_policy_scope_fixture.json).
+
+## AISU-R234: ค่า 0 ต้องไม่เท่ากับ Boolean false หรือสถานะขาดข้อมูล
+
+สังเคราะห์ต่อจาก [R233](https://github.com/KitvisetLabs/AI-Social-Universe/commit/0d3455c842d83afcbe3a9fbaca172a97d4db16d2) 6 กรณี. คู่เอกสารตรงกัน6/6 ฟิลด์มี5/6 การเปรียบเทียบ Python แบบไม่ตรวจชนิดยอมรับ integer0 และ Boolean false รวม2/6 แต่ระบุชนิด int อิสระยอมรับ1/6. สตริงว่าง null ไม่มีฟิลด์ และสตริง "0" ไม่ใช่ integer0. ไม่มีข้อมูลจริง ตัวตน สิทธิ อำนาจหรือการใช้งานจริง. M01/M11/M17 ต่อไปตรวจตัวเลขศูนย์ที่ต่างรูปแบบกับชนิด. PR3 unmerged [governance](../../GOVERNANCE.md).
+
+Reproduce `python scripts/analyze_aisu_review_null_empty_typed_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_null_empty_typed_scope.py' -v`; [fixture](./aisu_review_null_empty_typed_scope_fixture.json).
