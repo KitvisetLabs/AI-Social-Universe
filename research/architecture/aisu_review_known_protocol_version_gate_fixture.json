@@ -1,0 +1,83 @@
+{
+  "scope": "Synthetic known hash protocol/version, no actual execution or authority",
+  "expected": {
+    "protocol": "doc-hash",
+    "version": 1,
+    "algorithm": "sha256"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "protocol": "doc-hash",
+        "version": 1,
+        "algorithm": "sha256"
+      }
+    },
+    {
+      "id": "text-version",
+      "fields": {
+        "protocol": "doc-hash",
+        "version": "1",
+        "algorithm": "sha256"
+      }
+    },
+    {
+      "id": "bool-version",
+      "fields": {
+        "protocol": "doc-hash",
+        "version": true,
+        "algorithm": "sha256"
+      }
+    },
+    {
+      "id": "unknown-version",
+      "fields": {
+        "protocol": "doc-hash",
+        "version": 2,
+        "algorithm": "sha256"
+      }
+    },
+    {
+      "id": "case-protocol",
+      "fields": {
+        "protocol": "DOC-HASH",
+        "version": 1,
+        "algorithm": "sha256"
+      }
+    },
+    {
+      "id": "other-algorithm",
+      "fields": {
+        "protocol": "doc-hash",
+        "version": 1,
+        "algorithm": "sha512"
+      }
+    },
+    {
+      "id": "missing-version",
+      "fields": {
+        "protocol": "doc-hash",
+        "algorithm": "sha256"
+      }
+    },
+    {
+      "id": "unknown-field",
+      "fields": {
+        "protocol": "doc-hash",
+        "version": 1,
+        "algorithm": "sha256",
+        "verified": true
+      }
+    }
+  ],
+  "expected_counts": {
+    "loose_default": 5,
+    "protocol_exact": 7,
+    "version_exact_int": 4,
+    "strict_known_protocol": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

@@ -1658,3 +1658,9 @@ Reproduce `python scripts/analyze_aisu_review_hash_serialization_declaration.py`
 8 กรณี synthetic expected algorithm sha256, serialization compact-sorted-utf8, version int1. Loose defaults/case projection8/8, unique exact keys4/8, required typed values4/8, strict map2/8, ordered exact1/8. Duplicate, case key/value, unknown trusted field, missing/string version ไม่ใช่ declaration เดิม. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_hash_declaration_schema_exact.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_hash_declaration_schema_exact.py' -v`; [fixture](./aisu_review_hash_declaration_schema_exact_fixture.json).
+
+## AISU-R288: known protocol/version ต้องตรงชนิดและไม่เดาจาก default
+
+8 กรณี synthetic expected doc-hash version int1 algorithm sha256. Loose defaults/int coercion5/8, exact protocol7/8, exact int1 version4/8, strict known protocol1/8. String/bool, unknown version, case alias, other algorithm, missing/extra fields ไม่รับเป็น protocol ที่ทราบ. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_known_protocol_version_gate.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_known_protocol_version_gate.py' -v`; [fixture](./aisu_review_known_protocol_version_gate_fixture.json).
