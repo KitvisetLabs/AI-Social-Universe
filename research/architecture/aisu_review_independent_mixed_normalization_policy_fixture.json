@@ -1,0 +1,99 @@
+{
+  "scope": "Synthetic mixed documentary normalization policy independently declared",
+  "expected_policy": {
+    "keys": "exact",
+    "values": "NFC"
+  },
+  "expected": {
+    "label": "Café"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "policy": {
+        "keys": "exact",
+        "values": "NFC"
+      },
+      "fields": [
+        [
+          "label",
+          "Café"
+        ]
+      ]
+    },
+    {
+      "id": "allowed-decomposition",
+      "policy": {
+        "keys": "exact",
+        "values": "NFC"
+      },
+      "fields": [
+        [
+          "label",
+          "Café"
+        ]
+      ]
+    },
+    {
+      "id": "key-alias",
+      "policy": {
+        "keys": "NFKC",
+        "values": "NFC"
+      },
+      "fields": [
+        [
+          "ｌａｂｅｌ",
+          "Café"
+        ]
+      ]
+    },
+    {
+      "id": "value-alias",
+      "policy": {
+        "keys": "exact",
+        "values": "NFKC"
+      },
+      "fields": [
+        [
+          "label",
+          "Ｃafé"
+        ]
+      ]
+    },
+    {
+      "id": "policy-only-mismatch",
+      "policy": {
+        "keys": "NFKC",
+        "values": "NFKC"
+      },
+      "fields": [
+        [
+          "label",
+          "Café"
+        ]
+      ]
+    },
+    {
+      "id": "wrong-value",
+      "policy": {
+        "keys": "exact",
+        "values": "NFC"
+      },
+      "fields": [
+        [
+          "label",
+          "Coffee"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "self_policy_match": 5,
+    "independent_payload_match": 3,
+    "exact_policy_match": 3,
+    "strict_combined": 2
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

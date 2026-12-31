@@ -1544,3 +1544,9 @@ Reproduce `python scripts/analyze_aisu_review_recursive_escaped_json_names.py`, 
 6 กรณี synthetic: decoded exact unique5/6, NFC4/6, NFKC3/6, NFKC+casefold1/6, raw exact1/6. ชื่อ label กับ Label ต่างกันตาม policy decoded case-sensitive; fullwidth alias และ accent แบบแยกต่างชนภายใต้ normalization ที่ต่างกัน. Escaped duplicate ชนหลัง decode แต่ชื่อใน object ต่างกันไม่ชน scope. ไม่มีการยกระดับสิทธิ/ตัวตน/authority/deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_nested_key_normalization_policy.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_nested_key_normalization_policy.py' -v`; [fixture](./aisu_review_nested_key_normalization_policy_fixture.json).
+
+## AISU-R269: mixed policy ต้องอ้าง declaration อิสระ ไม่ใช่ให้ candidate เลือกเอง
+
+6 กรณี synthetic expected ชื่อ key exact และ value NFC. Self-declared policy ทำให้ match5/6 แต่ payload ภายใต้ policy อิสระ3/6, declaration ตรง3/6, combined2/6 (canonical และ decomposed value ที่อนุญาต). Fullwidth key/value และเปลี่ยน policy แม้ payload เท่าเดิมไม่ผ่าน. เป็นการตรวจเอกสาร ไม่ใช่ตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_independent_mixed_normalization_policy.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_independent_mixed_normalization_policy.py' -v`; [fixture](./aisu_review_independent_mixed_normalization_policy_fixture.json).

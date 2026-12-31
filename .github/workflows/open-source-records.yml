@@ -1146,3 +1146,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_nested_key_normalization_policy.py
           python -m unittest discover -s scripts -p 'test_aisu_review_nested_key_normalization_policy.py' -v
+
+      - name: Check aisu review independent mixed normalization policy
+        run: |
+          python scripts/analyze_aisu_review_independent_mixed_normalization_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_mixed_normalization_policy.py' -v
