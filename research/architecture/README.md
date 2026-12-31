@@ -1478,3 +1478,9 @@ Reproduce `python scripts/analyze_aisu_review_context_type_alias_scope.py`, `pyt
 6 กรณีสังเคราะห์ expected document "D", annotation null ที่ระบุชัด. การใช้ get default ทำให้ตรง4/6 แต่ exact keys3/6, explicit null4/6, exact document4/6, รวม1/6. ไม่มี key annotation ไม่ใช่ null ที่ตั้งใจระบุ; document หายไปไม่อาจเติมจาก default แล้วรับ evidence. เป็น documentary scope เท่านั้น ไม่มี identity/authority/permission/deployment. M01/M11/M17, PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_missing_null_context_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_missing_null_context_scope.py' -v`; [fixture](./aisu_review_missing_null_context_scope_fixture.json).
+
+## AISU-R258: annotation array ว่างต่างจาก null และ collection ชนิดอื่น
+
+7 กรณีสังเคราะห์ expected annotations [] ต้องปรากฏชัด. falsy default6/7, key ปรากฏ6/7, type list2/7, exact explicit empty array1/7. Missing, null, "", {}, false ไม่เท่ากับ []; [null] เป็น list แต่ไม่ว่าง. เป็นการตรวจเอกสารไม่ใช่สิทธิ อำนาจ ตัวตนจริง หรือ deployment. M01/M11/M17, PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_annotation_empty_collection_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_annotation_empty_collection_scope.py' -v`; [fixture](./aisu_review_annotation_empty_collection_scope_fixture.json).
