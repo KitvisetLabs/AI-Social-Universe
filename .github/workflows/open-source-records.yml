@@ -1136,3 +1136,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_json_trailing_duplicate_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_json_trailing_duplicate_scope.py' -v
+
+      - name: Check aisu review recursive escaped json names
+        run: |
+          python scripts/analyze_aisu_review_recursive_escaped_json_names.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_recursive_escaped_json_names.py' -v

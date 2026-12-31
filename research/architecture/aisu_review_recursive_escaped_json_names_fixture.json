@@ -1,0 +1,39 @@
+{
+  "scope": "Synthetic nested JSON documentary duplicate-name control",
+  "expected_raw": "{\"doc\":{\"label\":\"A\"}}",
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "{\"doc\":{\"label\":\"A\"}}"
+    },
+    {
+      "id": "escaped-top-duplicate",
+      "raw": "{\"doc\":null,\"\\u0064oc\":{\"label\":\"A\"}}"
+    },
+    {
+      "id": "nested-duplicate",
+      "raw": "{\"doc\":{\"label\":\"X\",\"label\":\"A\"}}"
+    },
+    {
+      "id": "nested-escaped-duplicate",
+      "raw": "{\"doc\":{\"label\":\"X\",\"\\u006cabel\":\"A\"}}"
+    },
+    {
+      "id": "different-scopes",
+      "raw": "{\"doc\":{\"label\":\"A\"},\"other\":{\"label\":\"A\"}}"
+    },
+    {
+      "id": "escaped-single",
+      "raw": "{\"\\u0064oc\":{\"label\":\"A\"}}"
+    }
+  ],
+  "expected_counts": {
+    "default_match": 5,
+    "raw_global_lexical_unique": 4,
+    "recursive_decoded_unique": 3,
+    "exact_raw": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

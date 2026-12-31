@@ -1532,3 +1532,9 @@ Reproduce `python scripts/analyze_aisu_review_json_tuple_byte_frame_scope.py`, `
 8 กรณีสังเคราะห์ object ที่บรรจุ tuple ["A","B"]: prefix decoder ตรง6/8, full default parser ตรง5/8, full unique-name parser ผ่าน5/8 แต่ raw exact1/8. Trailing object หลัง JSON แรกไม่ใช่ frame เดียว; duplicate key แม้ค่าซ้ำหรือ last-wins ตรงก็ต้อง hold. การ parse ได้ไม่เท่ากับ raw witness หรืออำนาจจริง. ไม่มีตัวตน สิทธิ หรือ deployment. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_json_trailing_duplicate_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_json_trailing_duplicate_scope.py' -v`; [fixture](./aisu_review_json_trailing_duplicate_scope_fixture.json).
+
+## AISU-R267: ชื่อ JSON escaped ที่ซ้ำต้องตรวจต่อ object หลัง decode
+
+6 กรณีสังเคราะห์ default parse ตรง5/6, raw lexical global unique4/6, recursive decoded per-object unique3/6, raw exact1/6. ชื่อ doc กับ escaped \u0064oc หรือ label กับ escaped \u006cabel ต่างรูปเขียนแต่ชื่อ decoded เดียวกัน; ชื่อ label ซ้ำใน object คนละตัวไม่ใช่ duplicate ใน scope เดียว. Regex lexical baseline ใช้กับ fixture เท่านั้น ไม่ใช่ JSON parser. ไม่มีตัวตน อำนาจ สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_recursive_escaped_json_names.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_recursive_escaped_json_names.py' -v`; [fixture](./aisu_review_recursive_escaped_json_names_fixture.json).
