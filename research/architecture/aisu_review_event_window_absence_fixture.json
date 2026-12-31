@@ -1,0 +1,111 @@
+{
+  "task": "AISU-R211",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "601917026c6717d43d1aaf72697656e2364419c6",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "scope": "independent synthetic window expectation; absence cannot establish empty manifest",
+  "cases": [
+    {
+      "id": "declared_empty",
+      "window": "empty",
+      "candidate": [],
+      "witness": [],
+      "expected": {
+        "pair": true,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "missing_both",
+      "window": "empty",
+      "candidate": null,
+      "witness": null,
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "candidate_missing",
+      "window": "empty",
+      "candidate": null,
+      "witness": [],
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "nonempty_exact",
+      "window": "nonempty",
+      "candidate": [
+        {
+          "seq": 7,
+          "kind": "review"
+        }
+      ],
+      "witness": [
+        {
+          "seq": 7,
+          "kind": "review"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "nonempty_erased",
+      "window": "nonempty",
+      "candidate": [],
+      "witness": [],
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "empty_injected",
+      "window": "empty",
+      "candidate": [
+        {
+          "seq": 7,
+          "kind": "review"
+        }
+      ],
+      "witness": [
+        {
+          "seq": 7,
+          "kind": "review"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_missing",
+      "window": "nonempty",
+      "candidate": [
+        {
+          "seq": 7,
+          "kind": "review"
+        }
+      ],
+      "witness": null,
+      "expected": {
+        "pair": false,
+        "review": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

@@ -1194,3 +1194,9 @@ R209 prior/current pin extended into an ordered, separately fixed three-event to
 Reproduce `python scripts/analyze_aisu_review_membership_event_manifest.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_membership_event_manifest.py' -v`; [fixture](./aisu_review_membership_event_manifest_fixture.json).
 
 R210 follow-up: GitHub Actions run 52920506305 failed before executing the new fixture due to one unmatched closing parenthesis in the loader. Corrected that syntax only (UTF-8 explicitly); cases and guard unchanged.
+
+## AISU-R211: missing event file is not a declared empty window
+
+R210 ordered manifest now has independent synthetic expected empty and nonempty windows. Seven cases write actual files only for present manifests; 4/7 candidate/witness pairs match, 2/7 match fixed expected scope. Two absent files do not count as agreement; an explicitly present empty manifest matches only a declared empty window. Co-erasure and co-injection remain held despite local pair equality; witness absence held. NIST August2015 [FIPS180-4](https://doi.org/10.6028/NIST.FIPS.180-4) digest primitive, original synthetic code, no standards text copied. Prior [R210](https://github.com/KitvisetLabs/AI-Social-Universe/commit/601917026c6717d43d1aaf72697656e2364419c6). M01/M11/M17 review-only, no real permission, identity, trusted clock, authority, access, deployment, or punishment; empty toy window does not prove no events. Next independently bound window label/time and missing-versus-empty co-relabel control. PR3 unmerged, [governance](../../GOVERNANCE.md) remains authoritative.
+
+Reproduce `python scripts/analyze_aisu_review_event_window_absence.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_event_window_absence.py' -v`; [fixture](./aisu_review_event_window_absence_fixture.json).
