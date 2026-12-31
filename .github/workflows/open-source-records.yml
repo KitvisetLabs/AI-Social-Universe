@@ -901,3 +901,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_scope_transition_record_presence.py
           python -m unittest discover -s scripts -p 'test_aisu_review_scope_transition_record_presence.py' -v
+
+      - name: Check aisu review scope translation manifest
+        run: |
+          python scripts/analyze_aisu_review_scope_translation_manifest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_scope_translation_manifest.py' -v

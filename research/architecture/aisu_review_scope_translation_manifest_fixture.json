@@ -1,0 +1,88 @@
+{
+  "round": "AISU-R220",
+  "scope": "original synthetic local documentary records only",
+  "expected": {
+    "from": "w1-v2",
+    "to": "w2-v3",
+    "old_label": "old-alpha",
+    "new_label": "new-beta"
+  },
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "old-alpha",
+        "new_label": "new-beta"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "old-alpha",
+        "new_label": "new-beta"
+      }
+    },
+    {
+      "id": "co_swap",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "new-beta",
+        "new_label": "old-alpha"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "new-beta",
+        "new_label": "old-alpha"
+      }
+    },
+    {
+      "id": "co_stale",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v2",
+        "old_label": "old-alpha",
+        "new_label": "new-beta"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v2",
+        "old_label": "old-alpha",
+        "new_label": "new-beta"
+      }
+    },
+    {
+      "id": "both_missing",
+      "candidate": null,
+      "witness": null
+    },
+    {
+      "id": "witness_missing",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "old-alpha",
+        "new_label": "new-beta"
+      },
+      "witness": null
+    },
+    {
+      "id": "witness_wrong",
+      "candidate": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "old-alpha",
+        "new_label": "new-beta"
+      },
+      "witness": {
+        "from": "w1-v2",
+        "to": "w2-v3",
+        "old_label": "old-alpha",
+        "new_label": "new-gamma"
+      }
+    }
+  ],
+  "actual_authority": null
+}
