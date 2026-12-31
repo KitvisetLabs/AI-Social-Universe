@@ -1520,3 +1520,9 @@ Reproduce `python scripts/analyze_aisu_review_source_canonicalization_collision.
 6 กรณีสังเคราะห์ tuple ("A|B","C") และ ("A","B|C") ได้ข้อความ join "A|B|C" เดียวกัน; joined set ตรง5/6 แต่ tuple set ตรง3/6; unique joined4/6, unique tuple5/6, strict ordered1/6. Tuple exact แยกส่วนและลำดับต้องเก็บไว้ ไม่ใช้ delimiter projection เป็น authority. ไม่มีตัวตน สิทธิ หรือ deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_source_delimiter_tuple_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_source_delimiter_tuple_scope.py' -v`; [fixture](./aisu_review_source_delimiter_tuple_scope_fixture.json).
+
+## AISU-R265: JSON tuple ต้องตรวจ UTF-8 byte frame แยกจาก parse/normalization
+
+7 กรณีสังเคราะห์ raw ["Café","A|B"] 14 codepoints แต่15 UTF-8 bytes. Byte-length declaration ตรง6/7, parsed tuple4/7, NFKC tuple6/7, raw bytes2/7, strict frame1/7. Escape/space/decomposed/fullwidth อาจมีความหมายเชิงข้อความเดียวกัน แต่ไม่ใช่ raw witness; raw ตรงแต่ประกาศ14 แทน15 ต้อง hold. ไม่ใช่ตัวตน/สิทธิ/authority/deployment จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_json_tuple_byte_frame_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_json_tuple_byte_frame_scope.py' -v`; [fixture](./aisu_review_json_tuple_byte_frame_scope_fixture.json).

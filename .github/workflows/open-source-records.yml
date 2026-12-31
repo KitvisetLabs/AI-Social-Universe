@@ -1126,3 +1126,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_source_delimiter_tuple_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_source_delimiter_tuple_scope.py' -v
+
+      - name: Check aisu review json tuple byte frame scope
+        run: |
+          python scripts/analyze_aisu_review_json_tuple_byte_frame_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_json_tuple_byte_frame_scope.py' -v
