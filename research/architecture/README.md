@@ -1688,3 +1688,9 @@ Reproduce `python scripts/analyze_aisu_review_typed_matrix_pair_aliases.py`, `py
 6 กรณี synthetic S1/S2 มีคู่1→2 เหมือนกันแต่ digest ต่าง. Pair-only map5/6, context map4/6, typed unique4/6, strict context2/6, exact order1/6. Scope source สลับ/ผิด, Boolean alias หรือ duplicate ไม่รับแม้ projection ตรง. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_matrix_source_namespace_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_matrix_source_namespace_scope.py' -v`; [fixture](./aisu_review_matrix_source_namespace_scope_fixture.json).
+
+## AISU-R293: source namespace alias แยก case-sensitive matrix
+
+6 กรณี synthetic normalized NFKC+casefold map5/6, exact context map2/6, normalized unique5/6, strict map2/6, order1/6. Lowercase/fullwidth และ duplicate alias ก่อน canonical ไม่ใช่ raw source context. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_matrix_namespace_alias_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_matrix_namespace_alias_scope.py' -v`; [fixture](./aisu_review_matrix_namespace_alias_scope_fixture.json).

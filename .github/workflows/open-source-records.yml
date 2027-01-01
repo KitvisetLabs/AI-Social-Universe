@@ -1266,3 +1266,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_matrix_source_namespace_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_matrix_source_namespace_scope.py' -v
+
+      - name: Check aisu review matrix namespace alias scope
+        run: |
+          python scripts/analyze_aisu_review_matrix_namespace_alias_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_matrix_namespace_alias_scope.py' -v
