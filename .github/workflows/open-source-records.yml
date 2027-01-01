@@ -1606,3 +1606,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_raw_header_digest_declaration.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_raw_header_digest_declaration.py' -v
+
+      - name: Check aisu review independent raw header declaration revision
+        run: |
+          python scripts/analyze_aisu_review_independent_raw_header_declaration_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_raw_header_declaration_revision.py' -v

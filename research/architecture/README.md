@@ -1973,3 +1973,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R272 independent raw digest declaration and source scope
 - [Fixture](aisu_review_independent_raw_header_digest_declaration_fixture.json); typed7/10 context exact4/10 independent pin5/10 payload matches6/10 strict1/10. Matching digest without source/row/algorithm context is insufficient. Synthetic only; next declaration revision binding.
+
+### R273 independent raw header declaration source revision
+- [Fixture](aisu_review_independent_raw_header_declaration_revision_fixture.json); typed8/10 context exact4/10 pin exact6/10 matching payload7/10 strict1/10; source revision swap and self-rehash held. Synthetic only; next source revision receipt payload.
