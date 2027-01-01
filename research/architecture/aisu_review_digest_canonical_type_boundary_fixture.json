@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic canonical raw declaration numeric type boundary",
+  "prior_path": "research/architecture/aisu_review_digest_encoding_context_fixture.json",
+  "prior_blob": "6f266addc6a7175b4d5a99a02ef0274416ee6149",
+  "cases": [
+    "canonical",
+    "bool-version",
+    "float-version",
+    "string-version",
+    "extra-key",
+    "reordered",
+    "whitespace"
+  ],
+  "expected": {
+    "python_projection_equal": 5,
+    "exact_types": 4,
+    "canonical_bytes": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

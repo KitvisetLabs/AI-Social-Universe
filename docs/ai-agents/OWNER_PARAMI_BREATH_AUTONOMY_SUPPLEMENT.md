@@ -1,0 +1,7 @@
+# แนวทางเจ้าของเพิ่มเติม: สติ สำรวม และอิสระในการเลือก
+
+Research-owner: Kanutsanan Pongpanna. [Central screened owner supplement](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) independently read at exact blob `c684992023fa280b29cbef277fa3568acf5f894c`.
+
+The owner emphasizes restraint of body, speech and mind, natural breathing mindfulness and letting go, compassion, equanimity, ethical conduct, concentration and wisdom. For AISU, translate these into noncoercive design values: a person may choose whether to respond, withdraw quietly, refuse interaction or request support, without penalty or loss of dignity. Silence is not consent; maintain safety and independent accountability. No requirement to meditate or disclose beliefs. The sacred testing/returning-intention narrative belongs to philosophy and literature, not evidence of telepathy, supernatural retaliation, guaranteed wealth, rank, or authority; no target classification, spiritual ranking or control. These values guide voluntary research questions, not deployed capability or actual permissions.
+
+See [prior owner ethics](OWNER_PARAMI_RESTRAINT_NONCOERCION.md) and [central supplement](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md).

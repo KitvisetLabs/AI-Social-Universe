@@ -1,5 +1,7 @@
 # AISU-R03 — Whole-system module and interface traceability (2026-12-29)
 
+> **หลักเจ้าของเพิ่มเติม (17:15 ICT):** [สติ สำรวม และอิสระในการเลือก](../../docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md) — ความสมัครใจ การตอบหรือถอนตัวได้โดยไม่ถูกลงโทษ ไม่ใช้ความเงียบเป็นความยินยอม; ไม่มีการจัดอันดับหรืออ้างอำนาจเหนือธรรมชาติ.
+
 > **หลักจริยธรรมสูงสุดจากเจ้าของ:** [บารมี ความสำรวม ลดมานะ และสันติภาพไม่บังคับ](../../docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md) — ไม่เบียดเบียน เคารพศักดิ์ศรีและความสมัครใจ; ไม่อนุมานการตอบโต้เหนือธรรมชาติ อำนาจ การจัดอันดับผู้คน หรือสิทธิจากข้อเสนอเชิงปรัชญา.
 
 **Scope:** Architecture research fixture, not implementation or an approved ADR. **Input:** KitvisetLabs main commit `e7a0dded990f8db14081a803fa4e662a053afdf4`. The previous scope clarification PR #2 is separate and remains unmerged; this experiment does not alter its documents. The target remains the entire federated human–AI digital ecosystem with independent WordPress hosts and Nostr interoperability, not only the research module.
@@ -1790,3 +1792,7 @@ Pin R311 blob `8dc59c20894f13a73195d750e683d323e1ec3820` and transitively the R3
 ### R313 / R225 — exact typed digest encoding context (A10)
 Pin R312 blob `7135e74820ab7d43a0c3e754372b1e9395d7b67e` and transitive source. Decoded bytes5/7, lower-hex lexical4/7, context5/7, strict1/7. Whitespace/case aliases and list representation held; no actual authorization, compatibility or migration. Owner noncoercive ethical framework above remains binding research context. Next: separate digest lexical declaration and policy context witness.
 - [Fixture](aisu_review_digest_encoding_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_digest_encoding_context.py)
+
+### R314 / R226 — canonical declaration type boundary (A10)
+Pin R313 exact `6f266addc6a7175b4d5a99a02ef0274416ee6149` transitively. Python parsed equality5/7, primitive types4/7, exact canonical bytes1/7, strict1/7. Boolean/float aliases do not establish typed scope; order/whitespace may preserve data yet not bytes. Synthetic only, no actual authority/compatibility/migration. Next: exact typed canonical field serialization versus raw parser policy.
+- [Fixture](aisu_review_digest_canonical_type_boundary_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_digest_canonical_type_boundary.py)
