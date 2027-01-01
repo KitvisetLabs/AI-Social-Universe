@@ -1646,3 +1646,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_tuple_receipt_length_units_version.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_tuple_receipt_length_units_version.py' -v
+
+      - name: Check aisu review independent length metadata receipt source
+        run: |
+          python scripts/analyze_aisu_review_independent_length_metadata_receipt_source.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_length_metadata_receipt_source.py' -v
