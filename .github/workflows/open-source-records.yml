@@ -1536,3 +1536,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_digest_encoding_context.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_encoding_context.py' -v
+
+      - name: Check aisu review independent encoding version source
+        run: |
+          python scripts/analyze_aisu_review_independent_encoding_version_source.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_encoding_version_source.py' -v

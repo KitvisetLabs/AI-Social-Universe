@@ -1926,3 +1926,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R258: independent digest encoding context
 - [Fixture](aisu_review_independent_digest_encoding_context_fixture.json): equal decoded bytes5/10, exact encoding7/10, exact text4/10, body9/10, strict1/10. No actual authority. Next: bind encoding to version and declared source context.
+
+
+### R259: independent encoding/version/source header
+- [Fixture](aisu_review_independent_encoding_version_source_fixture.json): exact header3/10, exact digest9/10, body9/10, strict1/10. No actual authorization. Next: explicit encoding/version pair compatibility declaration and source context.
