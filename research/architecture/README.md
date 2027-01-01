@@ -1706,3 +1706,9 @@ Reproduce `python scripts/analyze_aisu_review_pinned_namespace_mapping_scope.py`
 7 กรณี synthetic last-wins4/7, exact unique keys3/7, typed strings6/7, strict map2/7, exact order1/7. Conflict ก่อน canonical, duplicate เหมือนกัน, bool target และ case alias ไม่ผ่าน; map ที่ตรงไม่ใช่ raw witness เดิมหรือ authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_raw_namespace_mapping_rows.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_raw_namespace_mapping_rows.py' -v`; [fixture](./aisu_review_raw_namespace_mapping_rows_fixture.json).
+
+## AISU-R296: version ของ mapping witness ต้องตรง pin อิสระ
+
+7 กรณี synthetic ตรึง R295 fixture blob275f0a481d50273b42ae36afdd60664d522bc5bd ที่ exact commit9414c600f7f4f35562657d661f237ef14a179f12. Mapping projection7/7, version exact int1 3/7, ordered rows6/7, strict1/7. Bool/string/unknown/missing version, reverse และ extra ไม่ใช่ declaration เดิม แม้ map เท่ากัน. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_namespace_version_doc_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_namespace_version_doc_pin.py' -v`; [fixture](./aisu_review_namespace_version_doc_pin_fixture.json).

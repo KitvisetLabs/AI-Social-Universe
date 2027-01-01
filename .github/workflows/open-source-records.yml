@@ -1281,3 +1281,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_raw_namespace_mapping_rows.py
           python -m unittest discover -s scripts -p 'test_aisu_review_raw_namespace_mapping_rows.py' -v
+
+      - name: Check aisu review namespace version doc pin
+        run: |
+          python scripts/analyze_aisu_review_namespace_version_doc_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_namespace_version_doc_pin.py' -v
