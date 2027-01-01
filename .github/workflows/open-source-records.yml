@@ -1356,3 +1356,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_policy_raw_revision_witness.py
           python -m unittest discover -s scripts -p 'test_aisu_review_policy_raw_revision_witness.py' -v
+
+      - name: Check aisu review policy serialization envelope
+        run: |
+          python scripts/analyze_aisu_review_policy_serialization_envelope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_serialization_envelope.py' -v

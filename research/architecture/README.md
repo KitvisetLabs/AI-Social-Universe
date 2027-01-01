@@ -1776,3 +1776,7 @@ Pin R308 exact blob `0d9c572470ffd7aafc35d405b7151ccbc92b86d5`. Projection equal
 ### R310 / R222 — independent raw declaration revision witness (A10)
 Pin R309 actual prior blob `955cf69a134662cb148093e7655a47da74d45499`; derive expected compact UTF8 declaration SHA256 from pinned canonical declaration. Decoded equality5/6, raw-byte equality3/6, exact source revision4/6, strict conjunction1/6. Whitespace/order policies distinct; alias or wrong source held even for same raw bytes. Synthetic only; no real authority, compatibility or migration. Next: explicit independent serialization/version declaration and raw-byte witness envelope.
 - [Fixture](aisu_review_policy_raw_revision_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_raw_revision_witness.py)
+
+### R311 / R223 — explicit serialization/version envelope (A10)
+Pin R310 blob `f7df6bb058dbfcbc164bd9cda2926b9f331520ca`: independent declared serialization, integer version and digest algorithm. Header typed4/7, source pin6/7, self-length6/7, exact raw6/7, strict conjunction1/7. Self-consistent whitespace differs from witness; case aliases and Boolean version held. Synthetic documentary only, no actual authority, compatibility or migration. Next: independent digest value type and exact envelope fields.
+- [Fixture](aisu_review_policy_serialization_envelope_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_serialization_envelope.py)
