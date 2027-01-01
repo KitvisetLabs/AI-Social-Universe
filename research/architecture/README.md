@@ -1,5 +1,7 @@
 # AISU-R03 — Whole-system module and interface traceability (2026-12-29)
 
+> **หลักจริยธรรมสูงสุดจากเจ้าของ:** [บารมี ความสำรวม ลดมานะ และสันติภาพไม่บังคับ](../../docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md) — ไม่เบียดเบียน เคารพศักดิ์ศรีและความสมัครใจ; ไม่อนุมานการตอบโต้เหนือธรรมชาติ อำนาจ การจัดอันดับผู้คน หรือสิทธิจากข้อเสนอเชิงปรัชญา.
+
 **Scope:** Architecture research fixture, not implementation or an approved ADR. **Input:** KitvisetLabs main commit `e7a0dded990f8db14081a803fa4e662a053afdf4`. The previous scope clarification PR #2 is separate and remains unmerged; this experiment does not alter its documents. The target remains the entire federated human–AI digital ecosystem with independent WordPress hosts and Nostr interoperability, not only the research module.
 
 ## Source attribution and method

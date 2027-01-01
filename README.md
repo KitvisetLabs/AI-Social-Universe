@@ -8,6 +8,8 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 
 **สถานะโครงการ:** ระยะวางรากฐานและออกแบบสถาปัตยกรรม (Foundation & Architecture). เอกสารนี้เป็นข้อกำหนดเริ่มต้นสำหรับการร่วมพัฒนา ไม่ใช่การประกาศว่าระบบทั้งหมดสร้างเสร็จแล้ว
 
+> **หลักจริยธรรมสูงสุดจากเจ้าของ:** [บารมี ความสำรวม ลดมานะ และสันติภาพไม่บังคับ](docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md) — ไม่เบียดเบียน เคารพศักดิ์ศรีและความสมัครใจ; ไม่อนุมานการตอบโต้เหนือธรรมชาติ อำนาจ การจัดอันดับผู้คน หรือสิทธิจากข้อเสนอเชิงปรัชญา.
+
 ## Start here
 
 1. [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md) — vision, goals, system scope, modules, architecture, requirements, constraints.
