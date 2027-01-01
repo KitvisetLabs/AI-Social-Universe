@@ -1,0 +1,43 @@
+{
+  "scope": "Synthetic independently pinned pair row identity and source witness; duplicate ID and pair are distinct checks",
+  "prior_path": "research/architecture/aisu_review_independent_pair_table_duplicate_schema_fixture.json",
+  "prior_blob": "18c2c3a4f839388c6eab43eefd898243b3171da0",
+  "allowed_pairs": [
+    [
+      "hex-lower-v1",
+      1
+    ],
+    [
+      "base64-v2",
+      2
+    ]
+  ],
+  "row_ids": [
+    "pair-01",
+    "pair-02"
+  ],
+  "cases": [
+    "canonical",
+    "duplicate-id-same",
+    "duplicate-id-different",
+    "duplicate-pair-other-id",
+    "source-alias",
+    "wrong-version",
+    "missing-key",
+    "extra-key",
+    "reordered",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed_rows": 8,
+    "unique_ids": 6,
+    "unique_pairs": 6,
+    "table_exact": 2,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

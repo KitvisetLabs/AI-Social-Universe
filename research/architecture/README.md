@@ -1942,3 +1942,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R262: independent pair-table duplicate schema
 - [Fixture](aisu_review_independent_pair_table_duplicate_schema_fixture.json): typed table7/10, unique typed6/10, exact table3/10, context9/10, body9/10, strict1/10. No actual authorization. Next: explicit table row identifiers and source/version witness.
+
+
+### R263: independently pinned pair row identity and source
+- [Fixture](aisu_review_independent_pair_table_row_identity_fixture.json): typed8/10, unique IDs6/10 and unique pairs6/10 are distinct predicates, exact table2/10, body9/10, strict1/10. No actual authority. Next: explicit independent row context and exact source revision.
