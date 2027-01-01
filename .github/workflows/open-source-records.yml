@@ -1616,3 +1616,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_revision_receipt_payload.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_revision_receipt_payload.py' -v
+
+      - name: Check aisu review independent revision receipt format
+        run: |
+          python scripts/analyze_aisu_review_independent_revision_receipt_format.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_revision_receipt_format.py' -v
