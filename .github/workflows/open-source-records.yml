@@ -1476,3 +1476,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_raw_receipt_duplicate_boundary.py
           python -m unittest discover -s scripts -p 'test_aisu_review_raw_receipt_duplicate_boundary.py' -v
+
+      - name: Check aisu review nested receipt duplicate scope
+        run: |
+          python scripts/analyze_aisu_review_nested_receipt_duplicate_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_receipt_duplicate_scope.py' -v

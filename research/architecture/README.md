@@ -1878,3 +1878,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R246: raw receipt duplicate field parser
 - [Fixture](aisu_review_raw_receipt_duplicate_boundary_fixture.json): default parsed projection 5/10, four local duplicate cases rejected; strict2/10 (canonical and whitespace only). Prior evidence blob exact. No actual permission. Next: nested duplicate scopes vs distinct sibling fields.
+
+
+### R247: nested receipt duplicate scope
+- [Fixture](aisu_review_nested_receipt_duplicate_scope_fixture.json): sibling schema names allowed; projection6/10, five local duplicate cases denied, strict2/10. No real authority. Next: independent path-local raw lexical declaration.

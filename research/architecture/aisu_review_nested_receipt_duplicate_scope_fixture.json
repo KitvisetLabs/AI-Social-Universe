@@ -1,0 +1,36 @@
+{
+  "scope": "Synthetic nested receipt scopes, shared sibling field names valid; local duplicates denied",
+  "prior_path": "research/architecture/aisu_review_raw_receipt_duplicate_boundary_fixture.json",
+  "prior_blob": "5bbe2c9959982bf0487fb4f25c246459b77e9076",
+  "expected_context": {
+    "policy": {
+      "schema": 1,
+      "kind": "policy"
+    },
+    "receipt": {
+      "schema": 2,
+      "kind": "receipt"
+    }
+  },
+  "cases": [
+    "canonical",
+    "whitespace",
+    "left-duplicate",
+    "right-good-last",
+    "right-bad-last",
+    "top-duplicate",
+    "escaped-left",
+    "swapped-scope",
+    "bool-schema",
+    "missing-sibling"
+  ],
+  "expected": {
+    "cases": 10,
+    "projection_exact": 6,
+    "duplicate_denied": 5,
+    "strict": 2,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
