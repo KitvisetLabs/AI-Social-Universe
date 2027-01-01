@@ -1396,3 +1396,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_nested_policy_context_local_keys.py
           python -m unittest discover -s scripts -p 'test_aisu_review_nested_policy_context_local_keys.py' -v
+
+      - name: Check aisu review path specific typed policy context
+        run: |
+          python scripts/analyze_aisu_review_path_specific_typed_policy_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_path_specific_typed_policy_context.py' -v

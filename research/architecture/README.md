@@ -1814,3 +1814,7 @@ Pin R316 exact `055fa52c7e6c0d2f35a593329b97884a0832b0f8` and transitive declare
 ### R318 / R230 — nested local policy/context field namespace (A10)
 Pin R317 exact prior declaration chain. Shared version/encoding keys across sibling objects allowed; global uniqueness0/7, local4/7, last-wins5/7, strict2/7 (canonical and single escaped key). Local duplicate/alias or unknown field held. Synthetic only, no actual authority/compatibility/migration. Next: independent path-specific typed policy context.
 - [Fixture](aisu_review_nested_policy_context_local_keys_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_nested_policy_context_local_keys.py)
+
+### R319 / R231 — path-specific typed policy/context (A10)
+Pin R318 prior chain. Shared field names do not permit cross-path aliases: projected equality4/7, exact primitive types3/7, exact key scope5/7, strict1/7. Boolean/float/string versions and unknown or missing context fields held. Synthetic only, no real authority/compatibility/migration. Next: context-specific raw serialization and typed key order.
+- [Fixture](aisu_review_path_specific_typed_policy_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_path_specific_typed_policy_context.py)
