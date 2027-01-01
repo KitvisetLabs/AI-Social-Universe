@@ -1700,3 +1700,9 @@ Reproduce `python scripts/analyze_aisu_review_matrix_namespace_alias_scope.py`, 
 6 กรณี synthetic alias alpha→S1,beta→S2 ตาม independent mapping. Self projection6/6, independent projection4/6, resolved unique4/6, declaration exact3/6, strict2/6. อนุญาตเฉพาะ alias ที่ระบุไว้ ไม่รับ self-added case หรือ self-swapped, duplicate resolved หรือ mapping เพิ่มเอง. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_pinned_namespace_mapping_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_pinned_namespace_mapping_scope.py' -v`; [fixture](./aisu_review_pinned_namespace_mapping_scope_fixture.json).
+
+## AISU-R295: raw alias mapping declaration ก่อน last-wins
+
+7 กรณี synthetic last-wins4/7, exact unique keys3/7, typed strings6/7, strict map2/7, exact order1/7. Conflict ก่อน canonical, duplicate เหมือนกัน, bool target และ case alias ไม่ผ่าน; map ที่ตรงไม่ใช่ raw witness เดิมหรือ authority จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_raw_namespace_mapping_rows.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_raw_namespace_mapping_rows.py' -v`; [fixture](./aisu_review_raw_namespace_mapping_rows_fixture.json).
