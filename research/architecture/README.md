@@ -1955,3 +1955,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R266 independently pinned source digest algorithm/version
 - [Fixture](aisu_review_independent_row_digest_algorithm_fixture.json); exact lowercase algorithm and typed row version; strict 1/10; unsupported/alias/Boolean/version swap held. Synthetic only. Next independent serialization policy per row.
+
+### R267 independent row serialization policy
+- [Fixture](aisu_review_independent_row_serialization_policy_fixture.json); declared raw serialization/version and independently pinned digest. Strict 1/10; newline self-rehash held. Synthetic documentary only. Next independent length/frame declaration.
