@@ -1910,3 +1910,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R254: independent digest algorithm/version declaration
 - [Fixture](aisu_review_independent_digest_algorithm_version_fixture.json): self digest6/10, exact declaration3/10, envelope9/10, strict1/10. Alternate algorithm self-consistency not authority. Next: explicit independently pinned digest declaration bytes and lexical policy.
+
+
+### R255: independent digest declaration lexical comparator
+- [Fixture](aisu_review_independent_digest_declaration_lexical_fixture.json): projection7/10, duplicate-free5/10, raw declaration2/10, body9/10, strict1/10. No actual authorization. Next: independent declaration digest/length and raw witness identity.
