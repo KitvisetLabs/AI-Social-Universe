@@ -1938,3 +1938,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R261: independently pinned encoding pair table revision
 - [Fixture](aisu_review_independent_encoding_pair_table_revision_fixture.json): pair8/10, exact context5/10, body9/10, strict2/10. No actual authorization. Next: explicit typed table schema and duplicate rows.
+
+
+### R262: independent pair-table duplicate schema
+- [Fixture](aisu_review_independent_pair_table_duplicate_schema_fixture.json): typed table7/10, unique typed6/10, exact table3/10, context9/10, body9/10, strict1/10. No actual authorization. Next: explicit table row identifiers and source/version witness.

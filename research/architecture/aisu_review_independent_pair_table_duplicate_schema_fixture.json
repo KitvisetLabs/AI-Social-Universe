@@ -1,0 +1,42 @@
+{
+  "scope": "Synthetic independently pinned typed encoding pair table row schema, duplicates rejected, no actual authorization",
+  "prior_path": "research/architecture/aisu_review_independent_encoding_pair_table_revision_fixture.json",
+  "prior_blob": "7c6e7d042b4fbe47c12d40df90aa6edea534b04a",
+  "allowed_pairs": [
+    [
+      "hex-lower-v1",
+      1
+    ],
+    [
+      "base64-v2",
+      2
+    ]
+  ],
+  "expected_context": {
+    "purpose": "documentary-review"
+  },
+  "cases": [
+    "canonical",
+    "duplicate-row",
+    "bool-alias-row",
+    "unknown-row",
+    "missing-row",
+    "reordered",
+    "extra-member",
+    "wrong-type",
+    "context-alias",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed_table": 7,
+    "unique_typed_table": 6,
+    "table_exact": 3,
+    "context_exact": 9,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

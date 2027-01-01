@@ -1551,3 +1551,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_encoding_pair_table_revision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_encoding_pair_table_revision.py' -v
+
+      - name: Check aisu review independent pair table duplicate schema
+        run: |
+          python scripts/analyze_aisu_review_independent_pair_table_duplicate_schema.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_pair_table_duplicate_schema.py' -v
