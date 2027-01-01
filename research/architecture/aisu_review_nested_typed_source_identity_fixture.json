@@ -1,0 +1,29 @@
+{
+  "scope": "Synthetic nested source version, revision and channel identity",
+  "prior_path": "research/architecture/aisu_review_nested_policy_source_witness_fixture.json",
+  "prior_blob": "230a8303d5ae5684f97651b537174f0ab2fe9878",
+  "expected_source": {
+    "revision": "R322",
+    "version": 1,
+    "channel": "review"
+  },
+  "cases": [
+    "canonical",
+    "bool-version",
+    "float-version",
+    "string-version",
+    "revision-alias",
+    "channel-alias",
+    "missing-channel",
+    "extra-key"
+  ],
+  "expected": {
+    "projected_equal": 4,
+    "exact_types": 4,
+    "exact_keys": 6,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

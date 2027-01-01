@@ -1830,3 +1830,7 @@ Pin R320 exact prior blob `304c5f6592e55def196e4fb28f04d1b0a47cc4ff`. Independen
 ### R322 / R234 — nested independent policy source witness (A10)
 Pin R321 blob `95349e8e29b98ffb1cca0a2af4e12b2bf1c64b59`. Policy projection4/7, exact source5/7, exact keys5/7, strict1/7. Source case alias/wrong source, swapped policy, unknown nested field or missing policy held. Synthetic documentary only, no actual authority/compatibility/migration. Next: fully typed nested source metadata identity.
 - [Fixture](aisu_review_nested_policy_source_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_nested_policy_source_witness.py)
+
+### R323 / R235 — nested typed source version/revision/channel (A10)
+Pin R322 blob `230a8303d5ae5684f97651b537174f0ab2fe9878` with independent source declaration. Projected equality4/8; exact types4/8; exact keys6/8; strict1/8. Boolean/float/string version aliases, revision/channel aliases and missing/extra field held. Synthetic only, no actual authority/compatibility/migration. Next: independent source-identity tuple lexical policy.
+- [Fixture](aisu_review_nested_typed_source_identity_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_nested_typed_source_identity.py)
