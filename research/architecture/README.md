@@ -1718,3 +1718,9 @@ Reproduce `python scripts/analyze_aisu_review_namespace_version_doc_pin.py`, `py
 7 กรณี synthetic ตรึง R295 mapping fixture exact blob275f0a481d50273b42ae36afdd60664d522bc5bd. Self digest7/7, algorithm exact5/7, revision6/7, independent digest3/7, strict1/7. Alias SHA256 คืน digest เดียวแต่ declaration ไม่ตรง; reversed list/dict/changed namespace/stale revision แยกกัน. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_namespace_digest_algorithm_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_namespace_digest_algorithm_scope.py' -v`; [fixture](./aisu_review_namespace_digest_algorithm_scope_fixture.json).
+
+## AISU-R298: raw serialization frame ของ independent mapping
+
+6 กรณี synthetic ตรึง R295 mapping blob275f0a481d50273b42ae36afdd60664d522bc5bd. Parsed tuple match5/6, exact raw2/6, declared byte length5/6, strict frame1/6. Pretty/escape/leading space ไม่เท่า raw; raw เดิมแต่ length ผิดต้อง hold. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_namespace_raw_serialization_frame.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_namespace_raw_serialization_frame.py' -v`; [fixture](./aisu_review_namespace_raw_serialization_frame_fixture.json).
