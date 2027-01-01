@@ -1982,3 +1982,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R275 revision receipt independent format/version
 - [Fixture](aisu_review_independent_revision_receipt_format_fixture.json); typed7/10 context exact4/10 pin exact6/10 payload matches3/10 strict1/10. Float version and self-rehash held. Synthetic only; next independent receipt format source scope.
+
+### R276 independent receipt format source scope
+- [Fixture](aisu_review_independent_receipt_format_source_scope_fixture.json); typed7/10 exact context3/10 pin exact6/10 matches3/10 strict1/10. Namespace alias self-rehash, path/revision swaps held. Synthetic only; next source tuple declaration field scope.
