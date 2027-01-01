@@ -1991,3 +1991,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R278 independent source tuple encoding/version
 - [Fixture](aisu_review_independent_source_tuple_encoding_version_fixture.json); typed7/10 context exact5/10 tuple exact6/10 pin6/10 matches3/10 strict1/10. Equal tuple under aliased declaration insufficient. Synthetic documentary only; next independent encoding receipt schema.
+
+### R279 independent UTF8 encoding receipt length
+- [Fixture](aisu_review_independent_tuple_encoding_receipt_length_fixture.json); typed6/10 context exact4/10 declared length5/10 observed byte length3/10 pin5/10 payload matching4/10 strict1/10. Thai label codepoint count differs from byte count; synthetic only. Next independent length units/version.

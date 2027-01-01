@@ -1636,3 +1636,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_source_tuple_encoding_version.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_source_tuple_encoding_version.py' -v
+
+      - name: Check aisu review independent tuple encoding receipt length
+        run: |
+          python scripts/analyze_aisu_review_independent_tuple_encoding_receipt_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_tuple_encoding_receipt_length.py' -v
