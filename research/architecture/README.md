@@ -2012,3 +2012,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R285 independent witness tuple frame/version
 - [Fixture](aisu_review_independent_witness_tuple_frame_version_fixture.json); typed7/10 context exact4/10 independent pin6/10 matching witness3/10 strict1/10; frame/version swap and self-rehash held. Synthetic only; next version-specific frame length.
+
+### R286 independent witness frame/version length
+- [Fixture](aisu_review_independent_witness_frame_version_length_fixture.json); typed7/10 context exact5/10 length exact5/10 actual length4/10 pin6/10 matching witness5/10 strict1/10. Append/self-rehash cannot satisfy independently declared frame length. Synthetic only; next independent frame length source metadata.
