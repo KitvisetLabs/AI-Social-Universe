@@ -1316,3 +1316,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_utf8_segment_digest_context.py
           python -m unittest discover -s scripts -p 'test_aisu_review_utf8_segment_digest_context.py' -v
+
+      - name: Check aisu review utf8 typed segment context
+        run: |
+          python scripts/analyze_aisu_review_utf8_typed_segment_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_typed_segment_context.py' -v

@@ -1744,3 +1744,7 @@ Pin R300 fixture blob `fa2d523789397b15c567635cf8e2225a0c5e9316`: raw UTF8 frame
 ### R302 / R214 — UTF8 content digest context (A10)
 Pin R301 manifest blob `a85bd6fcd93c244caffcadde41048c995697dac2` and transitively R300 raw/range fixture. Per-segment digest binds independent document/revision declaration, index, label, byte range, content hash in JSON tuple. Content multiset accepts 5/6, context 4/6, ordered contextual digests 1/6, strict 1/6. Same raw content does not authorize document/revision alias. Synthetic only; authority, compatibility and migration remain unknown. Next: typed context field/serialization controls.
 - [Fixture](aisu_review_utf8_segment_digest_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_segment_digest_context.py)
+
+### R303 / R215 — typed UTF8 segment context (A10)
+Pin R302 context fixture blob `9cccc8128598dcfe0bb244e2c680c82b2409c820`; numeric-coercion projection accepts 4/6, exact primitive types 3/6, exact serialized declared scope 1/6, strict 1/6. Boolean index, fractional-syntax numeric start, string end cannot establish exact scope. Synthetic documentary only, actual authority, compatibility and migration unknown. Next: nested manifest schema strict field key/presence.
+- [Fixture](aisu_review_utf8_typed_segment_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_typed_segment_context.py)
