@@ -1894,3 +1894,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R250: independent serialization header bytes
 - [Fixture](aisu_review_independent_serialization_header_bytes_fixture.json): header projection6/10, duplicate-free4/10, exact raw2/10, body9/10, strict1/10. Prior declaration independently pinned. No actual authorization. Next: independent raw header/body length and framing context.
+
+
+### R251: independent header/body frame lengths
+- [Fixture](aisu_review_independent_header_body_frame_lengths_fixture.json): total declared5/10, exact typed declared2/10, observed lengths5/10, strict1/10. Equal total not sufficient for frame identity. No actual authority. Next: explicit independent range offsets and per-segment digest binding.

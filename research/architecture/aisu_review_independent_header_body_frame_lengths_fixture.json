@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic independently pinned header/body boundaries and declared lengths, total length not enough",
+  "prior_path": "research/architecture/aisu_review_independent_serialization_header_bytes_fixture.json",
+  "prior_blob": "df399051919747bdcb2081f5a9a51b91c78b0566",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "cases": [
+    "canonical",
+    "header-length-plus",
+    "body-length-plus",
+    "boundary-shift",
+    "bool-header-length",
+    "float-header-length",
+    "header-whitespace",
+    "body-trailing",
+    "body-same-length-change",
+    "swapped-frames"
+  ],
+  "expected": {
+    "cases": 10,
+    "total_declared_exact": 5,
+    "typed_declared_exact": 2,
+    "observed_lengths_exact": 5,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
