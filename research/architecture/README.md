@@ -1694,3 +1694,9 @@ Reproduce `python scripts/analyze_aisu_review_matrix_source_namespace_scope.py`,
 6 กรณี synthetic normalized NFKC+casefold map5/6, exact context map2/6, normalized unique5/6, strict map2/6, order1/6. Lowercase/fullwidth และ duplicate alias ก่อน canonical ไม่ใช่ raw source context. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_matrix_namespace_alias_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_matrix_namespace_alias_scope.py' -v`; [fixture](./aisu_review_matrix_namespace_alias_scope_fixture.json).
+
+## AISU-R294: source namespace mapping ที่ตรึงอิสระเท่านั้น
+
+6 กรณี synthetic alias alpha→S1,beta→S2 ตาม independent mapping. Self projection6/6, independent projection4/6, resolved unique4/6, declaration exact3/6, strict2/6. อนุญาตเฉพาะ alias ที่ระบุไว้ ไม่รับ self-added case หรือ self-swapped, duplicate resolved หรือ mapping เพิ่มเอง. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_pinned_namespace_mapping_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_pinned_namespace_mapping_scope.py' -v`; [fixture](./aisu_review_pinned_namespace_mapping_scope_fixture.json).
