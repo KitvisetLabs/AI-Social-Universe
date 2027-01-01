@@ -1818,3 +1818,7 @@ Pin R317 exact prior declaration chain. Shared version/encoding keys across sibl
 ### R319 / R231 — path-specific typed policy/context (A10)
 Pin R318 prior chain. Shared field names do not permit cross-path aliases: projected equality4/7, exact primitive types3/7, exact key scope5/7, strict1/7. Boolean/float/string versions and unknown or missing context fields held. Synthetic only, no real authority/compatibility/migration. Next: context-specific raw serialization and typed key order.
 - [Fixture](aisu_review_path_specific_typed_policy_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_path_specific_typed_policy_context.py)
+
+### R320 / R232 — path-local serialization order/type (A10)
+Pin R319 exact prior chain. Decoded equality7/7, exact primitive types5/7, compact policy representation5/7, compact context5/7, whole raw1/7, strict1/7. Nested/top order, whitespace and numeric aliases can preserve parsed equality without exact raw witness. Synthetic only, no actual authority/compatibility/migration. Next: independent serialization policy per path vs whole envelope.
+- [Fixture](aisu_review_path_local_raw_order_boundary_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_path_local_raw_order_boundary.py)
