@@ -1,0 +1,24 @@
+{
+  "scope": "Synthetic digest value/type and exact envelope keys",
+  "prior_path": "research/architecture/aisu_review_policy_serialization_envelope_fixture.json",
+  "prior_blob": "8dc59c20894f13a73195d750e683d323e1ec3820",
+  "cases": [
+    "canonical",
+    "digest-uppercase",
+    "wrong-digest",
+    "digest-list",
+    "missing-digest",
+    "null-digest",
+    "extra-field",
+    "bool-version"
+  ],
+  "expected": {
+    "exact_keys": 6,
+    "digest_exact": 3,
+    "typed_fields": 4,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

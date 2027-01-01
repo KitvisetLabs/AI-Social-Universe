@@ -1780,3 +1780,7 @@ Pin R309 actual prior blob `955cf69a134662cb148093e7655a47da74d45499`; derive ex
 ### R311 / R223 — explicit serialization/version envelope (A10)
 Pin R310 blob `f7df6bb058dbfcbc164bd9cda2926b9f331520ca`: independent declared serialization, integer version and digest algorithm. Header typed4/7, source pin6/7, self-length6/7, exact raw6/7, strict conjunction1/7. Self-consistent whitespace differs from witness; case aliases and Boolean version held. Synthetic documentary only, no actual authority, compatibility or migration. Next: independent digest value type and exact envelope fields.
 - [Fixture](aisu_review_policy_serialization_envelope_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_serialization_envelope.py)
+
+### R312 / R224 — exact digest field schema (A10)
+Pin R311 blob `8dc59c20894f13a73195d750e683d323e1ec3820` and transitively the R310 declaration. Exact key sets6/8; digest value3/8; required primitive types4/8; strict conjunction1/8. Uppercase, wrong, list/null/missing digest and Boolean version or extra key held. Synthetic only; no actual authorization, compatibility or migration. Next: raw digest lexical validation and independent context/version field binding.
+- [Fixture](aisu_review_policy_digest_field_schema_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_digest_field_schema.py)
