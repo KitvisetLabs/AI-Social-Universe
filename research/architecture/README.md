@@ -1802,3 +1802,7 @@ Pin R313 exact `6f266addc6a7175b4d5a99a02ef0274416ee6149` transitively. Python p
 ### R315 / R227 — independent typed serialization policy (A10)
 Pin R314 blob `555cc4b6f1dc8a68219388d80b8e532da1f5e9c8` as historical control. Independent explicit policy declaration distinguishes numeric version and Boolean extra-field flag; loose equality4/7, typed4/7, strict1/7; case aliases and unknown version held. Synthetic only, no authority/compatibility/migration. Next: policy key presence/unknown field declared separately.
 - [Fixture](aisu_review_typed_serialization_policy_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_typed_serialization_policy.py)
+
+### R316 / R228 — independent serialization policy key presence (A10)
+Pin R315 blob `02495d1cff636e9c2417801dafd2022444831434`. Projection4/7; exact key set4/7; required primitive type2/7; strict1/7. Extra/null/missing/key alias and Boolean/integer field substitution remain held. Synthetic documentary only, no authority/compatibility/migration. Next: raw duplicate declaration fields vs typed projection.
+- [Fixture](aisu_review_serialization_policy_key_presence_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_serialization_policy_key_presence.py)

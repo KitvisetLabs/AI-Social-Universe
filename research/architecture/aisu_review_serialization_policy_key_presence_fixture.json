@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic independent serialization policy key presence",
+  "prior_path": "research/architecture/aisu_review_typed_serialization_policy_fixture.json",
+  "prior_blob": "02495d1cff636e9c2417801dafd2022444831434",
+  "cases": [
+    "canonical",
+    "extra-null",
+    "missing-flag",
+    "null-flag",
+    "bool-version",
+    "integer-flag",
+    "alias-key"
+  ],
+  "expected": {
+    "projected_equal": 4,
+    "exact_keys": 4,
+    "typed_required": 2,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
