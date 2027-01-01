@@ -1985,3 +1985,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R276 independent receipt format source scope
 - [Fixture](aisu_review_independent_receipt_format_source_scope_fixture.json); typed7/10 exact context3/10 pin exact6/10 matches3/10 strict1/10. Namespace alias self-rehash, path/revision swaps held. Synthetic only; next source tuple declaration field scope.
+
+### R277 receipt format source tuple framing
+- [Fixture](aisu_review_independent_receipt_format_source_tuple_fixture.json); typed7/10 context exact3/10 naive equal4/10 independent pin6/10 payload matching3/10 strict1/10. Moving a namespace character across path boundary preserves naive concatenation but not tuple. Synthetic only; next source tuple encoding version.
