@@ -1466,3 +1466,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_alias_version_policy_revision_witness.py
           python -m unittest discover -s scripts -p 'test_aisu_review_alias_version_policy_revision_witness.py' -v
+
+      - name: Check aisu review independent policy receipt field set
+        run: |
+          python scripts/analyze_aisu_review_independent_policy_receipt_field_set.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_policy_receipt_field_set.py' -v

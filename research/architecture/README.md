@@ -1870,3 +1870,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R244: independent alias version policy revision witness
 - [Fixture](aisu_review_alias_version_policy_revision_witness_fixture.json): pair8/10, scope4/10, strict2/10; predecessor table is independently blob pinned. No actual authority or compatibility; next: independently scoped raw policy schema field set.
+
+
+### R245: independently pinned receipt field set
+- [Fixture](aisu_review_independent_policy_receipt_field_set_fixture.json): exact bytes9/10, field set6/10, typed context2/10, strict1/10. No actual authorization. Next: raw duplicate field receipt parser against independent field declaration.
