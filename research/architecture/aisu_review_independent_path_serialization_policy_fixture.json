@@ -1,0 +1,65 @@
+{
+  "scope": "Synthetic path-specific independent serialization policy",
+  "prior_path": "research/architecture/aisu_review_path_local_raw_order_boundary_fixture.json",
+  "prior_blob": "304c5f6592e55def196e4fb28f04d1b0a47cc4ff",
+  "expected_policy": {
+    "policy": "raw-exact",
+    "context": "decoded-exact",
+    "envelope": "path-order-fixed"
+  },
+  "cases": [
+    [
+      "canonical",
+      "raw-exact",
+      "decoded-exact",
+      "path-order-fixed"
+    ],
+    [
+      "policy-alias",
+      "Raw-exact",
+      "decoded-exact",
+      "path-order-fixed"
+    ],
+    [
+      "context-alias",
+      "raw-exact",
+      "Decoded-exact",
+      "path-order-fixed"
+    ],
+    [
+      "swapped",
+      "decoded-exact",
+      "raw-exact",
+      "path-order-fixed"
+    ],
+    [
+      "no-envelope",
+      "raw-exact",
+      "decoded-exact",
+      null
+    ],
+    [
+      "extra-policy",
+      "raw-exact",
+      "decoded-exact",
+      "path-order-fixed",
+      "unknown"
+    ],
+    [
+      "wrong-envelope",
+      "raw-exact",
+      "decoded-exact",
+      "whole-order-free"
+    ]
+  ],
+  "expected": {
+    "known_policy": 5,
+    "known_context": 5,
+    "exact_envelope": 5,
+    "exact_shape": 6,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

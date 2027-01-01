@@ -1822,3 +1822,7 @@ Pin R318 prior chain. Shared field names do not permit cross-path aliases: proje
 ### R320 / R232 — path-local serialization order/type (A10)
 Pin R319 exact prior chain. Decoded equality7/7, exact primitive types5/7, compact policy representation5/7, compact context5/7, whole raw1/7, strict1/7. Nested/top order, whitespace and numeric aliases can preserve parsed equality without exact raw witness. Synthetic only, no actual authority/compatibility/migration. Next: independent serialization policy per path vs whole envelope.
 - [Fixture](aisu_review_path_local_raw_order_boundary_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_path_local_raw_order_boundary.py)
+
+### R321 / R233 — independently declared path serialization policy (A10)
+Pin R320 exact prior blob `304c5f6592e55def196e4fb28f04d1b0a47cc4ff`. Independent declared policy raw-exact, context decoded-exact, fixed envelope path order. Known policy5/7 context5/7 header5/7 shape6/7 strict1/7. Swapping policies, aliases, missing or extra header held. Synthetic only, no authority/compatibility/migration. Next: nested independently declared policy keys and raw source witness.
+- [Fixture](aisu_review_independent_path_serialization_policy_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_independent_path_serialization_policy.py)
