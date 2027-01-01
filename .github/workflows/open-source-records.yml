@@ -1596,3 +1596,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_row_frame_raw_header.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_frame_raw_header.py' -v
+
+      - name: Check aisu review independent row raw header digest
+        run: |
+          python scripts/analyze_aisu_review_independent_row_raw_header_digest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_raw_header_digest.py' -v
