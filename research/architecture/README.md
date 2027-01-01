@@ -1906,3 +1906,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R253: independently pinned frame digest envelope
 - [Fixture](aisu_review_independent_frame_digest_envelope_fixture.json): self-consistent digest9/10 but exact envelope2/10, raw segments9/10, strict1/10. No actual authorization. Next: exact digest-envelope algorithm/version declaration and type scope.
+
+
+### R254: independent digest algorithm/version declaration
+- [Fixture](aisu_review_independent_digest_algorithm_version_fixture.json): self digest6/10, exact declaration3/10, envelope9/10, strict1/10. Alternate algorithm self-consistency not authority. Next: explicit independently pinned digest declaration bytes and lexical policy.

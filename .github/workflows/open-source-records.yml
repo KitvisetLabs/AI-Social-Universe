@@ -1511,3 +1511,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_frame_digest_envelope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_frame_digest_envelope.py' -v
+
+      - name: Check aisu review independent digest algorithm version
+        run: |
+          python scripts/analyze_aisu_review_independent_digest_algorithm_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_algorithm_version.py' -v

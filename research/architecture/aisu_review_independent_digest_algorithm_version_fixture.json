@@ -1,0 +1,32 @@
+{
+  "scope": "Synthetic independently scoped digest algorithm/version declaration; alternate self-consistency does not establish expected identity",
+  "prior_path": "research/architecture/aisu_review_independent_frame_digest_envelope_fixture.json",
+  "prior_blob": "ae5e645f854b4d013bf046530505552315bf2127",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "cases": [
+    "canonical",
+    "sha512-self",
+    "uppercase-algorithm",
+    "numeric-algorithm",
+    "missing-algorithm",
+    "bool-version",
+    "float-version",
+    "envelope-mutation",
+    "wrong-digest",
+    "extra-declaration"
+  ],
+  "expected": {
+    "cases": 10,
+    "self_digest": 6,
+    "declaration_exact": 3,
+    "envelope_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
