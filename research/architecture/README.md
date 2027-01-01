@@ -1730,3 +1730,9 @@ Reproduce `python scripts/analyze_aisu_review_namespace_raw_serialization_frame.
 6 กรณี synthetic S1:Café:S2 จาก pinned mapping R295; suffix S2 เริ่ม byte9 (codepoint8). Normalized NFKC match5/6, raw exact3/6, typed actual byte offset4/6, strict1/6. Decomposed/fullwidth รูปแบบใหม่เปลี่ยน offsets แต่อาจ normalize ตรง; leading space/string offset ไม่รับ raw witness. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_unicode_frame_offset_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_unicode_frame_offset_scope.py' -v`; [fixture](./aisu_review_unicode_frame_offset_scope_fixture.json).
+
+## AISU-R300: exact UTF8 segment boundaries และ coverage
+
+6 กรณี synthetic จาก pinned R299 frame S1:Café:S2. Exact ranges [0,3),[3,8),[8,9),[9,11); all segments UTF8 valid5/6, disjoint complete5/6, raw match5/6, exact range1/6, strict1/6. Codepoint cut ตัด multibyte, merged/reverse/gap/decomposed แม้บางกรณี byte coverage สมบูรณ์ไม่ใช่ independent segmentation. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_utf8_segment_boundary_lengths.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_utf8_segment_boundary_lengths.py' -v`; [fixture](./aisu_review_utf8_segment_boundary_lengths_fixture.json).
