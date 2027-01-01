@@ -1898,3 +1898,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R251: independent header/body frame lengths
 - [Fixture](aisu_review_independent_header_body_frame_lengths_fixture.json): total declared5/10, exact typed declared2/10, observed lengths5/10, strict1/10. Equal total not sufficient for frame identity. No actual authority. Next: explicit independent range offsets and per-segment digest binding.
+
+
+### R252: independent frame offsets and segment digests
+- [Fixture](aisu_review_independent_frame_offsets_digest_fixture.json): exact ranges5/10, digest claims8/10, raw segments8/10, intersection1/10; no actual authority. Next: independently declared digest envelope binds label/offset/length.
