@@ -1952,3 +1952,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R265 independently pinned row payload digest
 - [Fixture](aisu_review_independent_pair_table_row_digest_fixture.json); self-rehash does not satisfy independent digest pin. Nine controls; strict 1/9. Synthetic no authority. Next source digest algorithm scope.
+
+### R266 independently pinned source digest algorithm/version
+- [Fixture](aisu_review_independent_row_digest_algorithm_fixture.json); exact lowercase algorithm and typed row version; strict 1/10; unsupported/alias/Boolean/version swap held. Synthetic only. Next independent serialization policy per row.
