@@ -1842,3 +1842,7 @@ Pin R323 blob `402b99232c48c2728b7a87826e7882019766da00`; compact lexical source
 ### R325 / R237 — independently pinned tuple framing length/version (A10)
 Pin R324 blob `cb141bc5fa06ee250df873a9f477ccddb831dfb0` transitively to typed source tuple. Typed header4/7, self-length6/7, exact declared length5/7, exact raw5/7, strict1/7. Reordered bytes can have equal length; whitespace self-consistency is not independent evidence. Synthetic only, no actual authority/compatibility/migration. Next: explicit framed digest declaration independent of candidate.
 - [Fixture](aisu_review_source_tuple_frame_version_length_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_source_tuple_frame_version_length.py)
+
+### R326 / R238 — independent frame digest witness (A10)
+Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate self-digests6/7; independent content digest3/7; typed header6/7; exact length5/7; strict1/7. Whitespace/reordered/wrong-source content may be self-consistent, not independent evidence. Synthetic only, no actual authority/compatibility/migration. Next: independently declared digest value/type and frame source context.
+- [Fixture](aisu_review_independent_framed_digest_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_independent_framed_digest_witness.py)
