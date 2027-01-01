@@ -1994,3 +1994,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R279 independent UTF8 encoding receipt length
 - [Fixture](aisu_review_independent_tuple_encoding_receipt_length_fixture.json); typed6/10 context exact4/10 declared length5/10 observed byte length3/10 pin5/10 payload matching4/10 strict1/10. Thai label codepoint count differs from byte count; synthetic only. Next independent length units/version.
+
+### R280 independent tuple receipt length units/version
+- [Fixture](aisu_review_independent_tuple_receipt_length_units_version_fixture.json); typed7/10 policy exact4/10 length exact4/10 internally matching length5/10 independent pin6/10 strict1/10. Candidate codepoint policy can match itself but not independently declared octets. Synthetic only; next length metadata receipt source.
