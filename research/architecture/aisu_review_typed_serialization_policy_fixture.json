@@ -1,0 +1,70 @@
+{
+  "scope": "Synthetic independent typed serialization policy declaration",
+  "prior_path": "research/architecture/aisu_review_digest_canonical_type_boundary_fixture.json",
+  "prior_blob": "555cc4b6f1dc8a68219388d80b8e532da1f5e9c8",
+  "expected_policy": {
+    "name": "utf8-json-compact-ordered",
+    "version": 1,
+    "encoding": "utf-8",
+    "allow_extra": false
+  },
+  "cases": [
+    [
+      "canonical",
+      "utf8-json-compact-ordered",
+      1,
+      "utf-8",
+      false
+    ],
+    [
+      "bool-version",
+      "utf8-json-compact-ordered",
+      true,
+      "utf-8",
+      false
+    ],
+    [
+      "float-version",
+      "utf8-json-compact-ordered",
+      1.0,
+      "utf-8",
+      false
+    ],
+    [
+      "integer-flag",
+      "utf8-json-compact-ordered",
+      1,
+      "utf-8",
+      0
+    ],
+    [
+      "encoding-alias",
+      "utf8-json-compact-ordered",
+      1,
+      "UTF-8",
+      false
+    ],
+    [
+      "name-alias",
+      "UTF8-json-compact-ordered",
+      1,
+      "utf-8",
+      false
+    ],
+    [
+      "unknown-version",
+      "utf8-json-compact-ordered",
+      2,
+      "utf-8",
+      false
+    ]
+  ],
+  "expected": {
+    "loosely_equal": 4,
+    "exact_types": 4,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

@@ -1,5 +1,7 @@
 # AISU-R03 — Whole-system module and interface traceability (2026-12-29)
 
+> **เจ้าของ 17:29 ICT — ศักดิ์ศรีและไม่ครอบงำ:** [หลักบารมี ไม่ด้อยค่า ไม่เอารัดเอาเปรียบ](../../docs/ai-agents/OWNER_PARAMI_NONCOERCION_DIGNITY_SUPPLEMENT.md) — เคารพขอบเขตและสิทธิในการปฏิเสธ/อุทธรณ์ ไม่อนุมานเจตนาหรือจำแนกบุคคล ไม่รับรองแรงตอบโต้เหนือธรรมชาติ.
+
 > **หลักเจ้าของเพิ่มเติม (17:15 ICT):** [สติ สำรวม และอิสระในการเลือก](../../docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md) — ความสมัครใจ การตอบหรือถอนตัวได้โดยไม่ถูกลงโทษ ไม่ใช้ความเงียบเป็นความยินยอม; ไม่มีการจัดอันดับหรืออ้างอำนาจเหนือธรรมชาติ.
 
 > **หลักจริยธรรมสูงสุดจากเจ้าของ:** [บารมี ความสำรวม ลดมานะ และสันติภาพไม่บังคับ](../../docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md) — ไม่เบียดเบียน เคารพศักดิ์ศรีและความสมัครใจ; ไม่อนุมานการตอบโต้เหนือธรรมชาติ อำนาจ การจัดอันดับผู้คน หรือสิทธิจากข้อเสนอเชิงปรัชญา.
@@ -1796,3 +1798,7 @@ Pin R312 blob `7135e74820ab7d43a0c3e754372b1e9395d7b67e` and transitive source. 
 ### R314 / R226 — canonical declaration type boundary (A10)
 Pin R313 exact `6f266addc6a7175b4d5a99a02ef0274416ee6149` transitively. Python parsed equality5/7, primitive types4/7, exact canonical bytes1/7, strict1/7. Boolean/float aliases do not establish typed scope; order/whitespace may preserve data yet not bytes. Synthetic only, no actual authority/compatibility/migration. Next: exact typed canonical field serialization versus raw parser policy.
 - [Fixture](aisu_review_digest_canonical_type_boundary_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_digest_canonical_type_boundary.py)
+
+### R315 / R227 — independent typed serialization policy (A10)
+Pin R314 blob `555cc4b6f1dc8a68219388d80b8e532da1f5e9c8` as historical control. Independent explicit policy declaration distinguishes numeric version and Boolean extra-field flag; loose equality4/7, typed4/7, strict1/7; case aliases and unknown version held. Synthetic only, no authority/compatibility/migration. Next: policy key presence/unknown field declared separately.
+- [Fixture](aisu_review_typed_serialization_policy_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_typed_serialization_policy.py)

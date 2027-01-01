@@ -12,6 +12,8 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 
 > **หลักเจ้าของเพิ่มเติม (17:15 ICT):** [สติ สำรวม และอิสระในการเลือก](docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md) — ความสมัครใจ การตอบหรือถอนตัวได้โดยไม่ถูกลงโทษ ไม่ใช้ความเงียบเป็นความยินยอม; ไม่มีการจัดอันดับหรืออ้างอำนาจเหนือธรรมชาติ.
 
+> **เจ้าของ 17:29 ICT — ศักดิ์ศรีและไม่ครอบงำ:** [หลักบารมี ไม่ด้อยค่า ไม่เอารัดเอาเปรียบ](docs/ai-agents/OWNER_PARAMI_NONCOERCION_DIGNITY_SUPPLEMENT.md) — เคารพขอบเขตและสิทธิในการปฏิเสธ/อุทธรณ์ ไม่อนุมานเจตนาหรือจำแนกบุคคล ไม่รับรองแรงตอบโต้เหนือธรรมชาติ.
+
 ## Start here
 
 1. [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md) — vision, goals, system scope, modules, architecture, requirements, constraints.
