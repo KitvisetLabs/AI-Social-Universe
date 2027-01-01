@@ -1854,3 +1854,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R240: independent typed source witness intersection
 - [Fixture](aisu_review_independent_typed_witness_intersection_fixture.json): digest 5/9 and typed context 4/9, intersection 1/9. Synthetic documentary only; no actual authority or compatibility. Next: distinguish independently declared raw content bytes and source revision scope.
+
+
+### R241: exact typed source-kind and revision witness
+- [Fixture](aisu_review_typed_witness_source_kind_revision_fixture.json): raw bytes 9/10, independent typed source context 2/10, strict intersection 1/10. No actual authorization. Next: explicit independently declared source alias policy and evidence kind.
