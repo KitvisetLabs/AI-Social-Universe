@@ -1,0 +1,40 @@
+{
+  "scope": "Synthetic object-local key namespace vs global rejection",
+  "prior_path": "research/architecture/aisu_review_utf8_nested_duplicate_fields_fixture.json",
+  "prior_blob": "ca57139e797e77b87793dac4e80aefd2c404a293",
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "escaped-single",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"st\\u0061rt\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "local-duplicate",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "local-escaped-duplicate",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"st\\u0061rt\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "extra-sibling",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"extra\":0,\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "mutated-sibling",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":2,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    }
+  ],
+  "expected": {
+    "global_unique": 0,
+    "local_unique": 4,
+    "lastwins_equal": 4,
+    "strict": 2
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

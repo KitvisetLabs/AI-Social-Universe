@@ -1756,3 +1756,7 @@ R303 independently pinned blob `d73491693a2a5adccfca55962ee40faa8c79d963`: proje
 ### R305 / R217 — raw nested duplicate boundary (A10)
 Pin R304 exact blob `9759f0339107e2f4e300f70c3b41f6ae3db9eac4`. Recursive decoded-key uniqueness rejects same-value, conflicting last-wins and escaped duplicate keys at all nested levels. Last-wins equals target 6/7; unique 2/7; strict 1/7. Unknown field is unique but not exact. Synthetic documentation only, no actual authority/compatibility/migration. Next: key at separate sibling object boundary versus duplicate at same scope.
 - [Fixture](aisu_review_utf8_nested_duplicate_fields_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_nested_duplicate_fields.py)
+
+### R306 / R218 — sibling key namespaces (A10)
+Pin R305 raw fixture blob `ca57139e797e77b87793dac4e80aefd2c404a293`. Global key uniqueness rejects every candidate (0/6) because distinct sibling objects legitimately repeat keys; object-local uniqueness accepts 4/6, last-wins equality4/6, strict decoded exact2/6 (canonical and single escaped key). Local duplicates held; changed sibling content/extra fields held. Synthetic only, no actual authority/compatibility/migration. Next: independently declared raw lexical vs decoded-key policies at sibling scope.
+- [Fixture](aisu_review_utf8_sibling_key_scope_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_sibling_key_scope.py)
