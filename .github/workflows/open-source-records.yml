@@ -1341,3 +1341,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_utf8_lexical_policy_declaration.py
           python -m unittest discover -s scripts -p 'test_aisu_review_utf8_lexical_policy_declaration.py' -v
+
+      - name: Check aisu review utf8 policy context witness
+        run: |
+          python scripts/analyze_aisu_review_utf8_policy_context_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_policy_context_witness.py' -v

@@ -1764,3 +1764,7 @@ Pin R305 raw fixture blob `ca57139e797e77b87793dac4e80aefd2c404a293`. Global key
 ### R307 / R219 — lexical versus decoded policy declaration (A10)
 Pin R306 blob `9fe2b763f4b5c1fc73b70456ce6f2957a8e71bdb`. Exact typed policy identity accepts five declarations from eight, loose identity six because Boolean true aliases integer 1; raw-exact accepts1, decoded-local-exact accepts2, three total. Escaped single key only under decoded policy; duplicate held regardless. Synthetic documentary only, no authority, compatibility or migration conclusion. Next: pin independent policy context and version.
 - [Fixture](aisu_review_utf8_lexical_policy_declaration_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_lexical_policy_declaration.py)
+
+### R308 / R220 — independent policy context witness (A10)
+Pin R307 blob `9552b11c37ecd6478c0ddfda762953c835b29cba` as source for exact policy identifiers/versions. Context separately declares document, revision and purpose; loose policy 6/8, typed5/8, exact context5/8, strict conjunction2/8. Case aliases and Boolean version held. Synthetic only; actual authority, compatibility and migration remain unknown. Next: independent context declaration schema and typed presence.
+- [Fixture](aisu_review_utf8_policy_context_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_policy_context_witness.py)
