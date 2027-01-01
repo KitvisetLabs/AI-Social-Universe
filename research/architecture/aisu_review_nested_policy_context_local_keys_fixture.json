@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic nested policy/context local key namespace",
+  "prior_path": "research/architecture/aisu_review_serialization_policy_raw_duplicate_fixture.json",
+  "prior_blob": "a4f4d335d4710d40b1eabae78304dc347c2331eb",
+  "cases": [
+    "canonical",
+    "escaped-single-context",
+    "duplicate-policy",
+    "duplicate-context",
+    "escaped-duplicate-context",
+    "context-alias",
+    "extra-key"
+  ],
+  "expected": {
+    "global_unique": 0,
+    "local_unique": 4,
+    "lastwins_equal": 5,
+    "strict": 2
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

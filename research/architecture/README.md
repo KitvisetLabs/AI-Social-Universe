@@ -1810,3 +1810,7 @@ Pin R315 blob `02495d1cff636e9c2417801dafd2022444831434`. Projection4/7; exact k
 ### R317 / R229 — raw duplicate policy field scope (A10)
 Pin R316 exact `055fa52c7e6c0d2f35a593329b97884a0832b0f8` and transitive declared policy. Last-wins projection7/7, recursive unique3/7, strict1/7. Same or conflicting decoded duplicate/escaped keys held; extra field and float alias not evidence of exact policy. Synthetic documentary only, no authority/compatibility/migration. Next: exact duplicate scope at policy vs nested context.
 - [Fixture](aisu_review_serialization_policy_raw_duplicate_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_serialization_policy_raw_duplicate.py)
+
+### R318 / R230 — nested local policy/context field namespace (A10)
+Pin R317 exact prior declaration chain. Shared version/encoding keys across sibling objects allowed; global uniqueness0/7, local4/7, last-wins5/7, strict2/7 (canonical and single escaped key). Local duplicate/alias or unknown field held. Synthetic only, no actual authority/compatibility/migration. Next: independent path-specific typed policy context.
+- [Fixture](aisu_review_nested_policy_context_local_keys_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_nested_policy_context_local_keys.py)

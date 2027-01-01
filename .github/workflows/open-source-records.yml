@@ -1391,3 +1391,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_serialization_policy_raw_duplicate.py
           python -m unittest discover -s scripts -p 'test_aisu_review_serialization_policy_raw_duplicate.py' -v
+
+      - name: Check aisu review nested policy context local keys
+        run: |
+          python scripts/analyze_aisu_review_nested_policy_context_local_keys.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_policy_context_local_keys.py' -v
