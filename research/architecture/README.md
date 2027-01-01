@@ -1834,3 +1834,7 @@ Pin R321 blob `95349e8e29b98ffb1cca0a2af4e12b2bf1c64b59`. Policy projection4/7, 
 ### R323 / R235 — nested typed source version/revision/channel (A10)
 Pin R322 blob `230a8303d5ae5684f97651b537174f0ab2fe9878` with independent source declaration. Projected equality4/8; exact types4/8; exact keys6/8; strict1/8. Boolean/float/string version aliases, revision/channel aliases and missing/extra field held. Synthetic only, no actual authority/compatibility/migration. Next: independent source-identity tuple lexical policy.
 - [Fixture](aisu_review_nested_typed_source_identity_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_nested_typed_source_identity.py)
+
+### R324 / R236 — exact raw lexical source tuple (A10)
+Pin R323 blob `402b99232c48c2728b7a87826e7882019766da00`; compact lexical source tuple order, typed version, channel and source blob. Parsed equality5/8, primitive types5/8, exact raw1/8, strict1/8. Escaped/whitespace aliases, bool/float/string, revision alias and reordering held. Synthetic only, no real authority/compatibility/migration. Next: independent tuple framing version and length.
+- [Fixture](aisu_review_raw_lexical_source_tuple_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_raw_lexical_source_tuple.py)

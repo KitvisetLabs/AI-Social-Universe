@@ -1,0 +1,24 @@
+{
+  "scope": "Synthetic exact lexical serialization of typed source tuple",
+  "prior_path": "research/architecture/aisu_review_nested_typed_source_identity_fixture.json",
+  "prior_blob": "402b99232c48c2728b7a87826e7882019766da00",
+  "cases": [
+    "canonical",
+    "whitespace",
+    "escaped-channel",
+    "bool-version",
+    "float-version",
+    "string-version",
+    "revision-alias",
+    "reordered"
+  ],
+  "expected": {
+    "decoded_equal": 5,
+    "typed_fields": 5,
+    "raw_equal": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
