@@ -1441,3 +1441,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_framed_digest_value_context.py
           python -m unittest discover -s scripts -p 'test_aisu_review_framed_digest_value_context.py' -v
+
+      - name: Check aisu review independent typed witness intersection
+        run: |
+          python scripts/analyze_aisu_review_independent_typed_witness_intersection.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_typed_witness_intersection.py' -v

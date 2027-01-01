@@ -1850,3 +1850,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R239: independent framed digest value and context
 - [Fixture](aisu_review_framed_digest_value_context_fixture.json): exact typed digest and independent source context; expected strict 1/9 (8 holds). No actual authorization, compatibility or migration. Next: independent encoding declaration with malformed digest lexical controls.
+
+
+### R240: independent typed source witness intersection
+- [Fixture](aisu_review_independent_typed_witness_intersection_fixture.json): digest 5/9 and typed context 4/9, intersection 1/9. Synthetic documentary only; no actual authority or compatibility. Next: distinguish independently declared raw content bytes and source revision scope.

@@ -1,0 +1,30 @@
+{
+  "scope": "Synthetic documentary independent source witness digest and typed metadata intersection",
+  "prior_path": "research/architecture/aisu_review_framed_digest_value_context_fixture.json",
+  "prior_blob": "b658f3cb0539f15e1a1988f005e1274df91d9db2",
+  "expected_context": {
+    "revision": "R327",
+    "version": 2,
+    "channel": "review"
+  },
+  "cases": [
+    "canonical",
+    "content-mutation",
+    "context-alias",
+    "both-mutation",
+    "bool-version",
+    "null-revision",
+    "wrong-digest-type",
+    "digest-only",
+    "context-only"
+  ],
+  "expected": {
+    "cases": 9,
+    "content_digest": 5,
+    "context_exact": 4,
+    "intersection": 1,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_migration": null
+}
