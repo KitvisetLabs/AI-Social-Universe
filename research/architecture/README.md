@@ -1961,3 +1961,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R268 independent row byte length and offset
 - [Fixture](aisu_review_independent_row_frame_length_fixture.json); typed 5/10, pinned frame exact3/10, actual frame matches2/10, strict1/10. Append+self-rehash cannot satisfy independent frame. Synthetic documentary only; next independently pinned header/schema.
+
+### R269 independently declared row frame header
+- [Fixture](aisu_review_independent_row_frame_header_fixture.json); typed7/10 header exact3/10 length matches5/10 digest exact6/10 strict1/10. Same lengths do not identify schema or revision. Synthetic documentary only. Next independently pinned raw header bytes.
