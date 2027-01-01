@@ -1,0 +1,42 @@
+{
+  "scope": "Synthetic independent receipt serialization profile context, candidate self declaration not authority",
+  "prior_path": "research/architecture/aisu_review_nested_receipt_raw_projection_comparator_fixture.json",
+  "prior_blob": "7a07feeb6d37be928de325715b355d46840718e2",
+  "expected_context": {
+    "policy": {
+      "schema": 1,
+      "kind": "policy"
+    },
+    "receipt": {
+      "schema": 2,
+      "kind": "receipt"
+    }
+  },
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "cases": [
+    "canonical",
+    "sorted-bytes",
+    "sorted-self-header",
+    "pretty",
+    "trailing-newline",
+    "profile-bool",
+    "profile-unknown",
+    "duplicate-same",
+    "wrong-schema",
+    "wrong-blob"
+  ],
+  "expected": {
+    "cases": 10,
+    "projection_exact": 8,
+    "duplicate_free_projection": 7,
+    "raw_exact": 3,
+    "header_exact": 7,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

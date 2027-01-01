@@ -1886,3 +1886,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R248: nested receipt independent raw/projection comparator
 - [Fixture](aisu_review_nested_receipt_raw_projection_comparator_fixture.json): default projection6/10, duplicate-free projection5/10, independent canonical bytes1/10; no authority implied. Next: independently declared field order and serialization context rather than assumed canonical policy.
+
+
+### R249: independent receipt serialization declaration
+- [Fixture](aisu_review_independent_receipt_serialization_declaration_fixture.json): parsed projection8/10, duplicate-free7/10, raw3/10 and exact declared profile7/10; strict intersection1/10. Self-declared profile mismatch not authorized. Next: independent profile version and declaration bytes.
