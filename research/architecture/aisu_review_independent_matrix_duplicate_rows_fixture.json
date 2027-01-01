@@ -1,0 +1,165 @@
+{
+  "scope": "Synthetic independent documentary matrix, no compatibility or authority",
+  "expected": [
+    [
+      1,
+      1,
+      "D11",
+      "R11"
+    ],
+    [
+      1,
+      2,
+      "D12",
+      "R12"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ],
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "rows": [
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ],
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ],
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ]
+      ]
+    },
+    {
+      "id": "conflict-before",
+      "rows": [
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ],
+        [
+          1,
+          2,
+          "DX",
+          "RX"
+        ],
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ]
+      ]
+    },
+    {
+      "id": "conflict-after",
+      "rows": [
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ],
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ],
+        [
+          1,
+          2,
+          "DX",
+          "RX"
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "rows": [
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ],
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ]
+      ]
+    },
+    {
+      "id": "extra",
+      "rows": [
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ],
+        [
+          1,
+          2,
+          "D12",
+          "R12"
+        ],
+        [
+          2,
+          1,
+          "D21",
+          "R21"
+        ]
+      ]
+    },
+    {
+      "id": "missing",
+      "rows": [
+        [
+          1,
+          1,
+          "D11",
+          "R11"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "last_wins_map": 4,
+    "unique_pairs": 4,
+    "strict_unique_matrix": 2,
+    "exact_order": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

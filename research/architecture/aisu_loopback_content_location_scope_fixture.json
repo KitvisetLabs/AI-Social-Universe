@@ -1,0 +1,74 @@
+{
+  "actual_authority": null,
+  "cases": [
+    {
+      "id": "match",
+      "locations": [
+        "/versions/one"
+      ],
+      "expect": {
+        "digest_match": true,
+        "bytes_match": true,
+        "location_match": true,
+        "eligible": true,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_version",
+      "locations": [
+        "/versions/two"
+      ],
+      "expect": {
+        "digest_match": true,
+        "bytes_match": true,
+        "location_match": false,
+        "eligible": false,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "locations": [],
+      "expect": {
+        "digest_match": true,
+        "bytes_match": true,
+        "location_match": false,
+        "eligible": false,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "locations": [
+        "/versions/one",
+        "/versions/one"
+      ],
+      "expect": {
+        "digest_match": true,
+        "bytes_match": true,
+        "location_match": false,
+        "eligible": false,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "foreign",
+      "locations": [
+        "http://example.invalid/versions/one"
+      ],
+      "expect": {
+        "digest_match": true,
+        "bytes_match": true,
+        "location_match": false,
+        "eligible": false,
+        "requests": 1,
+        "authority": false
+      }
+    }
+  ]
+}

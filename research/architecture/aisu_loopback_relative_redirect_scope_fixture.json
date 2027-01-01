@@ -1,0 +1,41 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "relative",
+      "mode": "relative",
+      "expect": {
+        "eligible": true,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "network_other",
+      "mode": "other",
+      "expect": {
+        "eligible": false,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "userinfo_same",
+      "mode": "userinfo",
+      "expect": {
+        "eligible": false,
+        "followups": 0,
+        "authority": false
+      }
+    },
+    {
+      "id": "fragment_only",
+      "mode": "fragment",
+      "expect": {
+        "eligible": false,
+        "followups": 0,
+        "authority": false
+      }
+    }
+  ]
+}

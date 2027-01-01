@@ -1,0 +1,71 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/datasets/drive-import/records/finance/LM-017-civilization-financial-infrastructure.jsonl#L3",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "base",
+      "h": 10,
+      "d": 100,
+      "s": "0.1",
+      "unit": "TESTcredits",
+      "expect": "10000"
+    },
+    {
+      "id": "double_count_receivers",
+      "h": 20,
+      "d": 100,
+      "s": "0.1",
+      "unit": "TESTcredits",
+      "expect": "20000"
+    },
+    {
+      "id": "double_volume",
+      "h": 10,
+      "d": 200,
+      "s": "0.1",
+      "unit": "TESTcredits",
+      "expect": "20000"
+    },
+    {
+      "id": "zero_loss",
+      "h": 10,
+      "d": 100,
+      "s": "0",
+      "unit": "TESTcredits",
+      "expect": null
+    },
+    {
+      "id": "missing_loss",
+      "h": 10,
+      "d": 100,
+      "s": null,
+      "unit": "TESTcredits",
+      "expect": null
+    },
+    {
+      "id": "invalid_loss",
+      "h": 10,
+      "d": 100,
+      "s": "1.2",
+      "unit": "TESTcredits",
+      "expect": null
+    },
+    {
+      "id": "unknown_unit",
+      "h": 10,
+      "d": 100,
+      "s": "0.1",
+      "unit": null,
+      "expect": null
+    },
+    {
+      "id": "zero_people",
+      "h": 0,
+      "d": 100,
+      "s": "0.1",
+      "unit": "TESTcredits",
+      "expect": null
+    }
+  ]
+}

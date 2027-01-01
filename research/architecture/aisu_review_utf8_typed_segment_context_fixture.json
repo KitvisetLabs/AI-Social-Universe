@@ -1,0 +1,202 @@
+{
+  "scope": "Synthetic exact typed documentary index/range scope",
+  "prior_path": "research/architecture/aisu_review_utf8_segment_digest_context_fixture.json",
+  "prior_blob": "9cccc8128598dcfe0bb244e2c680c82b2409c820",
+  "cases": [
+    {
+      "id": "canonical",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          0,
+          "prefix",
+          0,
+          3
+        ],
+        [
+          1,
+          "annotation",
+          3,
+          8
+        ],
+        [
+          2,
+          "separator",
+          8,
+          9
+        ],
+        [
+          3,
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "bool-index",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          false,
+          "prefix",
+          0,
+          3
+        ],
+        [
+          1,
+          "annotation",
+          3,
+          8
+        ],
+        [
+          2,
+          "separator",
+          8,
+          9
+        ],
+        [
+          3,
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "float-start",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          0,
+          "prefix",
+          0.0,
+          3
+        ],
+        [
+          1,
+          "annotation",
+          3,
+          8
+        ],
+        [
+          2,
+          "separator",
+          8,
+          9
+        ],
+        [
+          3,
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "string-end",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          0,
+          "prefix",
+          0,
+          "3"
+        ],
+        [
+          1,
+          "annotation",
+          3,
+          8
+        ],
+        [
+          2,
+          "separator",
+          8,
+          9
+        ],
+        [
+          3,
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "revision-alias",
+      "document": "synthetic-frame",
+      "revision": "r300",
+      "segments": [
+        [
+          0,
+          "prefix",
+          0,
+          3
+        ],
+        [
+          1,
+          "annotation",
+          3,
+          8
+        ],
+        [
+          2,
+          "separator",
+          8,
+          9
+        ],
+        [
+          3,
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          3,
+          "suffix",
+          9,
+          11
+        ],
+        [
+          2,
+          "separator",
+          8,
+          9
+        ],
+        [
+          1,
+          "annotation",
+          3,
+          8
+        ],
+        [
+          0,
+          "prefix",
+          0,
+          3
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "numeric_coercion_equal": 4,
+    "typed": 3,
+    "exact": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

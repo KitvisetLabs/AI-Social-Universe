@@ -1,0 +1,85 @@
+{
+  "scope": "Synthetic explicit typed serialization envelope",
+  "prior_path": "research/architecture/aisu_review_policy_raw_revision_witness_fixture.json",
+  "prior_blob": "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+  "expected_envelope": {
+    "serialization": "utf8-json-compact-ordered",
+    "version": 1,
+    "digest_algorithm": "sha256"
+  },
+  "cases": [
+    [
+      "canonical",
+      "utf8-json-compact-ordered",
+      1,
+      "sha256",
+      "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+      "canonical",
+      0
+    ],
+    [
+      "bool-version",
+      "utf8-json-compact-ordered",
+      true,
+      "sha256",
+      "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+      "canonical",
+      0
+    ],
+    [
+      "format-alias",
+      "UTF8-json-compact-ordered",
+      1,
+      "sha256",
+      "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+      "canonical",
+      0
+    ],
+    [
+      "algorithm-alias",
+      "utf8-json-compact-ordered",
+      1,
+      "SHA256",
+      "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+      "canonical",
+      0
+    ],
+    [
+      "source-alias",
+      "utf8-json-compact-ordered",
+      1,
+      "sha256",
+      "F7DF6BB058DBFCBC164BD9CDA2926B9F331520CA",
+      "canonical",
+      0
+    ],
+    [
+      "whitespace-self-consistent",
+      "utf8-json-compact-ordered",
+      1,
+      "sha256",
+      "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+      "whitespace",
+      0
+    ],
+    [
+      "length-mismatch",
+      "utf8-json-compact-ordered",
+      1,
+      "sha256",
+      "f7df6bb058dbfcbc164bd9cda2926b9f331520ca",
+      "canonical",
+      1
+    ]
+  ],
+  "expected": {
+    "typed_header": 4,
+    "source_pin": 6,
+    "self_length": 6,
+    "raw_equal": 6,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

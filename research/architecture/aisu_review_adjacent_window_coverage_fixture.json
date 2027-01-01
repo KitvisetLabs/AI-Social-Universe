@@ -1,0 +1,250 @@
+{
+  "task": "AISU-R213",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "9aa7da784772d70f9431c525360d014e51aad4c3",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "scope": "synthetic ordered adjacent interval envelopes, independent fixed expected scope, no real authority",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 7,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 7,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "coverage": true,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "gap",
+      "candidate": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 8,
+          "end": 9,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 8,
+          "end": 9,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "coverage": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "overlap",
+      "candidate": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 6,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 6,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "coverage": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "coarse_merged",
+      "candidate": [
+        {
+          "w": "w1-w2",
+          "start": 6,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w1-w2",
+          "start": 6,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "coverage": true,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "candidate": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "coverage": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "reversed",
+      "candidate": [
+        {
+          "w": "w2",
+          "start": 7,
+          "end": 8,
+          "events": []
+        },
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w2",
+          "start": 7,
+          "end": 8,
+          "events": []
+        },
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "coverage": false,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_only_missing",
+      "candidate": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        },
+        {
+          "w": "w2",
+          "start": 7,
+          "end": 8,
+          "events": []
+        }
+      ],
+      "witness": [
+        {
+          "w": "w1",
+          "start": 6,
+          "end": 7,
+          "events": []
+        }
+      ],
+      "expected": {
+        "pair": false,
+        "coverage": true,
+        "review": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

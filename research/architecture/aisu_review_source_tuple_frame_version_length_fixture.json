@@ -1,0 +1,29 @@
+{
+  "scope": "Synthetic independent tuple frame version/byte length witness",
+  "prior_path": "research/architecture/aisu_review_raw_lexical_source_tuple_fixture.json",
+  "prior_blob": "cb141bc5fa06ee250df873a9f477ccddb831dfb0",
+  "declared_frame": {
+    "version": 1,
+    "encoding": "UTF-8",
+    "serialization": "compact-ordered-json"
+  },
+  "cases": [
+    "canonical",
+    "bool-version",
+    "float-version",
+    "encoding-alias",
+    "length-offset",
+    "whitespace-self-consistent",
+    "reordered-self-consistent"
+  ],
+  "expected": {
+    "typed_header": 4,
+    "self_length": 6,
+    "exact_length": 5,
+    "raw_equal": 5,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

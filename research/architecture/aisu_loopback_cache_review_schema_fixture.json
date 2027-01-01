@@ -1,0 +1,89 @@
+{
+  "source": "RFC8259 §4 and RFC9111 §4.2.3",
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "old-version",
+      "variant": "old-version",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "extra",
+      "variant": "extra",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate-source",
+      "variant": "duplicate-source",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate-digest",
+      "variant": "duplicate-digest",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "invalid-json",
+      "variant": "invalid-json",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "non-object",
+      "variant": "non-object",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/67.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "finish",
+      "hints": [
+        "finish"
+      ],
+      "before": false,
+      "expect": "relay_stored_claim_only"
+    },
+    {
+      "id": "more",
+      "hints": [
+        "more"
+      ],
+      "before": false,
+      "expect": "known_incomplete_claim"
+    },
+    {
+      "id": "none",
+      "hints": [],
+      "before": false,
+      "expect": "unknown_completeness"
+    },
+    {
+      "id": "unknown_hint",
+      "hints": [
+        "future"
+      ],
+      "before": false,
+      "expect": "unknown_completeness"
+    },
+    {
+      "id": "auth_finish",
+      "hints": [
+        "auth",
+        "finish"
+      ],
+      "before": true,
+      "expect": "scope_limited_auth_hint"
+    },
+    {
+      "id": "auth_without_challenge",
+      "hints": [
+        "auth",
+        "finish"
+      ],
+      "before": false,
+      "expect": "hold_malformed"
+    },
+    {
+      "id": "conflicting",
+      "hints": [
+        "finish",
+        "more"
+      ],
+      "before": true,
+      "expect": "hold_malformed"
+    },
+    {
+      "id": "unknown_plus_more",
+      "hints": [
+        "future",
+        "more"
+      ],
+      "before": false,
+      "expect": "known_incomplete_claim"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "actual_writer": null,
+  "cases": [
+    {
+      "id": "expected",
+      "producer": "producer",
+      "observer": "independent",
+      "pwriter": "writer1",
+      "owriter": "writer2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "wrong_origin",
+      "producer": "producer",
+      "observer": "producer",
+      "pwriter": "writer1",
+      "owriter": "writer2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong_writer",
+      "producer": "producer",
+      "observer": "independent",
+      "pwriter": "writer1",
+      "owriter": "writer1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "swapped",
+      "producer": "independent",
+      "observer": "producer",
+      "pwriter": "writer2",
+      "owriter": "writer1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "producer": "producer",
+      "observer": null,
+      "pwriter": "writer1",
+      "owriter": "writer2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "producer": "producer",
+      "observer": "independent",
+      "pwriter": "writer1",
+      "owriter": "writer2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

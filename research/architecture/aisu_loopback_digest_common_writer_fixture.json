@@ -1,0 +1,31 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "expected",
+      "variant": "expected",
+      "expect": {
+        "same_length": true,
+        "content_consistent": true,
+        "repr_consistent": true,
+        "expected_digest_match": true,
+        "expected_bytes": true,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_rewritten",
+      "variant": "rewritten",
+      "expect": {
+        "same_length": true,
+        "content_consistent": true,
+        "repr_consistent": true,
+        "expected_digest_match": false,
+        "expected_bytes": false,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}

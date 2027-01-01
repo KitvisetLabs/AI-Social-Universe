@@ -1,0 +1,49 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/67.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "finish_same",
+      "hint": "finish",
+      "page": "finish_same_scope",
+      "expect": "relay_scope_claim_only"
+    },
+    {
+      "id": "finish_wrong",
+      "hint": "finish",
+      "page": "finish_wrong_scope",
+      "expect": "hold"
+    },
+    {
+      "id": "auth_finish",
+      "hint": "auth_finish",
+      "page": "finish_same_scope",
+      "expect": "hold"
+    },
+    {
+      "id": "more_replay",
+      "hint": "more",
+      "page": "repeat_no_progress",
+      "expect": "hold"
+    },
+    {
+      "id": "more_new",
+      "hint": "more",
+      "page": "new_tied_event",
+      "expect": "new_markers_incomplete"
+    },
+    {
+      "id": "unknown_new",
+      "hint": "unknown_hint",
+      "page": "new_tied_event",
+      "expect": "new_markers_unknown"
+    },
+    {
+      "id": "conflicting",
+      "hint": "conflicting",
+      "page": "new_tied_event",
+      "expect": "hold"
+    }
+  ]
+}

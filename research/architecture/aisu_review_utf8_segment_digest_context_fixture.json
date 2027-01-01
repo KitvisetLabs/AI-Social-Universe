@@ -1,0 +1,177 @@
+{
+  "scope": "Synthetic exact documentary digest context",
+  "prior_path": "research/architecture/aisu_review_utf8_segment_content_manifest_fixture.json",
+  "prior_blob": "a85bd6fcd93c244caffcadde41048c995697dac2",
+  "declared_context": {
+    "document": "synthetic-frame",
+    "revision": "R300"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "swapped-label",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          "suffix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "prefix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          "suffix",
+          9,
+          11
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "prefix",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "revision-alias",
+      "document": "synthetic-frame",
+      "revision": "r300",
+      "segments": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "document-alias",
+      "document": "Synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "merged",
+      "document": "synthetic-frame",
+      "revision": "R300",
+      "segments": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "content_multiset": 5,
+    "context_exact": 4,
+    "ordered_bound_digests": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

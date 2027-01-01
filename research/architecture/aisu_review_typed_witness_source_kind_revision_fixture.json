@@ -1,0 +1,32 @@
+{
+  "scope": "Synthetic documentary evidence kind/revision typed witness independently declared, bytes not authority",
+  "prior_path": "research/architecture/aisu_review_independent_typed_witness_intersection_fixture.json",
+  "prior_blob": "b30d59dd392f3a1a42660ba2b473ddf327eae83c",
+  "expected": {
+    "source_kind": "fixture",
+    "revision": "R328",
+    "version": 2,
+    "channel": "review"
+  },
+  "cases": [
+    "canonical",
+    "kind-alias",
+    "kind-null",
+    "revision-alias",
+    "revision-number",
+    "version-bool",
+    "extra-key",
+    "bytes-mutated",
+    "missing-kind",
+    "source-different"
+  ],
+  "counts": {
+    "cases": 10,
+    "raw_exact": 9,
+    "scope_exact": 2,
+    "intersection": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

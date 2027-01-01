@@ -1,0 +1,77 @@
+{
+  "scope": "Synthetic independent typed policy context binding",
+  "prior_path": "research/architecture/aisu_review_utf8_lexical_policy_declaration_fixture.json",
+  "prior_blob": "9552b11c37ecd6478c0ddfda762953c835b29cba",
+  "context": {
+    "document": "synthetic-frame",
+    "revision": "R300",
+    "purpose": "documentary-review"
+  },
+  "cases": [
+    [
+      "raw-exact",
+      1,
+      "synthetic-frame",
+      "R300",
+      "documentary-review"
+    ],
+    [
+      "decoded-local-exact",
+      1,
+      "synthetic-frame",
+      "R300",
+      "documentary-review"
+    ],
+    [
+      "raw-exact",
+      true,
+      "synthetic-frame",
+      "R300",
+      "documentary-review"
+    ],
+    [
+      "raw-exact",
+      1,
+      "Synthetic-frame",
+      "R300",
+      "documentary-review"
+    ],
+    [
+      "raw-exact",
+      1,
+      "synthetic-frame",
+      "r300",
+      "documentary-review"
+    ],
+    [
+      "raw-exact",
+      1,
+      "synthetic-frame",
+      "R300",
+      "documentary-Review"
+    ],
+    [
+      "raw-exact",
+      2,
+      "synthetic-frame",
+      "R300",
+      "documentary-review"
+    ],
+    [
+      "Raw-exact",
+      1,
+      "synthetic-frame",
+      "R300",
+      "documentary-review"
+    ]
+  ],
+  "expected": {
+    "loose_policy": 6,
+    "typed_policy": 5,
+    "context_exact": 5,
+    "strict": 2
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

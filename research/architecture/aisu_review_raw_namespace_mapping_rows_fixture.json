@@ -1,0 +1,192 @@
+{
+  "scope": "Synthetic raw alias mapping declaration before coercion/last-wins, no actual authorization",
+  "expected": [
+    [
+      "S1",
+      "S1"
+    ],
+    [
+      "S2",
+      "S2"
+    ],
+    [
+      "alpha",
+      "S1"
+    ],
+    [
+      "beta",
+      "S2"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        [
+          "S1",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S1"
+        ],
+        [
+          "beta",
+          "S2"
+        ]
+      ]
+    },
+    {
+      "id": "conflict-before",
+      "rows": [
+        [
+          "alpha",
+          "S2"
+        ],
+        [
+          "S1",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S1"
+        ],
+        [
+          "beta",
+          "S2"
+        ]
+      ]
+    },
+    {
+      "id": "conflict-after",
+      "rows": [
+        [
+          "S1",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S1"
+        ],
+        [
+          "beta",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S2"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate-identical",
+      "rows": [
+        [
+          "S1",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S1"
+        ],
+        [
+          "beta",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S1"
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "rows": [
+        [
+          "beta",
+          "S2"
+        ],
+        [
+          "alpha",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "S1",
+          "S1"
+        ]
+      ]
+    },
+    {
+      "id": "boolean-target",
+      "rows": [
+        [
+          "S1",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "alpha",
+          true
+        ],
+        [
+          "beta",
+          "S2"
+        ]
+      ]
+    },
+    {
+      "id": "case-alias-key",
+      "rows": [
+        [
+          "S1",
+          "S1"
+        ],
+        [
+          "S2",
+          "S2"
+        ],
+        [
+          "Alpha",
+          "S1"
+        ],
+        [
+          "beta",
+          "S2"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "last_wins": 4,
+    "exact_unique_keys": 3,
+    "typed_strings": 6,
+    "strict_map": 2,
+    "exact_order": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

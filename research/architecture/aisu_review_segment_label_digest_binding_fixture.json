@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic in-memory segment labels/digests of independently pinned documentary bytes",
+  "pins_path": "research/architecture/aisu_review_same_path_distinct_blob_scope_fixture.json",
+  "pins_blob": "b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c",
+  "cases": [
+    {
+      "id": "canonical",
+      "transform": "none"
+    },
+    {
+      "id": "swap-labels",
+      "transform": "swap"
+    },
+    {
+      "id": "reverse",
+      "transform": "reverse"
+    },
+    {
+      "id": "shift-boundary",
+      "transform": "shift"
+    },
+    {
+      "id": "mutate-bytes",
+      "transform": "mutate"
+    },
+    {
+      "id": "wrong-claim",
+      "transform": "claim"
+    },
+    {
+      "id": "duplicate-segment",
+      "transform": "duplicate"
+    }
+  ],
+  "expected_counts": {
+    "content_digest_set": 5,
+    "actual_label_digest_map": 4,
+    "self_claim_match": 6,
+    "ordered_label_ranges": 3,
+    "strict_segments": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

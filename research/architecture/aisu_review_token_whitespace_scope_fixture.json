@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R248",
+  "scope": "synthetic documentary token whitespace",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "-0",
+      "witness": "-0"
+    },
+    {
+      "id": "co_leading",
+      "candidate": " -0",
+      "witness": " -0"
+    },
+    {
+      "id": "co_trailing",
+      "candidate": "-0\n",
+      "witness": "-0\n"
+    },
+    {
+      "id": "co_nbsp",
+      "candidate": " -0",
+      "witness": " -0"
+    },
+    {
+      "id": "witness_padded",
+      "candidate": "-0",
+      "witness": "\t-0"
+    },
+    {
+      "id": "co_inner",
+      "candidate": "- 0",
+      "witness": "- 0"
+    }
+  ],
+  "actual_authority": null
+}

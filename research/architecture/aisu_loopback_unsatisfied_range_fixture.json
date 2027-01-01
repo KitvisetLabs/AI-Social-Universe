@@ -1,0 +1,31 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "valid_one_byte",
+      "range": "bytes=34-34",
+      "expect": {
+        "status": 206,
+        "declared_total": 35,
+        "validator": true,
+        "received": 1,
+        "partial_observed": true,
+        "requests": 1,
+        "authority": false
+      }
+    },
+    {
+      "id": "outside_range",
+      "range": "bytes=35-35",
+      "expect": {
+        "status": 416,
+        "declared_total": 35,
+        "validator": true,
+        "received": 0,
+        "partial_observed": false,
+        "requests": 1,
+        "authority": false
+      }
+    }
+  ]
+}

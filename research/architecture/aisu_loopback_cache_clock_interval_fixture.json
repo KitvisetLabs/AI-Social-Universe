@@ -1,0 +1,80 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "within",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "lo": -1,
+      "hi": 0,
+      "expect": {
+        "same_bytes": true,
+        "lower_age": 9,
+        "upper_age": 9,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "straddle",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "lo": -10,
+      "hi": 0,
+      "expect": {
+        "same_bytes": true,
+        "lower_age": 9,
+        "upper_age": 11,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "all_stale",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "lo": -12,
+      "hi": -10,
+      "expect": {
+        "same_bytes": true,
+        "lower_age": 11,
+        "upper_age": 13,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "reversed",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "lo": 0,
+      "hi": -1,
+      "expect": {
+        "same_bytes": true,
+        "lower_age": null,
+        "upper_age": null,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown",
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "lo": null,
+      "hi": 0,
+      "expect": {
+        "same_bytes": true,
+        "lower_age": null,
+        "upper_age": null,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

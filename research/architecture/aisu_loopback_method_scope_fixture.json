@@ -1,0 +1,27 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "get_expected",
+      "method": "GET",
+      "expect": {
+        "same_metadata": true,
+        "body_bytes": 35,
+        "method_match": true,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "head_same_metadata",
+      "method": "HEAD",
+      "expect": {
+        "same_metadata": true,
+        "body_bytes": 0,
+        "method_match": false,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}

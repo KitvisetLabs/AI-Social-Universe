@@ -1,0 +1,120 @@
+{
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale-challenge",
+      "variant": "exact",
+      "expected": "toy-B",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "consumed",
+      "variant": "exact",
+      "expected": "toy-A",
+      "consumed": [
+        "toy-A"
+      ],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "relabel",
+      "variant": "relabel",
+      "expected": "toy-B",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": false,
+        "challenge_match": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing-challenge",
+      "variant": "missing-challenge",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": true,
+        "scope_match": false,
+        "challenge_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing-manifest",
+      "variant": "missing-manifest",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": false,
+        "pair_match": false,
+        "scope_match": false,
+        "challenge_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

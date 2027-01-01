@@ -1,0 +1,23 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "same_stage",
+      "shared": true,
+      "expect": {
+        "first_match": false,
+        "published": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "isolated_stage",
+      "shared": false,
+      "expect": {
+        "first_match": true,
+        "published": true,
+        "authority": false
+      }
+    }
+  ]
+}

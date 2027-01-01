@@ -1,0 +1,132 @@
+{
+  "scope": "Synthetic typed context matrix pair IDs, not actual authority",
+  "expected": [
+    [
+      1,
+      1,
+      "D11"
+    ],
+    [
+      1,
+      2,
+      "D12"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        [
+          1,
+          1,
+          "D11"
+        ],
+        [
+          1,
+          2,
+          "D12"
+        ]
+      ]
+    },
+    {
+      "id": "boolean-replace",
+      "rows": [
+        [
+          true,
+          1,
+          "D11"
+        ],
+        [
+          1,
+          2,
+          "D12"
+        ]
+      ]
+    },
+    {
+      "id": "boolean-before",
+      "rows": [
+        [
+          1,
+          1,
+          "D11"
+        ],
+        [
+          true,
+          2,
+          "DX"
+        ],
+        [
+          1,
+          2,
+          "D12"
+        ]
+      ]
+    },
+    {
+      "id": "boolean-after",
+      "rows": [
+        [
+          1,
+          1,
+          "D11"
+        ],
+        [
+          1,
+          2,
+          "D12"
+        ],
+        [
+          true,
+          2,
+          "DX"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate-int",
+      "rows": [
+        [
+          1,
+          1,
+          "D11"
+        ],
+        [
+          1,
+          2,
+          "D12"
+        ],
+        [
+          1,
+          2,
+          "D12"
+        ]
+      ]
+    },
+    {
+      "id": "reverse",
+      "rows": [
+        [
+          1,
+          2,
+          "D12"
+        ],
+        [
+          1,
+          1,
+          "D11"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "loose_map": 5,
+    "unique_loose_pairs": 3,
+    "typed_int_pairs": 3,
+    "strict_unique_map": 2,
+    "exact_order": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

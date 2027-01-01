@@ -1,0 +1,33 @@
+{
+  "scope": "Synthetic independent expected receipt digest lexical value/type and typed length, source witness separate",
+  "prior_path": "research/architecture/aisu_review_independent_declaration_digest_length_fixture.json",
+  "prior_blob": "1896979ffeab645ae1ae23387dbd050ef64598df",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "cases": [
+    "canonical",
+    "uppercase-digest",
+    "list-digest",
+    "null-digest",
+    "numeric-digest",
+    "missing-digest",
+    "wrong-digest",
+    "leading-space",
+    "bool-length",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "lexical_digest": 4,
+    "expected_digest": 3,
+    "typed_length": 9,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

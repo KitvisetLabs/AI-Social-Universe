@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "id": "correct",
+      "claimed": 1,
+      "capture": 1,
+      "origin": "A",
+      "epoch": 2,
+      "expect": {
+        "local_digest": true,
+        "wrapper_pin": true,
+        "capture_pin": true,
+        "neutral_review": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_endpoint_capture",
+      "claimed": 1,
+      "capture": 2,
+      "origin": "A",
+      "epoch": 2,
+      "expect": {
+        "local_digest": true,
+        "wrapper_pin": false,
+        "capture_pin": false,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_relabel_capture",
+      "claimed": 0,
+      "capture": 0,
+      "origin": "A",
+      "epoch": 2,
+      "expect": {
+        "local_digest": true,
+        "wrapper_pin": false,
+        "capture_pin": false,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_origin",
+      "claimed": 1,
+      "capture": 1,
+      "origin": "B",
+      "epoch": 2,
+      "expect": {
+        "local_digest": true,
+        "wrapper_pin": false,
+        "capture_pin": true,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale_epoch",
+      "claimed": 1,
+      "capture": 1,
+      "origin": "A",
+      "epoch": 1,
+      "expect": {
+        "local_digest": true,
+        "wrapper_pin": false,
+        "capture_pin": true,
+        "neutral_review": false,
+        "authority": false
+      }
+    }
+  ]
+}

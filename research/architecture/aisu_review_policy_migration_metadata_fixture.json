@@ -1,0 +1,83 @@
+{
+  "scope": "Synthetic migration documentary metadata only, compatibility never inferred",
+  "expected": {
+    "policy_id": "doc-note",
+    "from_version": 1,
+    "to_version": 2,
+    "review_ref": "M-1"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "policy_id": "doc-note",
+        "from_version": 1,
+        "to_version": 2,
+        "review_ref": "M-1"
+      }
+    },
+    {
+      "id": "other-pair",
+      "fields": {
+        "policy_id": "doc-note",
+        "from_version": 2,
+        "to_version": 3,
+        "review_ref": "M-1"
+      }
+    },
+    {
+      "id": "wrong-to",
+      "fields": {
+        "policy_id": "doc-note",
+        "from_version": 1,
+        "to_version": 3,
+        "review_ref": "M-1"
+      }
+    },
+    {
+      "id": "missing-review",
+      "fields": {
+        "policy_id": "doc-note",
+        "from_version": 1,
+        "to_version": 2
+      }
+    },
+    {
+      "id": "other-policy",
+      "fields": {
+        "policy_id": "other-note",
+        "from_version": 1,
+        "to_version": 2,
+        "review_ref": "M-1"
+      }
+    },
+    {
+      "id": "boolean-from",
+      "fields": {
+        "policy_id": "doc-note",
+        "from_version": true,
+        "to_version": 2,
+        "review_ref": "M-1"
+      }
+    },
+    {
+      "id": "self-compatibility",
+      "fields": {
+        "policy_id": "doc-note",
+        "from_version": 1,
+        "to_version": 2,
+        "review_ref": "M-1",
+        "compatible": true
+      }
+    }
+  ],
+  "expected_counts": {
+    "loose_increment": 6,
+    "exact_endpoints": 4,
+    "review_ref_match": 6,
+    "strict_metadata": 1
+  },
+  "actual_compatibility": null,
+  "actual_migration": null,
+  "actual_authority": null
+}

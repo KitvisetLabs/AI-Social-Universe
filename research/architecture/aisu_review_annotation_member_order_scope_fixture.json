@@ -1,0 +1,74 @@
+{
+  "scope": "Synthetic documentary annotation member type and order",
+  "expected": [
+    "alpha",
+    "1"
+  ],
+  "cases": [
+    {
+      "id": "exact",
+      "annotations": [
+        "alpha",
+        "1"
+      ]
+    },
+    {
+      "id": "reversed",
+      "annotations": [
+        "1",
+        "alpha"
+      ]
+    },
+    {
+      "id": "number",
+      "annotations": [
+        "alpha",
+        1
+      ]
+    },
+    {
+      "id": "boolean",
+      "annotations": [
+        "alpha",
+        true
+      ]
+    },
+    {
+      "id": "blank",
+      "annotations": [
+        "alpha",
+        ""
+      ]
+    },
+    {
+      "id": "null",
+      "annotations": [
+        "alpha",
+        null
+      ]
+    },
+    {
+      "id": "duplicate",
+      "annotations": [
+        "alpha",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "id": "map",
+      "annotations": {
+        "alpha": "1"
+      }
+    }
+  ],
+  "expected_counts": {
+    "list": 7,
+    "string_members": 4,
+    "loose_sorted_text": 3,
+    "exact_order": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

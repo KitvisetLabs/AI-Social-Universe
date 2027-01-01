@@ -1,0 +1,43 @@
+{
+  "round": "AISU-R231",
+  "scope": "synthetic local documentary records",
+  "cases": [
+    {
+      "id": "raw_exact",
+      "mode": "raw",
+      "candidate": "{\"label\":\"x\",\"version\":1}",
+      "witness": "{\"label\":\"x\",\"version\":1}"
+    },
+    {
+      "id": "semantic_reordered",
+      "mode": "semantic",
+      "candidate": "{\"version\":1,\"label\":\"x\"}",
+      "witness": "{\"label\":\"x\",\"version\":1}"
+    },
+    {
+      "id": "co_downgrade",
+      "mode": "semantic",
+      "candidate": "{\"version\":1,\"label\":\"x\"}",
+      "witness": "{\"version\":1,\"label\":\"x\"}"
+    },
+    {
+      "id": "raw_reordered",
+      "mode": "raw",
+      "candidate": "{\"version\":1,\"label\":\"x\"}",
+      "witness": "{\"version\":1,\"label\":\"x\"}"
+    },
+    {
+      "id": "duplicate_key",
+      "mode": "semantic",
+      "candidate": "{\"label\":\"y\",\"label\":\"x\",\"version\":1}",
+      "witness": "{\"label\":\"y\",\"label\":\"x\",\"version\":1}"
+    },
+    {
+      "id": "raw_missing",
+      "mode": "raw",
+      "candidate": null,
+      "witness": "{\"label\":\"x\",\"version\":1}"
+    }
+  ],
+  "actual_authority": null
+}

@@ -1,0 +1,61 @@
+{
+  "source": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/1bc49b091d91d234319670cb70585c115dc413c8/research/financial-concepts/CORE_R49_CROSS_EVIDENCE_ROLE_SCOPE_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "correct",
+      "repo": "LiMeiHua-Money-Infrastructure-Research",
+      "pin": "1bc49b091d91d234319670cb70585c115dc413c8",
+      "role": "neutral_review",
+      "local_scope": true,
+      "peer_hold": false,
+      "expect": "comparative_only"
+    },
+    {
+      "id": "wrong_role",
+      "repo": "LiMeiHua-Money-Infrastructure-Research",
+      "pin": "1bc49b091d91d234319670cb70585c115dc413c8",
+      "role": "settlement",
+      "local_scope": true,
+      "peer_hold": false,
+      "expect": "hold"
+    },
+    {
+      "id": "wrong_pin",
+      "repo": "LiMeiHua-Money-Infrastructure-Research",
+      "pin": "placeholder",
+      "role": "neutral_review",
+      "local_scope": true,
+      "peer_hold": false,
+      "expect": "hold"
+    },
+    {
+      "id": "wrong_repo",
+      "repo": "AI-Social-Universe",
+      "pin": "1bc49b091d91d234319670cb70585c115dc413c8",
+      "role": "neutral_review",
+      "local_scope": true,
+      "peer_hold": false,
+      "expect": "hold"
+    },
+    {
+      "id": "peer_hold",
+      "repo": "LiMeiHua-Money-Infrastructure-Research",
+      "pin": "1bc49b091d91d234319670cb70585c115dc413c8",
+      "role": "neutral_review",
+      "local_scope": true,
+      "peer_hold": true,
+      "expect": "hold"
+    },
+    {
+      "id": "unknown_context",
+      "repo": "LiMeiHua-Money-Infrastructure-Research",
+      "pin": "1bc49b091d91d234319670cb70585c115dc413c8",
+      "role": "neutral_review",
+      "local_scope": null,
+      "peer_hold": false,
+      "expect": "hold"
+    }
+  ]
+}

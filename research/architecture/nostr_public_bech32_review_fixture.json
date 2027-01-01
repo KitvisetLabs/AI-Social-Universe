@@ -1,0 +1,57 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/19.md",
+  "status": "verification_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "upstream_npub",
+      "input": "npub10elfcs4fr0l0r8af98jlmgdh9c8tcxjvz9qkw038js35mp4dma8qzvjptg",
+      "expect": [
+        "npub",
+        "7e7e9c42a91bfef19fa929e5fda1b72e0ebc1a4c1141673e2794234d86addf4e",
+        []
+      ]
+    },
+    {
+      "id": "upstream_profile",
+      "input": "nprofile1qqsrhuxx8l9ex335q7he0f09aej04zpazpl0ne2cgukyawd24mayt8gpp4mhxue69uhhytnc9e3k7mgpz4mhxue69uhkg6nzv9ejuumpv34kytnrdaksjlyr9p",
+      "expect": [
+        "nprofile",
+        "3bf0c63fcb93463407af97a5e5ee64fa883d107ef9e558472c4eb9aaaefa459d",
+        [
+          "wss://r.x.com",
+          "wss://djbas.sadkb.com"
+        ]
+      ]
+    },
+    {
+      "id": "uppercase",
+      "input": "NPUB10ELFCS4FR0L0R8AF98JLMGDH9C8TCXJVZ9QKW038JS35MP4DMA8QZVJPTG",
+      "expect": [
+        "npub",
+        "7e7e9c42a91bfef19fa929e5fda1b72e0ebc1a4c1141673e2794234d86addf4e",
+        []
+      ]
+    },
+    {
+      "id": "mixed",
+      "input": "Npub10elfcs4fr0l0r8af98jlmgdh9c8tcxjvz9qkw038js35mp4dma8qzvjptg",
+      "expect": null
+    },
+    {
+      "id": "changed_checksum",
+      "input": "npub10elfcs4fr0l0r8af98jlmgdh9c8tcxjvz9qkw038js35mp4dma8qzvjptq",
+      "expect": null
+    },
+    {
+      "id": "secret_prefix_placeholder",
+      "input": "nsec1invalid",
+      "expect": null
+    },
+    {
+      "id": "truncated",
+      "input": "nprofile1qqsrhuxx8l9ex335q7he0f09aej04zpazpl0ne2cgukyawd24mayt8gpp4mhxue69uhhytnc9e3k7mgpz4mhxue69uhkg6nzv9ejuumpv34kytnrdaksjlyr",
+      "expect": null
+    }
+  ]
+}

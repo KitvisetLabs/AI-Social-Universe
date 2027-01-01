@@ -1,0 +1,101 @@
+{
+  "schema": "toy-only",
+  "cases": [
+    {
+      "id": "valid",
+      "prior": 1,
+      "current": 2,
+      "claimed_prior": 1,
+      "observer": 1,
+      "independent_anchor": 1,
+      "expect": {
+        "local_chain": true,
+        "observer_pin": true,
+        "prior_pin": true,
+        "next_revision": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-predecessor",
+      "prior": 1,
+      "current": 2,
+      "claimed_prior": 0,
+      "observer": 1,
+      "independent_anchor": 1,
+      "expect": {
+        "local_chain": false,
+        "observer_pin": true,
+        "prior_pin": true,
+        "next_revision": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "self-consistent-rollback",
+      "prior": 0,
+      "current": 1,
+      "claimed_prior": 0,
+      "observer": 1,
+      "independent_anchor": 1,
+      "expect": {
+        "local_chain": true,
+        "observer_pin": true,
+        "prior_pin": false,
+        "next_revision": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "observer-rollback",
+      "prior": 0,
+      "current": 1,
+      "claimed_prior": 0,
+      "observer": 0,
+      "independent_anchor": 1,
+      "expect": {
+        "local_chain": true,
+        "observer_pin": false,
+        "prior_pin": true,
+        "next_revision": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-stale-anchor",
+      "prior": 0,
+      "current": 1,
+      "claimed_prior": 0,
+      "observer": 0,
+      "independent_anchor": 0,
+      "expect": {
+        "local_chain": true,
+        "observer_pin": true,
+        "prior_pin": true,
+        "next_revision": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "skip-revision",
+      "prior": 1,
+      "current": 3,
+      "claimed_prior": 1,
+      "observer": 1,
+      "independent_anchor": 1,
+      "expect": {
+        "local_chain": true,
+        "observer_pin": true,
+        "prior_pin": true,
+        "next_revision": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

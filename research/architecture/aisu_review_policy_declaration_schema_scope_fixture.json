@@ -1,0 +1,137 @@
+{
+  "scope": "Synthetic independently specified policy name/value schema",
+  "expected": [
+    [
+      "keys",
+      "exact"
+    ],
+    [
+      "values",
+      "NFC"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "pairs": [
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "values",
+          "NFC"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "pairs": [
+        [
+          "keys",
+          "NFKC"
+        ],
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "values",
+          "NFC"
+        ]
+      ]
+    },
+    {
+      "id": "same-duplicate",
+      "pairs": [
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "values",
+          "NFC"
+        ]
+      ]
+    },
+    {
+      "id": "key-alias",
+      "pairs": [
+        [
+          "ｋｅｙｓ",
+          "exact"
+        ],
+        [
+          "values",
+          "NFC"
+        ]
+      ]
+    },
+    {
+      "id": "value-alias",
+      "pairs": [
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "values",
+          "ＮＦＣ"
+        ]
+      ]
+    },
+    {
+      "id": "wrong-type",
+      "pairs": [
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "values",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "unknown-policy",
+      "pairs": [
+        [
+          "keys",
+          "exact"
+        ],
+        [
+          "values",
+          "NFC-plus"
+        ]
+      ]
+    },
+    {
+      "id": "reorder",
+      "pairs": [
+        [
+          "values",
+          "NFC"
+        ],
+        [
+          "keys",
+          "exact"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "last_wins_match": 4,
+    "nfkc_last_wins_match": 6,
+    "unique_exact_keys": 5,
+    "strict_declared_map": 2,
+    "strict_raw_order": 1
+  },
+  "actual_authority": null,
+  "actual_identity": null,
+  "actual_deployment": null
+}

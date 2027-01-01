@@ -1,0 +1,59 @@
+{
+  "scope": "Synthetic annotation schema; empty array explicitly present",
+  "expected": {
+    "annotations": []
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "fields": {
+        "annotations": []
+      }
+    },
+    {
+      "id": "missing",
+      "fields": {}
+    },
+    {
+      "id": "null",
+      "fields": {
+        "annotations": null
+      }
+    },
+    {
+      "id": "empty-string",
+      "fields": {
+        "annotations": ""
+      }
+    },
+    {
+      "id": "empty-object",
+      "fields": {
+        "annotations": {}
+      }
+    },
+    {
+      "id": "false",
+      "fields": {
+        "annotations": false
+      }
+    },
+    {
+      "id": "null-member",
+      "fields": {
+        "annotations": [
+          null
+        ]
+      }
+    }
+  ],
+  "expected_counts": {
+    "falsy_default": 6,
+    "present": 6,
+    "array_type": 2,
+    "explicit_empty_array": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

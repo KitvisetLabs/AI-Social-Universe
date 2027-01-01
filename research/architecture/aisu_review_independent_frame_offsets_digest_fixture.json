@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic independently pinned header/body offsets and segment digests, no actual authority",
+  "prior_path": "research/architecture/aisu_review_independent_header_body_frame_lengths_fixture.json",
+  "prior_blob": "78638542126f5bda7c7160f27f050a0aacf839de",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "cases": [
+    "canonical",
+    "overlap",
+    "gap",
+    "swapped-labels",
+    "offset-bool",
+    "offset-float",
+    "wrong-header-digest",
+    "wrong-body-digest",
+    "body-same-length-change",
+    "swapped-bytes"
+  ],
+  "expected": {
+    "cases": 10,
+    "range_exact": 5,
+    "digest_claim_exact": 8,
+    "raw_segments_exact": 8,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "AISU-R25",
+  "status": "actual_public_model_license_declarations_only",
+  "sources": [
+    {
+      "creator": "Qwen Team",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-llm/",
+      "version": "2024-09-19 Qwen2.5-LLM release model card",
+      "rights": "publisher rights retained, isolated reported license labels and model identifiers only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "creator": "Open Source Initiative",
+      "url": "https://opensource.org/ai/open-source-ai-definition",
+      "version": "Open Source AI Definition 1.0",
+      "rights": "public definition reference; no copied text, certification or legal advice",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified; reference and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Conditional categories and evidence gaps, not technical proof"
+  },
+  "module_ids": [
+    "M07",
+    "M08",
+    "M09",
+    "M14",
+    "M15",
+    "M16",
+    "M17"
+  ],
+  "records": [
+    {
+      "id": "Qwen2.5-0.5B",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B",
+      "declared": "apache-2.0",
+      "publisher": "apache-2.0",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B/blob/main/LICENSE",
+      "license_page_accessed": true
+    },
+    {
+      "id": "Qwen2.5-3B",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B",
+      "declared": "qwen-research",
+      "publisher": "qwen-research",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-3B/blob/main/LICENSE",
+      "license_page_accessed": false
+    },
+    {
+      "id": "Qwen2.5-72B",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-72B",
+      "declared": "qwen",
+      "publisher": "qwen",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-72B/blob/main/LICENSE",
+      "license_page_accessed": true
+    }
+  ],
+  "card_metadata_accessed": "2026-12-29; current main card, immutable artifact revision not acquired",
+  "actual": {
+    "weights_downloaded": null,
+    "artifact_hash": null,
+    "training_data_information_review": null,
+    "training_code_review": null,
+    "privacy_review": null,
+    "legal_review": null,
+    "license_rights_determination": null,
+    "marketplace_approval": null,
+    "benchmark": null
+  },
+  "limits": "Model cards/developer labels and license-page access only, not full agreement review, artifact-version license check, OSI conformance, training rights, inference safety or redistribution. No weights/code/data obtained; no actual model run. Source author may use open-source terminology; R25 preserves distinction from OSAID evidence. Do not apply family-level inheritance.",
+  "next": "M16 per immutable artifact revision, full exact license terms and intended use reviewed by qualified personnel, independent training-data info/code/parameters/provenance checks and actual reproducibility/compute/security benchmark where appropriate, no training/export without rights."
+}

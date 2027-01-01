@@ -1,0 +1,35 @@
+{
+  "scope": "Synthetic raw source alias declaration; explicit allowed aliases independently pinned, source kind remains exact",
+  "prior_path": "research/architecture/aisu_review_typed_witness_source_kind_revision_fixture.json",
+  "prior_blob": "f7caadddb450edd2d2f1bfed0d5da464b1be6fd3",
+  "expected_context": {
+    "source_kind": "fixture",
+    "source_id": "review-fixture",
+    "policy_version": 1
+  },
+  "allowed_aliases": {
+    "review-fixture": "review-fixture",
+    "review-fixture-v1": "review-fixture"
+  },
+  "cases": [
+    "canonical",
+    "declared-alias",
+    "case-alias",
+    "unlisted",
+    "kind-alias",
+    "policy-bool",
+    "policy-missing",
+    "raw-mutated",
+    "blob-alias",
+    "extra-key"
+  ],
+  "expected": {
+    "cases": 10,
+    "alias_allowed": 8,
+    "typed_scope": 5,
+    "strict": 2,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

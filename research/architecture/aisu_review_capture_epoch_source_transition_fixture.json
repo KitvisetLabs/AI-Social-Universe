@@ -1,0 +1,146 @@
+{
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "prior": "R206 f7d6a6f9df1e5629603961db0f62a59d50dac8bb",
+  "cases": [
+    {
+      "id": "exact",
+      "source": "B",
+      "epoch": 3,
+      "tick": 0,
+      "local_expected": {
+        "source": "B",
+        "epoch": 3,
+        "tick": 0
+      },
+      "independent_expected": {
+        "prior": {
+          "source": "A",
+          "epoch": 2,
+          "tick": 9
+        },
+        "next": {
+          "source": "B",
+          "epoch": 3,
+          "tick": 0
+        }
+      },
+      "expect": {
+        "local_match": true,
+        "transition_match": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "unregistered_source",
+      "source": "C",
+      "epoch": 3,
+      "tick": 0,
+      "local_expected": {
+        "source": "C",
+        "epoch": 3,
+        "tick": 0
+      },
+      "independent_expected": {
+        "prior": {
+          "source": "A",
+          "epoch": 2,
+          "tick": 9
+        },
+        "next": {
+          "source": "B",
+          "epoch": 3,
+          "tick": 0
+        }
+      },
+      "expect": {
+        "local_match": true,
+        "transition_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "old_source_same_epoch",
+      "source": "A",
+      "epoch": 3,
+      "tick": 0,
+      "local_expected": {
+        "source": "A",
+        "epoch": 3,
+        "tick": 0
+      },
+      "independent_expected": {
+        "prior": {
+          "source": "A",
+          "epoch": 2,
+          "tick": 9
+        },
+        "next": {
+          "source": "B",
+          "epoch": 3,
+          "tick": 0
+        }
+      },
+      "expect": {
+        "local_match": true,
+        "transition_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "stale_epoch",
+      "source": "B",
+      "epoch": 2,
+      "tick": 0,
+      "local_expected": {
+        "source": "B",
+        "epoch": 2,
+        "tick": 0
+      },
+      "independent_expected": {
+        "prior": {
+          "source": "A",
+          "epoch": 2,
+          "tick": 9
+        },
+        "next": {
+          "source": "B",
+          "epoch": 3,
+          "tick": 0
+        }
+      },
+      "expect": {
+        "local_match": true,
+        "transition_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "co_selected_stale",
+      "source": "A",
+      "epoch": 2,
+      "tick": 9,
+      "local_expected": {
+        "source": "A",
+        "epoch": 2,
+        "tick": 9
+      },
+      "independent_expected": {
+        "prior": {
+          "source": "A",
+          "epoch": 2,
+          "tick": 9
+        },
+        "next": {
+          "source": "B",
+          "epoch": 3,
+          "tick": 0
+        }
+      },
+      "expect": {
+        "local_match": true,
+        "transition_match": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

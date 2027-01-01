@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R250",
+  "scope": "synthetic documentary nonnumeric label normalization",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "Café",
+      "witness": "Café"
+    },
+    {
+      "id": "co_decomposed",
+      "candidate": "Café",
+      "witness": "Café"
+    },
+    {
+      "id": "co_fullwidth",
+      "candidate": "Ｃafé",
+      "witness": "Ｃafé"
+    },
+    {
+      "id": "co_lowercase",
+      "candidate": "café",
+      "witness": "café"
+    },
+    {
+      "id": "witness_decomposed",
+      "candidate": "Café",
+      "witness": "Café"
+    },
+    {
+      "id": "co_nbsp",
+      "candidate": "Café ",
+      "witness": "Café "
+    }
+  ],
+  "actual_authority": null
+}

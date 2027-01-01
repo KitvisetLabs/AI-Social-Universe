@@ -1,0 +1,83 @@
+{
+  "actual_origin": null,
+  "cases": [
+    {
+      "id": "aligned",
+      "change": "none",
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "alias after",
+      "change": "alias",
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "peer replaced",
+      "change": "replace",
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "source unknown",
+      "change": "none",
+      "independent": null,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "final revoked",
+      "change": "none",
+      "independent": true,
+      "permit": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "final unknown",
+      "change": "none",
+      "independent": true,
+      "permit": null,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

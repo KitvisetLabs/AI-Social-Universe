@@ -1,0 +1,114 @@
+{
+  "scope": "Synthetic documentary field-key comparison only",
+  "policy": {
+    "expected_keys": [
+      "label",
+      "note"
+    ],
+    "key_normalization": "none",
+    "value_normalization": "none",
+    "duplicates": "hold"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "pairs": [
+        [
+          "label",
+          "A"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "compat-alias",
+      "pairs": [
+        [
+          "ｌａｂｅｌ",
+          "A"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "compat-collision",
+      "pairs": [
+        [
+          "label",
+          "A"
+        ],
+        [
+          "ｌａｂｅｌ",
+          "X"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "compat-collision-reversed",
+      "pairs": [
+        [
+          "ｌａｂｅｌ",
+          "X"
+        ],
+        [
+          "label",
+          "A"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "raw-duplicate",
+      "pairs": [
+        [
+          "label",
+          "A"
+        ],
+        [
+          "label",
+          "X"
+        ],
+        [
+          "note",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "canonical-accent-collision",
+      "pairs": [
+        [
+          "Café",
+          "A"
+        ],
+        [
+          "Café",
+          "X"
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "raw_collision": 1,
+    "nfc_collision": 2,
+    "nfkc_collision": 4,
+    "nfkc_set_match": 5,
+    "strict_gate": 1
+  },
+  "actual_identity": null,
+  "actual_permission": null,
+  "actual_deployment": null
+}

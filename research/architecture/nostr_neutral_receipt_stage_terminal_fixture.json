@@ -1,0 +1,38 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "unchanged",
+      "rewrite": null,
+      "expect": {
+        "initial": true,
+        "terminal": true,
+        "published": true,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "changed",
+      "rewrite": "other",
+      "expect": {
+        "initial": true,
+        "terminal": false,
+        "published": false,
+        "origin_verified": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_bytes_rewritten",
+      "rewrite": "expected",
+      "expect": {
+        "initial": true,
+        "terminal": true,
+        "published": true,
+        "origin_verified": false,
+        "authority": false
+      }
+    }
+  ]
+}

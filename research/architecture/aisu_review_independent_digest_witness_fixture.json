@@ -1,0 +1,47 @@
+{
+  "scope": "Synthetic documentary bytes and independent Git blob pin; no authority",
+  "source_path": "research/architecture/aisu_review_projection_witness_preservation_fixture.json",
+  "source_commit": "c2fe3bf8d522f354075d416fc24fd1d30aa837e0",
+  "expected_git_blob": "18a92e16a02433e3a15cab1b41c2de27d7e173f8",
+  "cases": [
+    {
+      "id": "baseline",
+      "transform": "none",
+      "claim": "self"
+    },
+    {
+      "id": "newline",
+      "transform": "append",
+      "claim": "self"
+    },
+    {
+      "id": "minify",
+      "transform": "minify",
+      "claim": "self"
+    },
+    {
+      "id": "reorder",
+      "transform": "reverse_cases",
+      "claim": "self"
+    },
+    {
+      "id": "change",
+      "transform": "change_scope",
+      "claim": "self"
+    },
+    {
+      "id": "stale-claim",
+      "transform": "append",
+      "claim": "independent"
+    }
+  ],
+  "expected": {
+    "self_claim_match": 5,
+    "declared_pin_match": 2,
+    "actual_pin_match": 1,
+    "combined_gate": 1
+  },
+  "real_authority": null,
+  "actual_permission": null,
+  "actual_deployment": null
+}

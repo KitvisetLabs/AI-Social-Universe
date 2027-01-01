@@ -1,0 +1,85 @@
+{
+  "round": "AISU-R239",
+  "scope": "synthetic documentary endpoint flag types",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "n": 1,
+        "include_lower": true,
+        "include_upper": false
+      },
+      "witness": {
+        "n": 1,
+        "include_lower": true,
+        "include_upper": false
+      }
+    },
+    {
+      "id": "co_numeric",
+      "candidate": {
+        "n": 1,
+        "include_lower": 1,
+        "include_upper": 0
+      },
+      "witness": {
+        "n": 1,
+        "include_lower": 1,
+        "include_upper": 0
+      }
+    },
+    {
+      "id": "co_string",
+      "candidate": {
+        "n": 1,
+        "include_lower": "true",
+        "include_upper": "false"
+      },
+      "witness": {
+        "n": 1,
+        "include_lower": "true",
+        "include_upper": "false"
+      }
+    },
+    {
+      "id": "co_null",
+      "candidate": {
+        "n": 1,
+        "include_lower": true,
+        "include_upper": null
+      },
+      "witness": {
+        "n": 1,
+        "include_lower": true,
+        "include_upper": null
+      }
+    },
+    {
+      "id": "witness_numeric",
+      "candidate": {
+        "n": 1,
+        "include_lower": true,
+        "include_upper": false
+      },
+      "witness": {
+        "n": 1,
+        "include_lower": 1,
+        "include_upper": 0
+      }
+    },
+    {
+      "id": "co_mixed",
+      "candidate": {
+        "n": 1,
+        "include_lower": 1,
+        "include_upper": false
+      },
+      "witness": {
+        "n": 1,
+        "include_lower": 1,
+        "include_upper": false
+      }
+    }
+  ],
+  "actual_authority": null
+}

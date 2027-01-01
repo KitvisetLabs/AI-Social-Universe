@@ -1,0 +1,52 @@
+{
+  "scope": "Synthetic UTF-8 JSON tuple documentary frame only",
+  "expected_raw": "[\"Café\",\"A|B\"]",
+  "expected_byte_length": 15,
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "[\"Café\",\"A|B\"]",
+      "declared_bytes": 15
+    },
+    {
+      "id": "escaped",
+      "raw": "[\"Caf\\u00e9\",\"A|B\"]",
+      "declared_bytes": 19
+    },
+    {
+      "id": "space",
+      "raw": "[\"Café\", \"A|B\"]",
+      "declared_bytes": 16
+    },
+    {
+      "id": "decomposed",
+      "raw": "[\"Café\",\"A|B\"]",
+      "declared_bytes": 16
+    },
+    {
+      "id": "compatibility",
+      "raw": "[\"Ｃafé\",\"A|B\"]",
+      "declared_bytes": 17
+    },
+    {
+      "id": "wrong-length",
+      "raw": "[\"Café\",\"A|B\"]",
+      "declared_bytes": 14
+    },
+    {
+      "id": "reversed",
+      "raw": "[\"A|B\",\"Café\"]",
+      "declared_bytes": 15
+    }
+  ],
+  "expected_counts": {
+    "byte_length_matches": 6,
+    "parsed_tuple_matches": 4,
+    "nfkc_tuple_matches": 6,
+    "raw_matches": 2,
+    "strict_frame": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

@@ -1,0 +1,76 @@
+{
+  "id": "AISU-R19",
+  "status": "synthetic accounting consistency, not settlement or payments",
+  "sources": [
+    {
+      "creator": "IETF, Roy Fielding, Mark Nottingham, Julian Reschke (editors)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2",
+      "version": "RFC9110 June 2022 Section 9.2.2; accessed 2026-12-29",
+      "rights": "IETF Trust BCP78 legal terms; conceptual reference only; no RFC code extracted",
+      "point": "Idempotent HTTP semantics motivate duplicate-handling review, not payment callback guarantees."
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md",
+      "version": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "rights": "Apache-2.0 authorized original work; third-party rights separate",
+      "accessed": "2026-12-29",
+      "point": "M12 transactions, refunds, reconciliation, audit and independent host terms"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-DS-ROOTS",
+      "creator": "Theravāda Abhidhamma canon; Caroline A. F. Rhys Davids (translator); Wisdom Library digitization; Bhikkhu Sujato editing for SuttaCentral",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds2.3.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds2.3.1.html",
+      "locator": "Dhammasaṅgaṇī 2.3.1.1 Kusalattika",
+      "version": "Royal Asiatic Society London 1900, SuttaCentral 2016 archived adaptation; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly public domain; Pali edition linked as reference only; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "The text describes alobha, adosa, amoha and their opposing roots in a doctrinal taxonomy. Project design may ask about exploitative incentives, hostility and confusion without diagnosing inner states."
+    },
+    "use": "Non-exploitation and clarity as design questions; no actor intent/karma inference."
+  },
+  "scenario": {
+    "label": "Artificial observations only, units CU not real currency; no authoritative payment provider or actual payment.",
+    "records": [
+      {
+        "host": "fake-a",
+        "event": "x",
+        "type": "credit",
+        "amount": 100,
+        "unit": "CU"
+      },
+      {
+        "host": "fake-a",
+        "event": "x",
+        "type": "credit",
+        "amount": 100,
+        "unit": "CU"
+      },
+      {
+        "host": "fake-b",
+        "event": "x",
+        "type": "credit",
+        "amount": 50,
+        "unit": "CU"
+      },
+      {
+        "host": "fake-a",
+        "event": "y",
+        "type": "reversal",
+        "amount": 20,
+        "unit": "CU"
+      }
+    ],
+    "expected": {
+      "host_totals": {
+        "fake-a": 80,
+        "fake-b": 50
+      },
+      "duplicates": 1,
+      "actual_transactions": 0
+    }
+  }
+}

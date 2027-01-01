@@ -1,0 +1,47 @@
+{
+  "scope": "Synthetic documentary JSON envelope only",
+  "expected_raw": "{\"tuple\":[\"A\",\"B\"]}",
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "{\"tuple\":[\"A\",\"B\"]}"
+    },
+    {
+      "id": "trailing-space",
+      "raw": "{\"tuple\":[\"A\",\"B\"]} "
+    },
+    {
+      "id": "trailing-object",
+      "raw": "{\"tuple\":[\"A\",\"B\"]}{}"
+    },
+    {
+      "id": "duplicate-name",
+      "raw": "{\"tuple\":[\"X\",\"Y\"],\"tuple\":[\"A\",\"B\"]}"
+    },
+    {
+      "id": "extra-name",
+      "raw": "{\"tuple\":[\"A\",\"B\"],\"other\":0}"
+    },
+    {
+      "id": "leading-space",
+      "raw": " {\"tuple\":[\"A\",\"B\"]}"
+    },
+    {
+      "id": "reversed-tuple",
+      "raw": "{\"tuple\":[\"B\",\"A\"]}"
+    },
+    {
+      "id": "duplicate-identical",
+      "raw": "{\"tuple\":[\"A\",\"B\"],\"tuple\":[\"A\",\"B\"]}"
+    }
+  ],
+  "expected_counts": {
+    "prefix_match": 6,
+    "full_default_match": 5,
+    "unique_full_parse": 5,
+    "exact_raw": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

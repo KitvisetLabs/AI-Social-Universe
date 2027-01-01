@@ -1,0 +1,144 @@
+{
+  "round": "AISU-R221",
+  "scope": "synthetic documentary comparison; no actual permissions",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "candidate": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ]
+    },
+    {
+      "id": "collision",
+      "candidate": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-a"
+        ]
+      ]
+    },
+    {
+      "id": "wrong_mapping",
+      "candidate": [
+        [
+          "old-a",
+          "new-b"
+        ],
+        [
+          "old-b",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-b"
+        ],
+        [
+          "old-b",
+          "new-a"
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "candidate": [
+        [
+          "old-b",
+          "new-b"
+        ],
+        [
+          "old-a",
+          "new-a"
+        ]
+      ],
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ]
+    },
+    {
+      "id": "missing",
+      "candidate": null,
+      "witness": [
+        [
+          "old-a",
+          "new-a"
+        ],
+        [
+          "old-b",
+          "new-b"
+        ]
+      ]
+    }
+  ],
+  "actual_authority": null
+}

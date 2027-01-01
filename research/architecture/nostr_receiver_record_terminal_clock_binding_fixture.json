@@ -1,0 +1,133 @@
+{
+  "actual_clock": null,
+  "cases": [
+    {
+      "id": "good",
+      "caller": 14,
+      "initial_tick": 14,
+      "terminal_tick": 14,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "late",
+      "caller": 14,
+      "initial_tick": 14,
+      "terminal_tick": 18,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "old",
+      "caller": 14,
+      "initial_tick": 13,
+      "terminal_tick": 14,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "bool",
+      "caller": 14,
+      "initial_tick": true,
+      "terminal_tick": 14,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "caller": 14,
+      "initial_tick": 14,
+      "terminal_tick": null,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "receiver_change",
+      "caller": 14,
+      "initial_tick": 14,
+      "terminal_tick": 14,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r1\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "caller_stale",
+      "caller": 13,
+      "initial_tick": 14,
+      "terminal_tick": 14,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "caller": 14,
+      "initial_tick": 14,
+      "terminal_tick": 14,
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "prior": "aeef78bb67a69005cabab55cf5d220ef4b044ed1",
+  "cases": [
+    {
+      "id": "current",
+      "revision": 3,
+      "source": "B",
+      "receipt_id": "r3",
+      "expect": {
+        "local_match": true,
+        "review_match": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "stale_revision",
+      "revision": 2,
+      "source": "B",
+      "receipt_id": "r3",
+      "expect": {
+        "local_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "revoked_source",
+      "revision": 3,
+      "source": "A",
+      "receipt_id": "r3",
+      "expect": {
+        "local_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "reused_receipt",
+      "revision": 3,
+      "source": "B",
+      "receipt_id": "r2",
+      "expect": {
+        "local_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "wrong_receipt",
+      "revision": 3,
+      "source": "B",
+      "receipt_id": "r4",
+      "expect": {
+        "local_match": true,
+        "review_match": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

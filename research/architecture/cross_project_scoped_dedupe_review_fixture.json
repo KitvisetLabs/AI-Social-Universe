@@ -1,0 +1,97 @@
+{
+  "source": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/f692ed45e8741878e643f6a273195ccc906e5a64/research/financial-concepts/CORE_R51_WALLET_RECEIPT_FIXTURE_GRAMMAR_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "same_claim_twice",
+      "records": [
+        [
+          "fixture-A",
+          "review",
+          "fixture-x",
+          10
+        ],
+        [
+          "fixture-A",
+          "review",
+          "fixture-x",
+          10
+        ]
+      ],
+      "expect": "hold_duplicate"
+    },
+    {
+      "id": "same_id_other_context",
+      "records": [
+        [
+          "fixture-A",
+          "review",
+          "fixture-x",
+          10
+        ],
+        [
+          "fixture-B",
+          "review",
+          "fixture-x",
+          10
+        ]
+      ],
+      "expect": "two_scope_markers"
+    },
+    {
+      "id": "same_context_changed_time",
+      "records": [
+        [
+          "fixture-A",
+          "review",
+          "fixture-x",
+          10
+        ],
+        [
+          "fixture-A",
+          "review",
+          "fixture-x",
+          11
+        ]
+      ],
+      "expect": "hold_conflict"
+    },
+    {
+      "id": "wrong_role",
+      "records": [
+        [
+          "fixture-A",
+          "settlement",
+          "fixture-x",
+          10
+        ]
+      ],
+      "expect": "hold_invalid"
+    },
+    {
+      "id": "raw_identifier",
+      "records": [
+        [
+          "fixture-A",
+          "review",
+          "real-looking",
+          10
+        ]
+      ],
+      "expect": "hold_invalid"
+    },
+    {
+      "id": "time_missing",
+      "records": [
+        [
+          "fixture-A",
+          "review",
+          "fixture-x",
+          null
+        ]
+      ],
+      "expect": "hold_invalid"
+    }
+  ]
+}

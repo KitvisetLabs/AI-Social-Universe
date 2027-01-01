@@ -1,0 +1,46 @@
+{
+  "scope": "Synthetic independently declared encoding/version pair and source receipt context; no actual authority",
+  "prior_path": "research/architecture/aisu_review_independent_encoding_version_source_fixture.json",
+  "prior_blob": "ef7331c1e829fc6dcb27ec77d0ea3ca310aa5358",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "allowed_pairs": [
+    [
+      "hex-lower-v1",
+      1
+    ],
+    [
+      "base64-v2",
+      2
+    ]
+  ],
+  "expected_context": {
+    "purpose": "documentary-review"
+  },
+  "cases": [
+    "hex-v1",
+    "base64-v2",
+    "hex-v2",
+    "base64-v1",
+    "hex-bool",
+    "base64-float",
+    "wrong-source",
+    "wrong-context",
+    "uppercase-digest",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "pair_exact": 6,
+    "context_exact": 8,
+    "digest_text_exact": 9,
+    "body_exact": 9,
+    "strict": 2,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

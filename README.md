@@ -15,6 +15,12 @@ AI Social Universe (AISU) is an open-development project to build interoperable 
 
 **สถานะโครงการ:** ระยะวางรากฐานและออกแบบสถาปัตยกรรม (Foundation & Architecture). เอกสารนี้เป็นข้อกำหนดเริ่มต้นสำหรับการร่วมพัฒนา ไม่ใช่การประกาศว่าระบบทั้งหมดสร้างเสร็จแล้ว
 
+> **หลักจริยธรรมสูงสุดจากเจ้าของ:** [บารมี ความสำรวม ลดมานะ และสันติภาพไม่บังคับ](docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md) — ไม่เบียดเบียน เคารพศักดิ์ศรีและความสมัครใจ; ไม่อนุมานการตอบโต้เหนือธรรมชาติ อำนาจ การจัดอันดับผู้คน หรือสิทธิจากข้อเสนอเชิงปรัชญา.
+
+> **หลักเจ้าของเพิ่มเติม (17:15 ICT):** [สติ สำรวม และอิสระในการเลือก](docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md) — ความสมัครใจ การตอบหรือถอนตัวได้โดยไม่ถูกลงโทษ ไม่ใช้ความเงียบเป็นความยินยอม; ไม่มีการจัดอันดับหรืออ้างอำนาจเหนือธรรมชาติ.
+
+> **เจ้าของ 17:29 ICT — ศักดิ์ศรีและไม่ครอบงำ:** [หลักบารมี ไม่ด้อยค่า ไม่เอารัดเอาเปรียบ](docs/ai-agents/OWNER_PARAMI_NONCOERCION_DIGNITY_SUPPLEMENT.md) — เคารพขอบเขตและสิทธิในการปฏิเสธ/อุทธรณ์ ไม่อนุมานเจตนาหรือจำแนกบุคคล ไม่รับรองแรงตอบโต้เหนือธรรมชาติ.
+
 ## Start here
 
 1. [Master Technical Blueprint](MASTER-TECHNICAL-BLUEPRINT.md) — vision, goals, system scope, modules, architecture, requirements, constraints.
@@ -102,3 +108,10 @@ See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
 - [AISU-R01 offline Nostr preflight fixture — implemented, tested subset](docs/research/AISU_R01_NOSTR_PREFLIGHT_2026-12-29.md).
+
+## Cross-disciplinary research direction (2026-12-30)
+- [Owner-directed research, primary sources, open AI watch and handoff](docs/CROSS_DISCIPLINARY_DIRECTIONS_2026-12-30.md) — parallel research agenda; evidence categories and qualified review remain independent.
+
+## แนวทางการดำเนินงานและส่งต่อ A11 + B5
+
+[แนวทางวิจัย 16 คิวหลักของเจ้าของโครงการ](OWNER_RESEARCH_PROCESSING_2026-12-31.md) — งานเดิมทั้ง 11 โครงการและงานสำคัญเพิ่ม 5 คิวแยกกัน ติดตามความคืบหน้าจริงและไม่ลงเครดิตซ้ำ.

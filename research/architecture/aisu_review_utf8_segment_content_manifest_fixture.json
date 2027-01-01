@@ -1,0 +1,183 @@
+{
+  "scope": "Synthetic documentary exact label/UTF8 segment identity",
+  "prior_path": "research/architecture/aisu_review_utf8_segment_boundary_lengths_fixture.json",
+  "prior_blob": "fa2d523789397b15c567635cf8e2225a0c5e9316",
+  "expected_manifest": [
+    [
+      "prefix",
+      0,
+      3
+    ],
+    [
+      "annotation",
+      3,
+      8
+    ],
+    [
+      "separator",
+      8,
+      9
+    ],
+    [
+      "suffix",
+      9,
+      11
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "manifest": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "swapped-labels",
+      "manifest": [
+        [
+          "suffix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "prefix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "reordered",
+      "manifest": [
+        [
+          "suffix",
+          9,
+          11
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "annotation",
+          3,
+          8
+        ],
+        [
+          "prefix",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "duplicate-label",
+      "manifest": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "prefix",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "case-alias",
+      "manifest": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "Annotation",
+          3,
+          8
+        ],
+        [
+          "separator",
+          8,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "merged",
+      "manifest": [
+        [
+          "prefix",
+          0,
+          3
+        ],
+        [
+          "annotation",
+          3,
+          9
+        ],
+        [
+          "suffix",
+          9,
+          11
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "content_multiset": 5,
+    "ordered_content": 4,
+    "label_set": 3,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

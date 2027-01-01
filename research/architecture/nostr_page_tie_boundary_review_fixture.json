@@ -1,0 +1,119 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/67.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "strict_decrement",
+      "events": [
+        [
+          "a",
+          10
+        ],
+        [
+          "b",
+          9
+        ],
+        [
+          "c",
+          9
+        ],
+        [
+          "d",
+          8
+        ]
+      ],
+      "first": [
+        "a",
+        "b"
+      ],
+      "until": 8,
+      "expect": [
+        "d"
+      ]
+    },
+    {
+      "id": "inclusive_boundary",
+      "events": [
+        [
+          "a",
+          10
+        ],
+        [
+          "b",
+          9
+        ],
+        [
+          "c",
+          9
+        ],
+        [
+          "d",
+          8
+        ]
+      ],
+      "first": [
+        "a",
+        "b"
+      ],
+      "until": 9,
+      "expect": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": "unknown_finish",
+      "events": [
+        [
+          "a",
+          10
+        ],
+        [
+          "b",
+          9
+        ]
+      ],
+      "first": [
+        "a",
+        "b"
+      ],
+      "until": 9,
+      "expect": []
+    },
+    {
+      "id": "duplicate_replayed",
+      "events": [
+        [
+          "a",
+          10
+        ],
+        [
+          "b",
+          9
+        ],
+        [
+          "c",
+          9
+        ],
+        [
+          "c",
+          9
+        ],
+        [
+          "d",
+          8
+        ]
+      ],
+      "first": [
+        "a",
+        "b"
+      ],
+      "until": 9,
+      "expect": [
+        "c",
+        "d"
+      ]
+    }
+  ]
+}

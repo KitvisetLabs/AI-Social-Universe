@@ -1,0 +1,86 @@
+{
+  "scope": "Synthetic exact documentary policy field presence",
+  "prior_path": "research/architecture/aisu_review_utf8_policy_context_witness_fixture.json",
+  "prior_blob": "0d9c572470ffd7aafc35d405b7151ccbc92b86d5",
+  "cases": [
+    {
+      "id": "canonical",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": 1,
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "purpose": "documentary-review"
+      }
+    },
+    {
+      "id": "extra-null",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": 1,
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "purpose": "documentary-review",
+        "unknown": null
+      }
+    },
+    {
+      "id": "missing-purpose",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": 1,
+        "document": "synthetic-frame",
+        "revision": "R300"
+      }
+    },
+    {
+      "id": "null-purpose",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": 1,
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "purpose": null
+      }
+    },
+    {
+      "id": "boolean-version",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": true,
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "purpose": "documentary-review"
+      }
+    },
+    {
+      "id": "string-version",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": "1",
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "purpose": "documentary-review"
+      }
+    },
+    {
+      "id": "alias-key",
+      "declaration": {
+        "policy": "raw-exact",
+        "version": 1,
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "Purpose": "documentary-review"
+      }
+    }
+  ],
+  "expected": {
+    "projected_equal": 3,
+    "exact_keys": 4,
+    "typed_required": 2,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

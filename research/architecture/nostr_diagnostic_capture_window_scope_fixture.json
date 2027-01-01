@@ -1,0 +1,95 @@
+{
+  "actual_window": null,
+  "cases": [
+    {
+      "id": "matched",
+      "source": "w2",
+      "peer": "w2",
+      "expected": "w2",
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "stale",
+      "source": "w1",
+      "peer": "w1",
+      "expected": "w2",
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "wrong peer",
+      "source": "w2",
+      "peer": "w1",
+      "expected": "w2",
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown",
+      "source": "w2",
+      "peer": "w2",
+      "expected": null,
+      "independent": true,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "origin unknown",
+      "source": "w2",
+      "peer": "w2",
+      "expected": "w2",
+      "independent": null,
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "final denied",
+      "source": "w2",
+      "peer": "w2",
+      "expected": "w2",
+      "independent": true,
+      "permit": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

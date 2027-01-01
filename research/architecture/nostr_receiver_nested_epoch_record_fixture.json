@@ -1,0 +1,96 @@
+{
+  "actual_receiver": null,
+  "cases": [
+    {
+      "id": "valid",
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "duplicate_outer",
+      "first": "{\"receiver_epoch\":\"r1\",\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "duplicate_nested",
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"training\",\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "nested_epoch",
+      "first": "{\"receiver_epoch\":{\"value\":\"r2\"},\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "changed_epoch",
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r1\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "missing_context",
+      "first": "{\"receiver_epoch\":\"r2\"}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "first": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "last": "{\"receiver_epoch\":\"r2\",\"context\":{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}}",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

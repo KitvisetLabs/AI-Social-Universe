@@ -1,0 +1,143 @@
+{
+  "id": "AISU-R33",
+  "status": "synthetic_research_relation_metadata_review",
+  "sources": [
+    {
+      "creator": "DataCite Metadata Working Group",
+      "url": "https://schema.datacite.org/meta/kernel-4.6/",
+      "doi": "10.14454/mzv1-5b55",
+      "version": "Metadata Schema documentation v4.6, released 2024-12-05",
+      "rights": "DataCite document source terms, factual relation names only; no examples/schema copied",
+      "accessed": "2026-12-29",
+      "point": "isTranslationOf/HasTranslation pair added in v4.6"
+    },
+    {
+      "creator": "DataCite",
+      "url": "https://support.datacite.org/docs/versioning",
+      "version": "live Versioning guide",
+      "rights": "CC-BY indicated on support docs; source terms continue; no example code copied",
+      "accessed": "2026-12-29",
+      "point": "major version sequence pairs distinct from canonical resource/version pairing"
+    },
+    {
+      "creator": "DataCite",
+      "url": "https://support.datacite.org/docs/connecting-versions-with-related-identifiers",
+      "version": "live relatedIdentifier guide",
+      "rights": "CC-BY indicated; source facts paraphrased",
+      "accessed": "2026-12-29",
+      "point": "translation vs version relation and identifying identical copies separately"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; reference and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Keep relations distinct and revisit evidence; not technical proof"
+  },
+  "module_ids": [
+    "M05",
+    "M06",
+    "M07",
+    "M09",
+    "M11",
+    "M16"
+  ],
+  "actual": {
+    "doi": null,
+    "dataset": null,
+    "translation": null,
+    "source_license": null,
+    "publication": null
+  },
+  "nodes": {
+    "family": {
+      "type": "family"
+    },
+    "v1": {
+      "type": "version",
+      "version": 1,
+      "language": "th"
+    },
+    "v2": {
+      "type": "version",
+      "version": 2,
+      "language": "th"
+    },
+    "trans": {
+      "type": "translation",
+      "language": "en"
+    }
+  },
+  "cases": [
+    [
+      "v2",
+      "IsNewVersionOf",
+      "v1",
+      "marked_relation_only"
+    ],
+    [
+      "v1",
+      "IsPreviousVersionOf",
+      "v2",
+      "marked_relation_only"
+    ],
+    [
+      "family",
+      "HasVersion",
+      "v2",
+      "marked_relation_only"
+    ],
+    [
+      "v1",
+      "IsVersionOf",
+      "family",
+      "marked_relation_only"
+    ],
+    [
+      "trans",
+      "IsTranslationOf",
+      "v1",
+      "marked_relation_only"
+    ],
+    [
+      "v1",
+      "HasTranslation",
+      "trans",
+      "marked_relation_only"
+    ],
+    [
+      "v1",
+      "IsNewVersionOf",
+      "v2",
+      "hold"
+    ],
+    [
+      "trans",
+      "IsNewVersionOf",
+      "v1",
+      "hold"
+    ],
+    [
+      "family",
+      "IsTranslationOf",
+      "v2",
+      "hold"
+    ],
+    [
+      "v1",
+      "IsIdenticalTo",
+      "trans",
+      "hold"
+    ],
+    [
+      "v2",
+      "IsNewVersionOf",
+      "v2",
+      "hold"
+    ]
+  ],
+  "limits": "Original local synthetic IDs and bounded relation rules for one version family and Thai/English translation. Not DataCite schema conformance, DOI minting, actual license or data sharing. Other valid relationship uses not supported here; no canonical identifier authority.",
+  "next": "M05/M06/M07/M09/M11/M16 human reviewed version/fork/translation metadata and source rights, actual repository-version/hash binding and provenance exchange in local WP; all 17 module gates retained."
+}

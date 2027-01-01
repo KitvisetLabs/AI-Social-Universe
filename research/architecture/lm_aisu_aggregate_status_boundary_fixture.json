@@ -1,0 +1,71 @@
+{
+  "source": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R43_INTEGRATED_AGGREGATE_STATUS_2026-12-29.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "local_consistent",
+      "state": "fixture-shape-consistent",
+      "scope": "local_synthetic_snapshot",
+      "real_transfer": false,
+      "identity_verified": false,
+      "retry_authorized": false,
+      "expect": "local_shape_only"
+    },
+    {
+      "id": "local_empty",
+      "state": "empty-fixture-store",
+      "scope": "local_synthetic_snapshot",
+      "real_transfer": false,
+      "identity_verified": false,
+      "retry_authorized": false,
+      "expect": "local_empty_only"
+    },
+    {
+      "id": "incomplete",
+      "state": "incomplete",
+      "scope": "local_synthetic_snapshot",
+      "real_transfer": false,
+      "identity_verified": false,
+      "retry_authorized": false,
+      "expect": "hold"
+    },
+    {
+      "id": "identity_claim",
+      "state": "fixture-shape-consistent",
+      "scope": "local_synthetic_snapshot",
+      "real_transfer": false,
+      "identity_verified": true,
+      "retry_authorized": false,
+      "expect": "hold"
+    },
+    {
+      "id": "retry_claim",
+      "state": "fixture-shape-consistent",
+      "scope": "local_synthetic_snapshot",
+      "real_transfer": false,
+      "identity_verified": false,
+      "retry_authorized": true,
+      "expect": "hold"
+    },
+    {
+      "id": "scope_wrong",
+      "state": "fixture-shape-consistent",
+      "scope": "live",
+      "real_transfer": false,
+      "identity_verified": false,
+      "retry_authorized": false,
+      "expect": "hold"
+    },
+    {
+      "id": "accidental_raw_count",
+      "state": "fixture-shape-consistent",
+      "scope": "local_synthetic_snapshot",
+      "real_transfer": false,
+      "identity_verified": false,
+      "retry_authorized": false,
+      "rows_scanned": 3,
+      "expect": "hold"
+    }
+  ]
+}

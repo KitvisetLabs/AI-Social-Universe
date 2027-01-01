@@ -1,0 +1,71 @@
+{
+  "actual_witness": null,
+  "cases": [
+    {
+      "id": "matched",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "final": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "selector rollback",
+      "local": "a",
+      "permit_state": "b",
+      "witness": "b",
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "ordinary both rollback",
+      "local": "a",
+      "permit_state": "a",
+      "witness": "b",
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown witness",
+      "local": "b",
+      "permit_state": "b",
+      "witness": null,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "final": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "different witness",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "c",
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}

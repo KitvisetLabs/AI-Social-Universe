@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "id": "unchanged",
+      "next": 2,
+      "restore": false,
+      "witness": 2,
+      "expect": {
+        "local": true,
+        "persisted_match": true,
+        "snapshot_unchanged": true,
+        "neutral_review": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "changed",
+      "next": 1,
+      "restore": false,
+      "witness": 2,
+      "expect": {
+        "local": true,
+        "persisted_match": false,
+        "snapshot_unchanged": true,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co_restore",
+      "next": 1,
+      "restore": true,
+      "witness": 1,
+      "expect": {
+        "local": true,
+        "persisted_match": true,
+        "snapshot_unchanged": false,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future",
+      "next": 3,
+      "restore": false,
+      "witness": 2,
+      "expect": {
+        "local": true,
+        "persisted_match": false,
+        "snapshot_unchanged": true,
+        "neutral_review": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same_bytes_restore",
+      "next": 2,
+      "restore": true,
+      "witness": 2,
+      "expect": {
+        "local": true,
+        "persisted_match": true,
+        "snapshot_unchanged": true,
+        "neutral_review": true,
+        "authority": false
+      }
+    }
+  ]
+}

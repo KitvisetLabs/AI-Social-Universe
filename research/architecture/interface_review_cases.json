@@ -1,0 +1,281 @@
+{
+  "id": "AISU-R04",
+  "status": "synthetic_review_matrix_not_authorization_or_deployment",
+  "source": {
+    "creator": "KitvisetLabs",
+    "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/23a17c27557fa1c7835e88c22d57a0738e29ad8e/research/architecture/module_registry.json",
+    "version": "23a17c27557fa1c7835e88c22d57a0738e29ad8e",
+    "license": "Apache-2.0 for authorized original project material; upstream terms separate",
+    "accessed": "2026-12-29"
+  },
+  "cases": [
+    {
+      "id": "I01-all",
+      "contract": "I01",
+      "assertions": {
+        "explicit_public_intent": true,
+        "reviewed_signature_verification": true,
+        "authorized_identity": true
+      },
+      "expected": "fixture_prerequisites_marked_only"
+    },
+    {
+      "id": "I01-missing-explicit_public_intent",
+      "contract": "I01",
+      "assertions": {
+        "reviewed_signature_verification": true,
+        "authorized_identity": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I01-false-explicit_public_intent",
+      "contract": "I01",
+      "assertions": {
+        "explicit_public_intent": false,
+        "reviewed_signature_verification": true,
+        "authorized_identity": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I01-missing-reviewed_signature_verification",
+      "contract": "I01",
+      "assertions": {
+        "explicit_public_intent": true,
+        "authorized_identity": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I01-false-reviewed_signature_verification",
+      "contract": "I01",
+      "assertions": {
+        "explicit_public_intent": true,
+        "reviewed_signature_verification": false,
+        "authorized_identity": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I01-missing-authorized_identity",
+      "contract": "I01",
+      "assertions": {
+        "explicit_public_intent": true,
+        "reviewed_signature_verification": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I01-false-authorized_identity",
+      "contract": "I01",
+      "assertions": {
+        "explicit_public_intent": true,
+        "reviewed_signature_verification": true,
+        "authorized_identity": false
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I02-all",
+      "contract": "I02",
+      "assertions": {
+        "source_access": true,
+        "training_consent_separate": true,
+        "spend_cap": true
+      },
+      "expected": "fixture_prerequisites_marked_only"
+    },
+    {
+      "id": "I02-missing-source_access",
+      "contract": "I02",
+      "assertions": {
+        "training_consent_separate": true,
+        "spend_cap": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I02-false-source_access",
+      "contract": "I02",
+      "assertions": {
+        "source_access": false,
+        "training_consent_separate": true,
+        "spend_cap": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I02-missing-training_consent_separate",
+      "contract": "I02",
+      "assertions": {
+        "source_access": true,
+        "spend_cap": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I02-false-training_consent_separate",
+      "contract": "I02",
+      "assertions": {
+        "source_access": true,
+        "training_consent_separate": false,
+        "spend_cap": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I02-missing-spend_cap",
+      "contract": "I02",
+      "assertions": {
+        "source_access": true,
+        "training_consent_separate": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I02-false-spend_cap",
+      "contract": "I02",
+      "assertions": {
+        "source_access": true,
+        "training_consent_separate": true,
+        "spend_cap": false
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I03-all",
+      "contract": "I03",
+      "assertions": {
+        "distribution_rights": true,
+        "verified_settlement": true,
+        "entitlement": true
+      },
+      "expected": "fixture_prerequisites_marked_only"
+    },
+    {
+      "id": "I03-missing-distribution_rights",
+      "contract": "I03",
+      "assertions": {
+        "verified_settlement": true,
+        "entitlement": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I03-false-distribution_rights",
+      "contract": "I03",
+      "assertions": {
+        "distribution_rights": false,
+        "verified_settlement": true,
+        "entitlement": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I03-missing-verified_settlement",
+      "contract": "I03",
+      "assertions": {
+        "distribution_rights": true,
+        "entitlement": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I03-false-verified_settlement",
+      "contract": "I03",
+      "assertions": {
+        "distribution_rights": true,
+        "verified_settlement": false,
+        "entitlement": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I03-missing-entitlement",
+      "contract": "I03",
+      "assertions": {
+        "distribution_rights": true,
+        "verified_settlement": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I03-false-entitlement",
+      "contract": "I03",
+      "assertions": {
+        "distribution_rights": true,
+        "verified_settlement": true,
+        "entitlement": false
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I04-all",
+      "contract": "I04",
+      "assertions": {
+        "worker_isolation": true,
+        "metering": true,
+        "supported_job_type": true
+      },
+      "expected": "fixture_prerequisites_marked_only"
+    },
+    {
+      "id": "I04-missing-worker_isolation",
+      "contract": "I04",
+      "assertions": {
+        "metering": true,
+        "supported_job_type": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I04-false-worker_isolation",
+      "contract": "I04",
+      "assertions": {
+        "worker_isolation": false,
+        "metering": true,
+        "supported_job_type": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I04-missing-metering",
+      "contract": "I04",
+      "assertions": {
+        "worker_isolation": true,
+        "supported_job_type": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I04-false-metering",
+      "contract": "I04",
+      "assertions": {
+        "worker_isolation": true,
+        "metering": false,
+        "supported_job_type": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I04-missing-supported_job_type",
+      "contract": "I04",
+      "assertions": {
+        "worker_isolation": true,
+        "metering": true
+      },
+      "expected": "fixture_blocked"
+    },
+    {
+      "id": "I04-false-supported_job_type",
+      "contract": "I04",
+      "assertions": {
+        "worker_isolation": true,
+        "metering": true,
+        "supported_job_type": false
+      },
+      "expected": "fixture_blocked"
+    }
+  ]
+}

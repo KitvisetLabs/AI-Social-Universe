@@ -1,0 +1,12 @@
+import unittest
+from analyze_nostr_terminal_same_bytes_inode_replacement import cases,evaluate
+class TestFixture(unittest.TestCase):
+    def test_cases(self):
+        for r in cases():
+            with self.subTest(case=r["id"]):
+                self.assertEqual(evaluate(r),r["expect"])
+    def test_no_prior(self):
+        from unittest.mock import patch
+        for r in cases()[1:]:
+            with patch("analyze_nostr_terminal_same_bytes_inode_replacement.prior",side_effect=AssertionError("unexpected prior")):
+                self.assertEqual(evaluate(r),r["expect"])

@@ -1,0 +1,287 @@
+{
+  "id": "AISU-R41",
+  "classification": "invented local root/parent comment metadata, not actual events or identities",
+  "source": {
+    "creator": "NIPs contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/22.md",
+    "commit": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "rights": "public domain per pinned README",
+    "accessed": "2026-12-29",
+    "status": "draft optional"
+  },
+  "nodes": {
+    "1111111111111111111111111111111111111111111111111111111111111111": {
+      "kind": "1063",
+      "author": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "root": "1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "2222222222222222222222222222222222222222222222222222222222222222": {
+      "kind": "1063",
+      "author": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "root": "2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    "3333333333333333333333333333333333333333333333333333333333333333": {
+      "kind": "1111",
+      "author": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "root": "1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "4444444444444444444444444444444444444444444444444444444444444444": {
+      "kind": "1111",
+      "author": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "root": "2222222222222222222222222222222222222222222222222222222222222222"
+    }
+  },
+  "cases": [
+    [
+      "top-level",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "k",
+          "1063"
+        ],
+        [
+          "p",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      "marked-only"
+    ],
+    [
+      "nested",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "3333333333333333333333333333333333333333333333333333333333333333"
+        ],
+        [
+          "k",
+          "1111"
+        ],
+        [
+          "p",
+          "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        ]
+      ],
+      "marked-only"
+    ],
+    [
+      "wrong-root-kind",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "k",
+          "1063"
+        ],
+        [
+          "p",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      "hold"
+    ],
+    [
+      "mixed-root-parent",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "4444444444444444444444444444444444444444444444444444444444444444"
+        ],
+        [
+          "k",
+          "1111"
+        ],
+        [
+          "p",
+          "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        ]
+      ],
+      "hold"
+    ],
+    [
+      "wrong-parent-author",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "3333333333333333333333333333333333333333333333333333333333333333"
+        ],
+        [
+          "k",
+          "1111"
+        ],
+        [
+          "p",
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ]
+      ],
+      "hold"
+    ],
+    [
+      "missing-root-author",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "e",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "k",
+          "1063"
+        ],
+        [
+          "p",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      "hold"
+    ],
+    [
+      "duplicate-case",
+      1111,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "k",
+          "1063"
+        ],
+        [
+          "p",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "E",
+          "2222222222222222222222222222222222222222222222222222222222222222"
+        ]
+      ],
+      "hold"
+    ],
+    [
+      "wrong-kind",
+      1,
+      [
+        [
+          "E",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "K",
+          "1063"
+        ],
+        [
+          "P",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        [
+          "e",
+          "1111111111111111111111111111111111111111111111111111111111111111"
+        ],
+        [
+          "k",
+          "1063"
+        ],
+        [
+          "p",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      ],
+      "hold"
+    ]
+  ],
+  "actual_event": null,
+  "actual_key": null,
+  "actual_publication": null
+}

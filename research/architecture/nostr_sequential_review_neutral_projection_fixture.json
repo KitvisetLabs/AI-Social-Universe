@@ -1,0 +1,75 @@
+{
+  "actual_recipient": null,
+  "cases": [
+    {
+      "id": "review",
+      "recipient": true,
+      "permit": true,
+      "source": true,
+      "purpose": "sequential",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_category": "sequential_only"
+      }
+    },
+    {
+      "id": "wrong recipient",
+      "recipient": false,
+      "permit": true,
+      "source": true,
+      "purpose": "sequential",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_category": null
+      }
+    },
+    {
+      "id": "unknown permit",
+      "recipient": true,
+      "permit": null,
+      "source": true,
+      "purpose": "sequential",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_category": null
+      }
+    },
+    {
+      "id": "wrong scope",
+      "recipient": true,
+      "permit": true,
+      "source": false,
+      "purpose": "sequential",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_category": null
+      }
+    },
+    {
+      "id": "joint request",
+      "recipient": true,
+      "permit": true,
+      "source": true,
+      "purpose": "simultaneous",
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_category": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R241",
+  "scope": "synthetic documentary decimal parser and boundary",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "{\"n\":1,\"unit\":\"items\"}",
+      "witness": "{\"n\":1,\"unit\":\"items\"}"
+    },
+    {
+      "id": "co_decimal",
+      "candidate": "{\"n\":1.0,\"unit\":\"items\"}",
+      "witness": "{\"n\":1.0,\"unit\":\"items\"}"
+    },
+    {
+      "id": "co_exponent",
+      "candidate": "{\"n\":1e0,\"unit\":\"items\"}",
+      "witness": "{\"n\":1e0,\"unit\":\"items\"}"
+    },
+    {
+      "id": "co_below_upper",
+      "candidate": "{\"n\":1.999999999999999999,\"unit\":\"items\"}",
+      "witness": "{\"n\":1.999999999999999999,\"unit\":\"items\"}"
+    },
+    {
+      "id": "co_above_upper",
+      "candidate": "{\"n\":2.000000000000000001,\"unit\":\"items\"}",
+      "witness": "{\"n\":2.000000000000000001,\"unit\":\"items\"}"
+    },
+    {
+      "id": "witness_decimal",
+      "candidate": "{\"n\":1,\"unit\":\"items\"}",
+      "witness": "{\"n\":1.0,\"unit\":\"items\"}"
+    }
+  ],
+  "actual_authority": null
+}

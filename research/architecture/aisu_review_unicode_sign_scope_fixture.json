@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R249",
+  "scope": "synthetic documentary ASCII and Unicode sign",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "-0",
+      "witness": "-0"
+    },
+    {
+      "id": "co_minus",
+      "candidate": "−0",
+      "witness": "−0"
+    },
+    {
+      "id": "co_fullwidth_minus",
+      "candidate": "－0",
+      "witness": "－0"
+    },
+    {
+      "id": "co_en_dash",
+      "candidate": "–0",
+      "witness": "–0"
+    },
+    {
+      "id": "co_fullwidth_digit",
+      "candidate": "-０",
+      "witness": "-０"
+    },
+    {
+      "id": "witness_unicode",
+      "candidate": "-0",
+      "witness": "−0"
+    }
+  ],
+  "actual_authority": null
+}

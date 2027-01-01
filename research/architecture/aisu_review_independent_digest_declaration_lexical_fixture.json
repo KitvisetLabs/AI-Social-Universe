@@ -1,0 +1,33 @@
+{
+  "scope": "Synthetic independently pinned digest declaration lexical comparator vs parsed equality and source bytes",
+  "prior_path": "research/architecture/aisu_review_independent_digest_algorithm_version_fixture.json",
+  "prior_blob": "5df3aad82ae56c14dc4a17715a42990a9650ea73",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "cases": [
+    "canonical",
+    "whitespace",
+    "reordered",
+    "escaped-key",
+    "duplicate-same",
+    "duplicate-good-last",
+    "wrong-algorithm",
+    "bool-version",
+    "missing",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "projection_exact": 7,
+    "duplicate_free_exact": 5,
+    "raw_declaration_exact": 2,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

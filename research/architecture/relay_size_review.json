@@ -1,0 +1,93 @@
+{
+  "id": "AISU-R26",
+  "status": "synthetic_relay_metadata_preflight",
+  "source": {
+    "creator": "nostr-protocol NIP contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/11.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "rights": "public domain per https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; no upstream examples/code copied",
+    "accessed": "2026-12-29",
+    "point": "Draft optional relay metadata; UTF8 serialized message byte limit differs from content character limit; auth false does not guarantee action permission"
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation license unverified, link and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent evidence conditions, not empirical proof"
+  },
+  "module_ids": [
+    "M01",
+    "M02",
+    "M10",
+    "M11",
+    "M12",
+    "M17"
+  ],
+  "actual": {
+    "relay": null,
+    "real_limits": null,
+    "capability_verified": null,
+    "auth": null,
+    "payment": null,
+    "transport": null
+  },
+  "limits": {
+    "max_message_length": 32,
+    "max_content_length": 5
+  },
+  "cases": [
+    {
+      "id": "ascii",
+      "content": "abcde",
+      "expected": "under_advertised_bounds_only",
+      "expected_bytes": 29,
+      "expected_codepoints": 5
+    },
+    {
+      "id": "thai",
+      "content": "กขคงจ",
+      "expected": "hold_message_bytes",
+      "expected_bytes": 39,
+      "expected_codepoints": 5
+    },
+    {
+      "id": "emoji",
+      "content": "😀😀😀😀😀",
+      "expected": "hold_message_bytes",
+      "expected_bytes": 44,
+      "expected_codepoints": 5
+    },
+    {
+      "id": "content-too-long",
+      "content": "abcdef",
+      "expected": "hold_content_chars",
+      "expected_bytes": 30,
+      "expected_codepoints": 6
+    },
+    {
+      "id": "missing-byte-cap",
+      "content": "a",
+      "limits": {
+        "max_content_length": 5
+      },
+      "expected": "hold_unknown_limits",
+      "expected_bytes": 25,
+      "expected_codepoints": 1
+    },
+    {
+      "id": "invalid-cap",
+      "content": "a",
+      "limits": {
+        "max_content_length": 5,
+        "max_message_length": true
+      },
+      "expected": "hold_unknown_limits",
+      "expected_bytes": 25,
+      "expected_codepoints": 1
+    }
+  ],
+  "limits_note": "Artificial two-element EVENT shape containing content only, no valid event, fake limits. Code point count not grapheme cluster; local holds do not declare NIP violation where optional fields absent. No auth, permission, relay/network, actual transport, fees or deployment.",
+  "next": "Qualified reviewer with authorized isolated relay/WordPress runtime and actual size behavior, protocol version, auth/consent, error handling; all R06 17 gates remain"
+}

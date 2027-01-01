@@ -1,0 +1,57 @@
+{
+  "scope": "Synthetic digest algorithm and serialization declarations on independently pinned documentary bytes",
+  "pins_path": "research/architecture/aisu_review_same_path_distinct_blob_scope_fixture.json",
+  "pins_blob": "b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c",
+  "expected_policy": {
+    "algorithm": "sha256",
+    "serialization": "compact-sorted-utf8"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "algorithm": "sha256",
+      "serialization": "compact-sorted-utf8",
+      "claim": "self"
+    },
+    {
+      "id": "sha512",
+      "algorithm": "sha512",
+      "serialization": "compact-sorted-utf8",
+      "claim": "self"
+    },
+    {
+      "id": "pretty",
+      "algorithm": "sha256",
+      "serialization": "pretty-sorted-utf8",
+      "claim": "self"
+    },
+    {
+      "id": "alias",
+      "algorithm": "SHA256",
+      "serialization": "compact-sorted-utf8",
+      "claim": "self"
+    },
+    {
+      "id": "reordered-keys",
+      "algorithm": "sha256",
+      "serialization": "compact-insertion-utf8",
+      "claim": "self"
+    },
+    {
+      "id": "stale",
+      "algorithm": "sha256",
+      "serialization": "pretty-sorted-utf8",
+      "claim": "independent"
+    }
+  ],
+  "expected_counts": {
+    "self_claim": 5,
+    "algorithm_exact": 4,
+    "serialization_exact": 3,
+    "independent_digest": 2,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

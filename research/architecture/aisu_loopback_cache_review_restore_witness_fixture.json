@@ -1,0 +1,114 @@
+{
+  "cases": [
+    {
+      "id": "exact",
+      "variant": "exact",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "restore",
+      "variant": "restore",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-restore",
+      "variant": "co-restore",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing-witness",
+      "variant": "missing-witness",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": true,
+        "witness_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "advance",
+      "variant": "advance",
+      "expected": "toy-A",
+      "consumed": [],
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "semantic_match": true,
+        "byte_match": true,
+        "manifest_match": true,
+        "pair_match": true,
+        "scope_match": true,
+        "challenge_match": true,
+        "state_match": true,
+        "reread_match": false,
+        "witness_match": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

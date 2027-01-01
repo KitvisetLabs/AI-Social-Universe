@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R236",
+  "scope": "synthetic documentary numeric and unit policy only",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "{\"n\":0,\"unit\":\"items\"}",
+      "witness": "{\"n\":0,\"unit\":\"items\"}"
+    },
+    {
+      "id": "co_unit",
+      "candidate": "{\"n\":0,\"unit\":\"seconds\"}",
+      "witness": "{\"n\":0,\"unit\":\"seconds\"}"
+    },
+    {
+      "id": "co_decimal",
+      "candidate": "{\"n\":0.0,\"unit\":\"items\"}",
+      "witness": "{\"n\":0.0,\"unit\":\"items\"}"
+    },
+    {
+      "id": "witness_unit",
+      "candidate": "{\"n\":0,\"unit\":\"items\"}",
+      "witness": "{\"n\":0,\"unit\":\"seconds\"}"
+    },
+    {
+      "id": "co_bool",
+      "candidate": "{\"n\":false,\"unit\":\"items\"}",
+      "witness": "{\"n\":false,\"unit\":\"items\"}"
+    },
+    {
+      "id": "co_unit_missing",
+      "candidate": "{\"n\":0}",
+      "witness": "{\"n\":0}"
+    }
+  ],
+  "actual_authority": null
+}

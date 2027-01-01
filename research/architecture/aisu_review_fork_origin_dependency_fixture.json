@@ -1,0 +1,135 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "separate",
+      "observations": [
+        [
+          "A",
+          "one",
+          "same"
+        ],
+        [
+          "B",
+          "two",
+          "same"
+        ]
+      ],
+      "expected_origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "expect": {
+        "naive_scope_match": true,
+        "distinct_declared_origins": true,
+        "origin_scope": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "shared-origin",
+      "observations": [
+        [
+          "A",
+          "one",
+          "same"
+        ],
+        [
+          "B",
+          "one",
+          "same"
+        ]
+      ],
+      "expected_origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "expect": {
+        "naive_scope_match": true,
+        "distinct_declared_origins": false,
+        "origin_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "shared-expected",
+      "observations": [
+        [
+          "A",
+          "one",
+          "same"
+        ],
+        [
+          "B",
+          "one",
+          "same"
+        ]
+      ],
+      "expected_origins": {
+        "A": "one",
+        "B": "one"
+      },
+      "expect": {
+        "naive_scope_match": true,
+        "distinct_declared_origins": false,
+        "origin_scope": true,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "relabel",
+      "observations": [
+        [
+          "A",
+          "two",
+          "same"
+        ],
+        [
+          "B",
+          "one",
+          "same"
+        ]
+      ],
+      "expected_origins": {
+        "A": "one",
+        "B": "two"
+      },
+      "expect": {
+        "naive_scope_match": true,
+        "distinct_declared_origins": true,
+        "origin_scope": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-declared",
+      "observations": [
+        [
+          "A",
+          "fake1",
+          "same"
+        ],
+        [
+          "B",
+          "fake2",
+          "same"
+        ]
+      ],
+      "expected_origins": {
+        "A": "fake1",
+        "B": "fake2"
+      },
+      "expect": {
+        "naive_scope_match": true,
+        "distinct_declared_origins": true,
+        "origin_scope": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    }
+  ]
+}

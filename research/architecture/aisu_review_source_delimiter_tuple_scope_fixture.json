@@ -1,0 +1,111 @@
+{
+  "scope": "Synthetic documentary tuple delimiters, no production authority",
+  "expected": [
+    [
+      "A|B",
+      "C"
+    ],
+    [
+      "D",
+      "E"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        [
+          "A|B",
+          "C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ]
+    },
+    {
+      "id": "shifted-delimiter",
+      "rows": [
+        [
+          "A",
+          "B|C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ]
+    },
+    {
+      "id": "collision",
+      "rows": [
+        [
+          "A|B",
+          "C"
+        ],
+        [
+          "A",
+          "B|C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ]
+    },
+    {
+      "id": "reverse",
+      "rows": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "A|B",
+          "C"
+        ]
+      ]
+    },
+    {
+      "id": "wrong",
+      "rows": [
+        [
+          "A|B",
+          "Z"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate",
+      "rows": [
+        [
+          "A|B",
+          "C"
+        ],
+        [
+          "A|B",
+          "C"
+        ],
+        [
+          "D",
+          "E"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "joined_set": 5,
+    "tuple_set": 3,
+    "unique_join": 4,
+    "unique_tuple": 5,
+    "strict_ordered": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

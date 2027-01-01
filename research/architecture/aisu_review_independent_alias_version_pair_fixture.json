@@ -1,0 +1,84 @@
+{
+  "scope": "Synthetic independently declared alias/version pairs, no inferred authority or compatibility",
+  "prior_path": "research/architecture/aisu_review_independent_source_alias_policy_fixture.json",
+  "prior_blob": "13e06ee15b94a43a533952f8a3812e264410a91d",
+  "expected_context": {
+    "source_kind": "fixture",
+    "channel": "review"
+  },
+  "allowed_pairs": [
+    [
+      "review-fixture",
+      1
+    ],
+    [
+      "review-fixture",
+      2
+    ],
+    [
+      "review-fixture-v1",
+      2
+    ]
+  ],
+  "cases": [
+    [
+      "canonical-v1",
+      "review-fixture",
+      1
+    ],
+    [
+      "canonical-v2",
+      "review-fixture",
+      2
+    ],
+    [
+      "declared-alias-v2",
+      "review-fixture-v1",
+      2
+    ],
+    [
+      "alias-v1",
+      "review-fixture-v1",
+      1
+    ],
+    [
+      "canonical-v3",
+      "review-fixture",
+      3
+    ],
+    [
+      "bool-version",
+      "review-fixture",
+      true
+    ],
+    [
+      "string-version",
+      "review-fixture",
+      "2"
+    ],
+    [
+      "case-alias",
+      "Review-fixture",
+      2
+    ],
+    [
+      "wrong-channel",
+      "review-fixture",
+      2
+    ],
+    [
+      "wrong-blob",
+      "review-fixture",
+      2
+    ]
+  ],
+  "expected": {
+    "cases": 10,
+    "pair_exact": 5,
+    "context_exact": 8,
+    "strict": 3,
+    "held": 7
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

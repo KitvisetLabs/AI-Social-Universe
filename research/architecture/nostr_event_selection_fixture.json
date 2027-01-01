@@ -1,0 +1,121 @@
+{
+  "id": "AISU-R09",
+  "status": "offline store-selection semantics on fabricated metadata only",
+  "source": {
+    "creator": "nostr-protocol NIPs contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/01.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "license": "Public domain per pinned README https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; original implementation",
+    "accessed": "2026-12-29",
+    "locator": "Kinds: regular, replaceable, ephemeral, addressable; tie with lowest lexical id"
+  },
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-DS-TRIAD",
+      "creator": "Theravāda Abhidhamma canon; Bhikkhu Sujato (translator)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds1.1.html",
+      "locator": "Dhammasaṅgaṇī 1.1.1 Kusalattika; 1.1.17–18 arising/past triads",
+      "version": "2014 translation, SuttaCentral 2016 archived snapshot; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly CC0; Pali edition linked as reference, edition-specific rights separate; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "Doctrinal classification of skilful, unskilful and undesignated phenomena; distinct temporal categories. The latter are not modern unknown data labels."
+    },
+    "use": "Temporal classification as study analogy; replacement semantics come from NIP-01, not canon"
+  },
+  "events": [
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000001",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 0,
+      "created_at": 100
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000002",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 0,
+      "created_at": 101
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000003",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 0,
+      "created_at": 101
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000004",
+      "pubkey": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "kind": 0,
+      "created_at": 100
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000005",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 30023,
+      "created_at": 100,
+      "d": "page-a"
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000006",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 30023,
+      "created_at": 110,
+      "d": "page-a"
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000007",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 30023,
+      "created_at": 105,
+      "d": "page-b"
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000008",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 1,
+      "created_at": 100
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000008",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 1,
+      "created_at": 100
+    },
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000009",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 20001,
+      "created_at": 100
+    },
+    {
+      "id": "000000000000000000000000000000000000000000000000000000000000000a",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 30023,
+      "created_at": 120
+    },
+    {
+      "id": "000000000000000000000000000000000000000000000000000000000000000b",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 12000,
+      "created_at": 100
+    },
+    {
+      "id": "000000000000000000000000000000000000000000000000000000000000000c",
+      "pubkey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": 12000,
+      "created_at": 101
+    }
+  ],
+  "expected": {
+    "retained_ids": [
+      "0000000000000000000000000000000000000000000000000000000000000002",
+      "0000000000000000000000000000000000000000000000000000000000000004",
+      "0000000000000000000000000000000000000000000000000000000000000006",
+      "0000000000000000000000000000000000000000000000000000000000000007",
+      "0000000000000000000000000000000000000000000000000000000000000008",
+      "000000000000000000000000000000000000000000000000000000000000000c"
+    ],
+    "ephemeral_skipped": 1,
+    "unsupported_addressable_skipped": 1
+  }
+}

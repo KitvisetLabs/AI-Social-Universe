@@ -1,0 +1,55 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "current_local",
+      "saved": 2,
+      "expected": 2,
+      "external_floor": 2,
+      "external_scope": true,
+      "expect": "review_only"
+    },
+    {
+      "id": "corollback",
+      "saved": 1,
+      "expected": 1,
+      "external_floor": 2,
+      "external_scope": true,
+      "expect": "hold_stale"
+    },
+    {
+      "id": "no_independent_floor",
+      "saved": 1,
+      "expected": 1,
+      "external_floor": null,
+      "external_scope": true,
+      "expect": "hold_independent"
+    },
+    {
+      "id": "wrong_external_scope",
+      "saved": 2,
+      "expected": 2,
+      "external_floor": 2,
+      "external_scope": false,
+      "expect": "hold_independent"
+    },
+    {
+      "id": "local_mismatch",
+      "saved": 1,
+      "expected": 2,
+      "external_floor": 2,
+      "external_scope": true,
+      "expect": "hold_local"
+    },
+    {
+      "id": "unknown_floor_scope",
+      "saved": 2,
+      "expected": 2,
+      "external_floor": 2,
+      "external_scope": null,
+      "expect": "hold_independent"
+    }
+  ]
+}

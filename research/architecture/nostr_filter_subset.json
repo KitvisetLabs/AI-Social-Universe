@@ -1,0 +1,211 @@
+{
+  "id": "AISU-R07",
+  "status": "synthetic-filter-semantics-only",
+  "source": {
+    "creator": "nostr-protocol NIPs contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/01.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "license": "Public domain per pinned README License section https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; no upstream code reproduced",
+    "accessed": "2026-12-29",
+    "locator": "NIP-01 communication: REQ list/AND/OR, inclusive times, first tag value"
+  },
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "dependency and context awareness; no spiritual or causal evidence"
+  },
+  "events": [
+    {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pubkey": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "kind": 1,
+      "created_at": 100,
+      "tags": [
+        [
+          "t",
+          "alpha",
+          "ignored"
+        ]
+      ]
+    },
+    {
+      "id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "pubkey": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "kind": 0,
+      "created_at": 110,
+      "tags": [
+        [
+          "t",
+          "beta"
+        ]
+      ]
+    },
+    {
+      "id": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "pubkey": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "kind": 1,
+      "created_at": 120,
+      "tags": [
+        [
+          "t",
+          "alpha"
+        ],
+        [
+          "t",
+          "beta"
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "AND",
+      "filters": [
+        {
+          "authors": [
+            "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+          ],
+          "kinds": [
+            1
+          ]
+        }
+      ],
+      "expected_ids": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ]
+    },
+    {
+      "id": "OR",
+      "filters": [
+        {
+          "kinds": [
+            0
+          ]
+        },
+        {
+          "authors": [
+            "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+          ]
+        }
+      ],
+      "expected_ids": [
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      ]
+    },
+    {
+      "id": "empty",
+      "filters": [
+        {
+          "kinds": []
+        }
+      ],
+      "expected_ids": []
+    },
+    {
+      "id": "tag",
+      "filters": [
+        {
+          "#t": [
+            "beta"
+          ]
+        }
+      ],
+      "expected_ids": [
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      ]
+    },
+    {
+      "id": "nonindexed",
+      "filters": [
+        {
+          "#t": [
+            "ignored"
+          ]
+        }
+      ],
+      "expected_ids": []
+    },
+    {
+      "id": "inclusive",
+      "filters": [
+        {
+          "since": 100,
+          "until": 110
+        }
+      ],
+      "expected_ids": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      ]
+    },
+    {
+      "id": "id",
+      "filters": [
+        {
+          "ids": [
+            "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          ]
+        }
+      ],
+      "expected_ids": [
+        "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      ]
+    },
+    {
+      "id": "absent",
+      "filters": [
+        {}
+      ],
+      "expected_ids": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      ]
+    },
+    {
+      "id": "multi",
+      "filters": [
+        {
+          "#t": [
+            "alpha"
+          ],
+          "since": 110
+        }
+      ],
+      "expected_ids": [
+        "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      ]
+    },
+    {
+      "id": "invalid_hex",
+      "filters": [
+        {
+          "authors": [
+            "short"
+          ]
+        }
+      ],
+      "expected_ids": null
+    },
+    {
+      "id": "unsupported_limit",
+      "filters": [
+        {
+          "limit": 1
+        }
+      ],
+      "expected_ids": null
+    }
+  ]
+}

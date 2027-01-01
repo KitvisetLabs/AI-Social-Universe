@@ -1,0 +1,65 @@
+{
+  "scope": "Readback of actual prior documentary Git blob at two revision pins; synthetic wrong-path/repo claims only, not authority",
+  "expected": {
+    "repo": "KitvisetLabs/AI-Social-Universe",
+    "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+    "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+    "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+  },
+  "observations": [
+    {
+      "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+      "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+    },
+    {
+      "revision": "98ae0d880a46e4d3d10e356f8b9184e4590f7828",
+      "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+      "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+      "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+    },
+    {
+      "id": "same-blob-later-revision",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+      "revision": "98ae0d880a46e4d3d10e356f8b9184e4590f7828",
+      "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+    },
+    {
+      "id": "synthetic-projection-path",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "path": "research/architecture/projection.json",
+      "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+      "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+    },
+    {
+      "id": "synthetic-repo",
+      "repo": "Example-Lab/AI-Social-Universe",
+      "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+      "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+      "blob": "8e99011b71b415c5c4f1e7c1dabd84675eab757e"
+    },
+    {
+      "id": "wrong-blob",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "path": "research/architecture/aisu_review_witness_manifest_exact_scope_fixture.json",
+      "revision": "4e26d86aa58415a1b9876210e9edb46505678561",
+      "blob": "0000000000000000000000000000000000000000"
+    }
+  ],
+  "expected_counts": {
+    "claimed_blob": 4,
+    "observed_tuple": 2,
+    "expected_revision": 4,
+    "strict_envelope": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

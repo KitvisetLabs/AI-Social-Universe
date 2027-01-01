@@ -1,0 +1,58 @@
+{
+  "id": "AISU-R12",
+  "status": "composed offline graph and marked reference check, never publication",
+  "sources": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/02ca52988e158a5213d4a554bcb65b2c6ea14f63/research/architecture/wordpress_comment_graph_fixture.json",
+      "version": "02ca52988e158a5213d4a554bcb65b2c6ea14f63",
+      "license": "Apache-2.0 authorized original material; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "R10 host-local graph; upstream WordPress attribution retained"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/9de16f3c795289cd8bdc59976e667407eeb69846/research/architecture/nostr_marked_thread_fixture.json",
+      "version": "9de16f3c795289cd8bdc59976e667407eeb69846",
+      "license": "Apache-2.0 authorized original material; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "R11 restricted marked-reference check; pinned public-domain NIP-10 upstream citation retained"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-PT-COND",
+      "creator": "Theravāda Abhidhamma canon; Ayya Agganyani (English translator), Ayya Vimala (preparation for SuttaCentral)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "locator": "Paṭṭhāna 1.1.1 Paccayuddesa; 1.1.2 Paccayaniddesa, conditions 7–9 (mutuality/support)",
+      "version": "SuttaCentral 2016 archived snapshot; Pāli 2005 Mahāsaṅgīti Tipiṭaka, edited/published M.L. Maniratana Bunnag Dhamma Society Fund, based on Vipassana Research Institute digital Chaṭṭha Saṅgāyana, prepared Blake Walshe/Bhikkhu Sujato",
+      "license": "Translation-specific license not verified; citation/link and original paraphrase only, no reproduced passage or redistributed edition",
+      "accessed": "2026-12-29",
+      "paraphrase": "Canonical conditional relations distinguish kinds of interdependence. Mapping to engineering dependencies is a modern analogy, not a causal law or proof."
+    },
+    "use": "Explicit prerequisites and adverse cases; no spiritual ranking or technical proof from doctrine"
+  },
+  "references": [
+    {
+      "host": "fixture-a",
+      "type": "post",
+      "id": 10,
+      "fake_event_id": "1111111111111111111111111111111111111111111111111111111111111111",
+      "kind": 1
+    },
+    {
+      "host": "fixture-a",
+      "type": "comment",
+      "id": 1,
+      "fake_event_id": "2222222222222222222222222222222222222222222222222222222222222222",
+      "kind": 1
+    }
+  ],
+  "expected": {
+    "shape_matches": 3,
+    "held_graph": 8,
+    "held_missing_reference": 1,
+    "actual_exports": 0
+  }
+}

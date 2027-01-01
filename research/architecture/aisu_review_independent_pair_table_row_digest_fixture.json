@@ -1,0 +1,47 @@
+{
+  "scope": "Synthetic independent row source digest",
+  "prior_path": "research/architecture/aisu_review_independent_pair_table_row_revision_fixture.json",
+  "prior_blob": "22323659d64cb82078acbb60a6d4a07191449178",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "expected_digests": [
+    "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+    "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d"
+  ],
+  "cases": [
+    "canonical",
+    "payload-swapped",
+    "digest-swapped",
+    "self-rehash",
+    "digest-upper",
+    "missing-digest",
+    "digest-type",
+    "source-alias",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 9,
+    "typed": 7,
+    "context_exact": 6,
+    "digest_exact": 4,
+    "payload_matches": 4,
+    "body_exact": 8,
+    "strict": 1,
+    "held": 8
+  },
+  "actual_authority": null
+}

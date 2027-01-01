@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic raw duplicate receipt field syntax vs parsed projection; prior evidence pinned",
+  "prior_path": "research/architecture/aisu_review_independent_policy_receipt_field_set_fixture.json",
+  "prior_blob": "2a9dc49636544bb3a8aef65e7af50f91d362dba8",
+  "expected_context": {
+    "revision": "R333",
+    "schema": 1,
+    "purpose": "documentary-review"
+  },
+  "cases": [
+    "canonical",
+    "duplicate-same",
+    "duplicate-good-last",
+    "duplicate-bad-last",
+    "escaped-duplicate",
+    "extra-field",
+    "missing",
+    "bool-schema",
+    "nested",
+    "whitespace"
+  ],
+  "expected": {
+    "cases": 10,
+    "projection_exact": 5,
+    "duplicate_denied": 4,
+    "strict": 2,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

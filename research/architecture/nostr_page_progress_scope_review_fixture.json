@@ -1,0 +1,102 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/67.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "new_tied_event",
+      "page_scope": "fixture-a",
+      "expected_scope": "fixture-a",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "page": [
+        [
+          "b",
+          9
+        ],
+        [
+          "c",
+          9
+        ]
+      ],
+      "finish": false,
+      "expect": "new_markers_only"
+    },
+    {
+      "id": "repeat_no_progress",
+      "page_scope": "fixture-a",
+      "expected_scope": "fixture-a",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "page": [
+        [
+          "a",
+          10
+        ],
+        [
+          "b",
+          9
+        ]
+      ],
+      "finish": false,
+      "expect": "hold_no_progress"
+    },
+    {
+      "id": "empty_unknown",
+      "page_scope": "fixture-a",
+      "expected_scope": "fixture-a",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "page": [],
+      "finish": false,
+      "expect": "hold_no_progress"
+    },
+    {
+      "id": "finish_same_scope",
+      "page_scope": "fixture-a",
+      "expected_scope": "fixture-a",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "page": [],
+      "finish": true,
+      "expect": "relay_scope_finish_only"
+    },
+    {
+      "id": "finish_wrong_scope",
+      "page_scope": "fixture-b",
+      "expected_scope": "fixture-a",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "page": [],
+      "finish": true,
+      "expect": "hold_scope"
+    },
+    {
+      "id": "new_wrong_scope",
+      "page_scope": "fixture-b",
+      "expected_scope": "fixture-a",
+      "seen": [
+        "a",
+        "b"
+      ],
+      "page": [
+        [
+          "c",
+          9
+        ]
+      ],
+      "finish": false,
+      "expect": "hold_scope"
+    }
+  ]
+}

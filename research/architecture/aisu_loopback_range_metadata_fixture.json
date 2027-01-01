@@ -1,0 +1,49 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "correct",
+      "header": "bytes 0-4/35",
+      "expect": {
+        "same_bytes": true,
+        "validator": true,
+        "metadata_match": true,
+        "partial_observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_start",
+      "header": "bytes 1-5/35",
+      "expect": {
+        "same_bytes": true,
+        "validator": true,
+        "metadata_match": false,
+        "partial_observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_total",
+      "header": "bytes 0-4/36",
+      "expect": {
+        "same_bytes": true,
+        "validator": true,
+        "metadata_match": false,
+        "partial_observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing_header",
+      "header": null,
+      "expect": {
+        "same_bytes": true,
+        "validator": true,
+        "metadata_match": false,
+        "partial_observed": false,
+        "authority": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "source": "R97; R22 register",
+  "actual_access": null,
+  "cases": [
+    {
+      "id": "exact",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "source_initial": "w2",
+      "source_final": "w2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "stale",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "source_initial": "w1",
+      "source_final": "w1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "changed",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "source_initial": "w2",
+      "source_final": "w1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "source_initial": "w2",
+      "source_final": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong_tuple",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "online"
+      ],
+      "source_initial": "w2",
+      "source_final": "w2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "initial": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "final": [
+        "sequential",
+        "reviewer",
+        "offline"
+      ],
+      "source_initial": "w2",
+      "source_final": "w2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

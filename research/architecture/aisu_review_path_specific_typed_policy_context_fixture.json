@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic path-specific nested typed policy/context",
+  "prior_path": "research/architecture/aisu_review_nested_policy_context_local_keys_fixture.json",
+  "prior_blob": "1147d4a6575a7745fc5e15704c97896adb8e642b",
+  "cases": [
+    "canonical",
+    "policy-bool-version",
+    "context-float-version",
+    "context-string-version",
+    "swap-encoding",
+    "unknown-context-key",
+    "missing-purpose"
+  ],
+  "expected": {
+    "projected_equal": 4,
+    "exact_types": 3,
+    "exact_keys": 5,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

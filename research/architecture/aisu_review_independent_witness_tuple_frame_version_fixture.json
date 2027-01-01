@@ -1,0 +1,211 @@
+{
+  "scope": "Synthetic witness tuple frame/version and independent raw evidence",
+  "prior_path": "research/architecture/aisu_review_independent_metadata_payload_witness_tuple_frame_fixture.json",
+  "prior_blob": "2bae81782f8e57f3f5d59d7e70a8d64a9e9cd4b1",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "expected_digests": [
+    "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+    "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d"
+  ],
+  "cases": [
+    "canonical",
+    "version-float",
+    "frame-alias",
+    "frame-swapped",
+    "version-swapped",
+    "missing-frame",
+    "extra-key",
+    "append-self-rehash",
+    "raw-append",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed": 7,
+    "context_exact": 4,
+    "pin_exact": 6,
+    "witness_matches": 3,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "algorithms": [
+    {
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "policies": [
+    {
+      "serialization": "raw-v1",
+      "version": 1
+    },
+    {
+      "serialization": "raw-v2",
+      "version": 2
+    }
+  ],
+  "frames": [
+    {
+      "offset": 0,
+      "length": 1
+    },
+    {
+      "offset": 1,
+      "length": 1
+    }
+  ],
+  "headers": [
+    {
+      "name": "record-A",
+      "schema": "frame-A",
+      "version": 1,
+      "length": 1
+    },
+    {
+      "name": "record-B",
+      "schema": "frame-B",
+      "version": 2,
+      "length": 1
+    }
+  ],
+  "raw_headers": [
+    "{\"name\":\"record-A\",\"schema\":\"frame-A\",\"version\":1,\"length\":1}",
+    "{\"name\":\"record-B\",\"schema\":\"frame-B\",\"version\":2,\"length\":1}"
+  ],
+  "declaration_context": [
+    {
+      "row_id": "row-01",
+      "source": "document-A",
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "row_id": "row-02",
+      "source": "document-B",
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "source_revisions": [
+    "document-A@r1",
+    "document-B@r2"
+  ],
+  "receipt_ids": [
+    "receipt-01",
+    "receipt-02"
+  ],
+  "formats": [
+    {
+      "format": "receipt-format-A",
+      "format_version": 1
+    },
+    {
+      "format": "receipt-format-B",
+      "format_version": 2
+    }
+  ],
+  "format_sources": [
+    {
+      "source_namespace": "fixture-A",
+      "source_path": "format/A.json",
+      "source_revision": "revision-A"
+    },
+    {
+      "source_namespace": "fixture-B",
+      "source_path": "format/B.json",
+      "source_revision": "revision-B"
+    }
+  ],
+  "tuple_fields": [
+    "source_namespace",
+    "source_path",
+    "source_revision"
+  ],
+  "encoding_declarations": [
+    {
+      "encoding": "json-array-v1",
+      "version": 1
+    },
+    {
+      "encoding": "json-array-v2",
+      "version": 2
+    }
+  ],
+  "receipt_labels": [
+    "ภาษา-A",
+    "source-B"
+  ],
+  "length_policies": [
+    {
+      "unit": "octets",
+      "version": 1
+    },
+    {
+      "unit": "octets",
+      "version": 2
+    }
+  ],
+  "length_receipt_sources": [
+    "metadata/length-A.json",
+    "metadata/length-B.json"
+  ],
+  "metadata_encoding": [
+    {
+      "encoding": "json-meta-A",
+      "version": 1
+    },
+    {
+      "encoding": "json-meta-B",
+      "version": 2
+    }
+  ],
+  "witness_channels": [
+    "metadata",
+    "payload"
+  ],
+  "witness_fields": [
+    "channel",
+    "path",
+    "revision",
+    "digest"
+  ],
+  "frame_policies": [
+    {
+      "frame": "metadata-tuple",
+      "version": 1
+    },
+    {
+      "frame": "metadata-tuple",
+      "version": 2
+    },
+    {
+      "frame": "payload-tuple",
+      "version": 1
+    },
+    {
+      "frame": "payload-tuple",
+      "version": 2
+    }
+  ]
+}

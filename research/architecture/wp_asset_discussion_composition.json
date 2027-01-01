@@ -1,0 +1,94 @@
+{
+  "id": "AISU-R42",
+  "classification": "composed prior offline fixtures, no actual discussion or identity",
+  "refs": [
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e02602c8cd0c9ce9cbb590598e740cf63ad4ebfc/research/architecture/wp_nostr_asset_evidence_composition.json",
+      "version": "R40",
+      "rights": "Apache-2.0 originals"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/ffd532e2eadf6e40c70edaf0746a1d6d3345839b/research/architecture/nostr_asset_comment_scope_review.json",
+      "version": "R41",
+      "rights": "Apache-2.0 originals"
+    },
+    {
+      "creator": "NIPs contributors",
+      "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/22.md",
+      "rights": "public domain per pinned README",
+      "version": "draft optional"
+    }
+  ],
+  "accessed": "2026-12-29",
+  "cases": [
+    [
+      "A-valid-shape-but-no-rights",
+      "host-a",
+      5,
+      null,
+      true,
+      "top-level",
+      "hold-asset"
+    ],
+    [
+      "B-absent-bytes-but-good-shape",
+      "host-b",
+      5,
+      true,
+      true,
+      "nested",
+      "hold-asset"
+    ],
+    [
+      "A-counterfactual-top",
+      "host-a",
+      5,
+      true,
+      true,
+      "top-level",
+      "marked-local-only"
+    ],
+    [
+      "A-counterfactual-nested",
+      "host-a",
+      5,
+      true,
+      true,
+      "nested",
+      "marked-local-only"
+    ],
+    [
+      "A-cross-root",
+      "host-a",
+      5,
+      true,
+      true,
+      "mixed-root-parent",
+      "hold-thread"
+    ],
+    [
+      "A-wrong-author",
+      "host-a",
+      5,
+      true,
+      true,
+      "wrong-parent-author",
+      "hold-thread"
+    ],
+    [
+      "A-unknown-thread",
+      "host-a",
+      5,
+      true,
+      true,
+      "unknown",
+      "hold-thread"
+    ]
+  ],
+  "actual_event": null,
+  "actual_export": null,
+  "actual_rights": null,
+  "actual_user": null
+}

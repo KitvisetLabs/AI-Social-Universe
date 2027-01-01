@@ -1,0 +1,27 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "full",
+      "range": null,
+      "expect": {
+        "status": 200,
+        "validator": true,
+        "bytes": 35,
+        "complete": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "partial",
+      "range": "bytes=0-4",
+      "expect": {
+        "status": 206,
+        "validator": true,
+        "bytes": 5,
+        "complete": false,
+        "authority": false
+      }
+    }
+  ]
+}

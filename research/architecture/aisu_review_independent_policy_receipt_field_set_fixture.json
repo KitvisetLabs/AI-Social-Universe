@@ -1,0 +1,32 @@
+{
+  "scope": "Synthetic independent policy receipt exact field set and prior revision blob",
+  "prior_path": "research/architecture/aisu_review_alias_version_policy_revision_witness_fixture.json",
+  "prior_blob": "9d1052b4dd7d134b3212b58b8275a56def2eabcb",
+  "expected_context": {
+    "policy_revision": "R332",
+    "receipt_schema": 1,
+    "source_kind": "fixture"
+  },
+  "cases": [
+    "canonical",
+    "extra-field",
+    "missing-field",
+    "null-field",
+    "alias-key",
+    "wrong-blob",
+    "bool-schema",
+    "raw-mutation",
+    "revision-alias",
+    "context-missing"
+  ],
+  "expected": {
+    "cases": 10,
+    "bytes_exact": 9,
+    "field_set_exact": 6,
+    "typed_context_exact": 2,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

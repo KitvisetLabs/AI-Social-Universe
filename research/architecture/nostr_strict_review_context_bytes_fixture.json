@@ -1,0 +1,96 @@
+{
+  "actual_context": null,
+  "cases": [
+    {
+      "id": "valid",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "duplicate",
+      "initial": "{\"purpose\":\"training\",\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "wrong_type",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":[\"reviewer\"],\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "extra",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\",\"scope\":\"all\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "changed",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"relay\"}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "malformed",
+      "initial": "{",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

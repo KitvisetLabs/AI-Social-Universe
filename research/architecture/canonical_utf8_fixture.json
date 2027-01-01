@@ -1,0 +1,133 @@
+{
+  "id": "AISU-R15",
+  "status": "cross-language serialization conformance subset only, fabricated events not signed",
+  "source": {
+    "creator": "NIPs contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/01.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "license": "Public domain per pinned README; original Python/JS code",
+    "accessed": "2026-12-29",
+    "point": "NIP-01 ID serialization compact UTF-8 six-element array and specified character escapes"
+  },
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-DS-TRIAD",
+      "creator": "Theravāda Abhidhamma canon; Bhikkhu Sujato (translator)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds1.1.html",
+      "locator": "Dhammasaṅgaṇī 1.1.1 Kusalattika; 1.1.17–18 arising/past triads",
+      "version": "2014 translation, SuttaCentral 2016 archived snapshot; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly CC0; Pali edition linked as reference, edition-specific rights separate; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "Doctrinal classification of skilful, unskilful and undesignated phenomena; distinct temporal categories. The latter are not modern unknown data labels."
+    },
+    "use": "Distinguish analytical categories; source literal text and translated/normalized text may differ. Not protocol proof."
+  },
+  "cases": [
+    {
+      "id": "ascii",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "plain ascii"
+      }
+    },
+    {
+      "id": "thai",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "ภาษาไทยและข้อมูล"
+      }
+    },
+    {
+      "id": "emoji",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "a😀b"
+      }
+    },
+    {
+      "id": "escapes",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "quote\"slash\\line\nreturn\rtab\tback\bform\f"
+      }
+    },
+    {
+      "id": "nfc",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "café"
+      }
+    },
+    {
+      "id": "nfd",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "café"
+      }
+    },
+    {
+      "id": "unicode_separators",
+      "event": {
+        "pubkey": "0000000000000000000000000000000000000000000000000000000000000000",
+        "created_at": 1700000000,
+        "kind": 1,
+        "tags": [
+          [
+            "t",
+            "synthetic"
+          ]
+        ],
+        "content": "line and paragraph"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "actual_authority": null,
+  "cases": [
+    {
+      "id": "fresh",
+      "age": 8,
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "date": 0,
+      "expect": {
+        "same_bytes": true,
+        "header_age": 8,
+        "corrected_age": 9,
+        "fixture_fresh": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "delay_boundary",
+      "age": 8,
+      "request": 0,
+      "response": 2,
+      "now": 2,
+      "date": 0,
+      "expect": {
+        "same_bytes": true,
+        "header_age": 8,
+        "corrected_age": 10,
+        "fixture_fresh": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "residency",
+      "age": 8,
+      "request": 0,
+      "response": 1,
+      "now": 3,
+      "date": 0,
+      "expect": {
+        "same_bytes": true,
+        "header_age": 8,
+        "corrected_age": 11,
+        "fixture_fresh": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "apparent_dominates",
+      "age": 1,
+      "request": 0,
+      "response": 1,
+      "now": 1,
+      "date": -10,
+      "expect": {
+        "same_bytes": true,
+        "header_age": 1,
+        "corrected_age": 11,
+        "fixture_fresh": false,
+        "authority": false
+      }
+    }
+  ]
+}

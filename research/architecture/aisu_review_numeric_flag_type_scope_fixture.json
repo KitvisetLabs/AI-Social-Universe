@@ -1,0 +1,109 @@
+{
+  "round": "AISU-R240",
+  "scope": "synthetic documentary numeric and Boolean type scope",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      }
+    },
+    {
+      "id": "co_boolean_numeric",
+      "candidate": {
+        "n": true,
+        "lower": false,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      },
+      "witness": {
+        "n": true,
+        "lower": false,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      }
+    },
+    {
+      "id": "co_float_numeric",
+      "candidate": {
+        "n": 1,
+        "lower": 0.5,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0.5,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      }
+    },
+    {
+      "id": "co_numeric_flag",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": 1,
+        "include_upper": 0
+      },
+      "witness": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": 1,
+        "include_upper": 0
+      }
+    },
+    {
+      "id": "both_wrong",
+      "candidate": {
+        "n": true,
+        "lower": false,
+        "upper": 2,
+        "include_lower": 1,
+        "include_upper": 0
+      },
+      "witness": {
+        "n": true,
+        "lower": false,
+        "upper": 2,
+        "include_lower": 1,
+        "include_upper": 0
+      }
+    },
+    {
+      "id": "witness_mixed",
+      "candidate": {
+        "n": 1,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": true,
+        "include_upper": false
+      },
+      "witness": {
+        "n": true,
+        "lower": 0,
+        "upper": 2,
+        "include_lower": 1,
+        "include_upper": false
+      }
+    }
+  ],
+  "actual_authority": null
+}

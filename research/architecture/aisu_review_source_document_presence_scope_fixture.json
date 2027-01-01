@@ -1,0 +1,205 @@
+{
+  "round": "AISU-R228",
+  "scope": "synthetic documentary evidence only",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "witness": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "source_record": "x-v1",
+      "destination_record": "y-v2"
+    },
+    {
+      "id": "missing_source",
+      "candidate": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "witness": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "source_record": null,
+      "destination_record": "y-v2"
+    },
+    {
+      "id": "missing_destination",
+      "candidate": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "witness": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "source_record": "x-v1",
+      "destination_record": null
+    },
+    {
+      "id": "stale_source",
+      "candidate": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "witness": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "source_record": "x-v0",
+      "destination_record": "y-v2"
+    },
+    {
+      "id": "stale_destination",
+      "candidate": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "witness": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "source_record": "x-v1",
+      "destination_record": "y-v1"
+    },
+    {
+      "id": "wrong_witness",
+      "candidate": {
+        "edge": [
+          "a",
+          "b"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "witness": {
+        "edge": [
+          "b",
+          "a"
+        ],
+        "source": [
+          "x",
+          "v1"
+        ],
+        "destination": [
+          "y",
+          "v2"
+        ]
+      },
+      "source_record": "x-v1",
+      "destination_record": "y-v2"
+    }
+  ],
+  "actual_authority": null
+}

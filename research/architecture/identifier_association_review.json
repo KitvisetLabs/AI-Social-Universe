@@ -1,0 +1,104 @@
+{
+  "id": "AISU-R24",
+  "status": "synthetic_identifier_association_review",
+  "source": {
+    "creator": "nostr-protocol NIP contributors",
+    "url": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/05.md",
+    "version": "8b67ed190132be48668d8d0e04384e25f842435c",
+    "rights": "public domain per https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/README.md#license; no upstream examples or code copied",
+    "accessed": "2026-12-29",
+    "point": "Optional kind0 DNS-based association, not identity verification; primary follow reference stays public key, lowercase hex mapping, redirects ignored."
+  },
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified; reference and analogy only",
+    "accessed": "2026-12-29",
+    "use": "Independent conditions and revision of assumptions; not technical proof"
+  },
+  "module_ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M11",
+    "M17"
+  ],
+  "actual": {
+    "domain": null,
+    "profile": null,
+    "signature": null,
+    "http_response": null,
+    "identity_verified": null,
+    "permissions": null
+  },
+  "followed_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "cases": [
+    {
+      "id": "old-map",
+      "name": "lab",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "redirect": false,
+      "expected": "association_shape_only"
+    },
+    {
+      "id": "changed-map",
+      "name": "lab",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "redirect": false,
+      "expected": "hold"
+    },
+    {
+      "id": "different-profile",
+      "name": "lab",
+      "profile_key": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "mapped_key": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "redirect": false,
+      "expected": "association_shape_only"
+    },
+    {
+      "id": "uppercase-key",
+      "name": "lab",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "redirect": false,
+      "expected": "hold"
+    },
+    {
+      "id": "redirect",
+      "name": "lab",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "redirect": true,
+      "expected": "hold"
+    },
+    {
+      "id": "unknown-redirect",
+      "name": "lab",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "redirect": null,
+      "expected": "hold"
+    },
+    {
+      "id": "invalid-local-part",
+      "name": "Lab+",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "redirect": false,
+      "expected": "hold"
+    },
+    {
+      "id": "missing-map",
+      "name": "lab",
+      "profile_key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapped_key": null,
+      "redirect": false,
+      "expected": "hold"
+    }
+  ],
+  "limits": "Only artificial key strings, marks for local-part/map/redirect; no domain resolution, network, trust, key ownership, real identity, signature, follow mutation, authorization, user directory or impersonation evidence. Map match does not imply proof of actual person/domain, no geographic inference.",
+  "next": "M03 qualified security/privacy review actual protocol and allowed local test endpoint; DNS/TLS/fetch trust boundaries, signed event checks, consent and change behavior; 17 modules remain"
+}

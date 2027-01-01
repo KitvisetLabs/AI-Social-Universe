@@ -1,0 +1,148 @@
+{
+  "id": "AISU-R17",
+  "status": "synthetic provenance review graph, no actual permissions or publication",
+  "sources": [
+    {
+      "creator": "W3C Provenance Working Group, editors Timothy Lebo, Satya Sahoo, Deborah McGuinness",
+      "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+      "version": "W3C Recommendation 30 April 2013, accessed 2026-12-29",
+      "rights": "W3C document copyright and document use terms; independently written concepts only, no ontology/schema copied",
+      "point": "Provenance and derivation/attribution concepts, not PROV-O conformance"
+    },
+    {
+      "creator": "DCMI Usage Board",
+      "url": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
+      "version": "DCMI Recommendation 2020-01-20; accessed 2026-12-29",
+      "rights": "Reference only, no definitions or RDF schema reproduced; source rights retained",
+      "point": "source, version, language, creator, rights and provenance metadata"
+    },
+    {
+      "creator": "KitvisetLabs",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/23a17c27557fa1c7835e88c22d57a0738e29ad8e/research/architecture/module_registry.json",
+      "version": "23a17c27557fa1c7835e88c22d57a0738e29ad8e",
+      "rights": "Apache-2.0 authorized originals; external rights separate",
+      "accessed": "2026-12-29",
+      "point": "M05 education, M06 research, M07 knowledge, M09 dataset, M16 model registry acceptance"
+    }
+  ],
+  "abhidhamma_lens": {
+    "source": {
+      "id": "ABH-DS-TRIAD",
+      "creator": "Theravāda Abhidhamma canon; Bhikkhu Sujato (translator)",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+      "pali_url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/ds1.1.html",
+      "locator": "Dhammasaṅgaṇī 1.1.1 Kusalattika; 1.1.17–18 arising/past triads",
+      "version": "2014 translation, SuttaCentral 2016 archived snapshot; Pāli World Tipiṭaka Edition 2005",
+      "license": "English explicitly CC0; Pali edition linked as reference, edition-specific rights separate; no copied passage",
+      "accessed": "2026-12-29",
+      "paraphrase": "Doctrinal classification of skilful, unskilful and undesignated phenomena; distinct temporal categories. The latter are not modern unknown data labels."
+    },
+    "use": "Classification of source, interpretation, hypothesis and observations; not modern equivalents of Abhidhamma categories."
+  },
+  "objects": [
+    {
+      "id": "SRC",
+      "type": "source_reference",
+      "version": "1",
+      "lang": "th",
+      "creator": "fictional-source",
+      "derived_from": [],
+      "source_rights": "synthetic_reference_only",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "source_reference",
+      "claimed_reproduced": false
+    },
+    {
+      "id": "LESSON",
+      "type": "lesson",
+      "version": "1",
+      "lang": "th",
+      "creator": "fictional-author",
+      "derived_from": [
+        "SRC"
+      ],
+      "source_rights": "not_assessed",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "interpretation",
+      "claimed_reproduced": false
+    },
+    {
+      "id": "TRANS",
+      "type": "translation",
+      "version": "1",
+      "lang": "en",
+      "creator": "fictional-translator",
+      "derived_from": [
+        "LESSON"
+      ],
+      "source_rights": "not_assessed",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "interpretation",
+      "claimed_reproduced": false
+    },
+    {
+      "id": "HYP",
+      "type": "research_claim",
+      "version": "1",
+      "lang": "th",
+      "creator": "fictional-team",
+      "derived_from": [
+        "SRC"
+      ],
+      "source_rights": "not_assessed",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "hypothesis",
+      "claimed_reproduced": false
+    },
+    {
+      "id": "RESULT",
+      "type": "research_record",
+      "version": "1",
+      "lang": "th",
+      "creator": "fictional-team",
+      "derived_from": [
+        "HYP"
+      ],
+      "source_rights": "not_assessed",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "synthetic_result",
+      "claimed_reproduced": false
+    },
+    {
+      "id": "DATA",
+      "type": "dataset_card",
+      "version": "1",
+      "lang": "en",
+      "creator": "fictional-team",
+      "derived_from": [
+        "RESULT"
+      ],
+      "source_rights": "not_assessed",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "synthetic_metadata",
+      "claimed_reproduced": false
+    },
+    {
+      "id": "MODEL",
+      "type": "model_card",
+      "version": "1",
+      "lang": "en",
+      "creator": "fictional-team",
+      "derived_from": [
+        "DATA"
+      ],
+      "source_rights": "not_assessed",
+      "read_consent": "not_assessed",
+      "training_consent": "not_assessed",
+      "evidence_kind": "synthetic_metadata",
+      "claimed_reproduced": false
+    }
+  ],
+  "publication_requested": false
+}

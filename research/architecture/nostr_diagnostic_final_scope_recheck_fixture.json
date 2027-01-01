@@ -1,0 +1,101 @@
+{
+  "actual_final_consent": null,
+  "cases": [
+    {
+      "id": "current",
+      "change": "none",
+      "first_p": "review",
+      "final_p": "review",
+      "first_r": "r1",
+      "final_r": "r1",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "purpose changed",
+      "change": "none",
+      "first_p": "review",
+      "final_p": "train",
+      "first_r": "r1",
+      "final_r": "r1",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "recipient changed",
+      "change": "none",
+      "first_p": "review",
+      "final_p": "review",
+      "first_r": "r1",
+      "final_r": "r2",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "revoked",
+      "change": "none",
+      "first_p": "review",
+      "final_p": "review",
+      "first_r": "r1",
+      "final_r": "r1",
+      "permit": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "file replaced",
+      "change": "replace",
+      "first_p": "review",
+      "final_p": "review",
+      "first_r": "r1",
+      "final_r": "r1",
+      "permit": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown final",
+      "change": "none",
+      "first_p": "review",
+      "final_p": "review",
+      "first_r": "r1",
+      "final_r": "r1",
+      "permit": null,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

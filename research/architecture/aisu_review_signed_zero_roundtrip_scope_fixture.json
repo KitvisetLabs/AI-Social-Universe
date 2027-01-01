@@ -1,0 +1,31 @@
+{
+  "round": "AISU-R244",
+  "scope": "synthetic documentary signed-zero lexical and type policy",
+  "cases": [
+    {
+      "id": "case1",
+      "raw": "{\"n\":0}"
+    },
+    {
+      "id": "case2",
+      "raw": "{\"n\":-0}"
+    },
+    {
+      "id": "case3",
+      "raw": "{\"n\":0.0}"
+    },
+    {
+      "id": "case4",
+      "raw": "{\"n\":-0.0}"
+    },
+    {
+      "id": "case5",
+      "raw": "{\"n\":0e0}"
+    },
+    {
+      "id": "case6",
+      "raw": "{\"n\":-0e0}"
+    }
+  ],
+  "actual_authority": null
+}

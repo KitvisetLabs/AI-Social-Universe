@@ -1,0 +1,43 @@
+{
+  "scope": "Synthetic raw JSON nested duplicate controls",
+  "prior_path": "research/architecture/aisu_review_utf8_nested_manifest_schema_fixture.json",
+  "prior_blob": "9759f0339107e2f4e300f70c3b41f6ae3db9eac4",
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "duplicate-top",
+      "raw": "{\"document\":\"synthetic-frame\",\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "duplicate-segment",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "duplicate-range",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "escaped-duplicate",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":0,\"st\\u0061rt\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "conflict-lastwins",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"start\":9,\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    },
+    {
+      "id": "unknown-field",
+      "raw": "{\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"segments\":[{\"index\":0,\"label\":\"prefix\",\"range\":{\"other\":0,\"start\":0,\"end\":3}},{\"index\":1,\"label\":\"annotation\",\"range\":{\"start\":3,\"end\":8}},{\"index\":2,\"label\":\"separator\",\"range\":{\"start\":8,\"end\":9}},{\"index\":3,\"label\":\"suffix\",\"range\":{\"start\":9,\"end\":11}}]}"
+    }
+  ],
+  "expected": {
+    "lastwins_equal": 6,
+    "recursive_unique": 2,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

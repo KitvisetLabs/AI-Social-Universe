@@ -1,0 +1,27 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "expected",
+      "target": "a",
+      "expect": {
+        "bytes_match": true,
+        "origin_match": true,
+        "observed": true,
+        "identity": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "different_origin_same_bytes",
+      "target": "b",
+      "expect": {
+        "bytes_match": true,
+        "origin_match": false,
+        "observed": false,
+        "identity": false,
+        "authority": false
+      }
+    }
+  ]
+}

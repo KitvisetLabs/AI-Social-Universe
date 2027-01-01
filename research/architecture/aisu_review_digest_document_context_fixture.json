@@ -1,0 +1,64 @@
+{
+  "scope": "Synthetic document identity and revision context only",
+  "source_path": "research/architecture/aisu_review_projection_witness_preservation_fixture.json",
+  "expected": {
+    "document": "review-doc-A",
+    "revision": "r253",
+    "purpose": "review-note",
+    "git_blob": "18a92e16a02433e3a15cab1b41c2de27d7e173f8"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "document": "review-doc-A",
+      "revision": "r253",
+      "purpose": "review-note",
+      "transform": "none"
+    },
+    {
+      "id": "other-document",
+      "document": "review-doc-B",
+      "revision": "r253",
+      "purpose": "review-note",
+      "transform": "none"
+    },
+    {
+      "id": "other-revision",
+      "document": "review-doc-A",
+      "revision": "r254",
+      "purpose": "review-note",
+      "transform": "none"
+    },
+    {
+      "id": "other-purpose",
+      "document": "review-doc-A",
+      "revision": "r253",
+      "purpose": "archive-note",
+      "transform": "none"
+    },
+    {
+      "id": "new-bytes",
+      "document": "review-doc-A",
+      "revision": "r253",
+      "purpose": "review-note",
+      "transform": "append"
+    },
+    {
+      "id": "other-document-revision",
+      "document": "review-doc-B",
+      "revision": "r254",
+      "purpose": "review-note",
+      "transform": "none"
+    }
+  ],
+  "expected_counts": {
+    "digest": 5,
+    "document": 4,
+    "revision": 4,
+    "purpose": 5,
+    "all": 1
+  },
+  "actual_authority": null,
+  "actual_permission": null,
+  "actual_deployment": null
+}

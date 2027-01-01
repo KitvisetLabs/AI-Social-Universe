@@ -1,0 +1,97 @@
+{
+  "round": "AISU-R237",
+  "scope": "synthetic documentary bounds only",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": {
+        "n": 1,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 2
+      },
+      "witness": {
+        "n": 1,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 2
+      }
+    },
+    {
+      "id": "co_wide",
+      "candidate": {
+        "n": 3,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 3
+      },
+      "witness": {
+        "n": 3,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 3
+      }
+    },
+    {
+      "id": "co_narrow",
+      "candidate": {
+        "n": 1,
+        "unit": "items",
+        "declared_min": 1,
+        "declared_max": 1
+      },
+      "witness": {
+        "n": 1,
+        "unit": "items",
+        "declared_min": 1,
+        "declared_max": 1
+      }
+    },
+    {
+      "id": "value_outside",
+      "candidate": {
+        "n": 3,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 2
+      },
+      "witness": {
+        "n": 3,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 2
+      }
+    },
+    {
+      "id": "wrong_unit",
+      "candidate": {
+        "n": 1,
+        "unit": "seconds",
+        "declared_min": 0,
+        "declared_max": 2
+      },
+      "witness": {
+        "n": 1,
+        "unit": "seconds",
+        "declared_min": 0,
+        "declared_max": 2
+      }
+    },
+    {
+      "id": "witness_wide",
+      "candidate": {
+        "n": 1,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 2
+      },
+      "witness": {
+        "n": 1,
+        "unit": "items",
+        "declared_min": 0,
+        "declared_max": 3
+      }
+    }
+  ],
+  "actual_authority": null
+}

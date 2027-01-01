@@ -1,0 +1,53 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "exact",
+      "revision": "review-v1",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "observation_match": true,
+        "revision_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "old",
+      "revision": "review-v0",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "observation_match": true,
+        "revision_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future",
+      "revision": "review-v2",
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "observation_match": true,
+        "revision_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "revision": null,
+      "expect": {
+        "same_http_bytes": true,
+        "upper_age": 9,
+        "observation_match": true,
+        "revision_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "scope": "Synthetic documentary predecessor/successor witness labels, not actual content migration",
+  "expected_edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "prev": "w1",
+      "next": "w2",
+      "ref": "M1"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "prev": "w2",
+      "next": "w3",
+      "ref": "M2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w1",
+          "next": "w2",
+          "ref": "M1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w2",
+          "next": "w3",
+          "ref": "M2"
+        }
+      ]
+    },
+    {
+      "id": "broken-link",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w1",
+          "next": "w9",
+          "ref": "M1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w2",
+          "next": "w3",
+          "ref": "M2"
+        }
+      ]
+    },
+    {
+      "id": "self-replaced-middle",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w1",
+          "next": "w9",
+          "ref": "M1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w9",
+          "next": "w3",
+          "ref": "M2"
+        }
+      ]
+    },
+    {
+      "id": "wrong-start",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w0",
+          "next": "w2",
+          "ref": "M1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w2",
+          "next": "w3",
+          "ref": "M2"
+        }
+      ]
+    },
+    {
+      "id": "wrong-end",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w1",
+          "next": "w2",
+          "ref": "M1"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w2",
+          "next": "w4",
+          "ref": "M2"
+        }
+      ]
+    },
+    {
+      "id": "reversed",
+      "edges": [
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w2",
+          "next": "w3",
+          "ref": "M2"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w1",
+          "next": "w2",
+          "ref": "M1"
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "edges": [
+        {
+          "from": 1,
+          "to": 3,
+          "prev": "w1",
+          "next": "w3",
+          "ref": "M-skip"
+        }
+      ]
+    },
+    {
+      "id": "wrong-ref",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "prev": "w1",
+          "next": "w2",
+          "ref": "M9"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "prev": "w2",
+          "next": "w3",
+          "ref": "M2"
+        }
+      ]
+    }
+  ],
+  "expected_counts": {
+    "ordered_endpoints": 6,
+    "linked_adjacent": 5,
+    "ordered_pins": 2,
+    "strict_chain": 1
+  },
+  "actual_compatibility": null,
+  "actual_migration": null,
+  "actual_authority": null
+}

@@ -1,0 +1,77 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/18.md",
+  "status": "synthetic_only",
+  "actual_site_values": null,
+  "cases": [
+    {
+      "id": "protected_reference",
+      "kind": 6,
+      "original_kind": 1,
+      "protected": true,
+      "content": "",
+      "e_relay": true,
+      "coordinate": false,
+      "expect": "reference_shape_only"
+    },
+    {
+      "id": "protected_embedded",
+      "kind": 6,
+      "original_kind": 1,
+      "protected": true,
+      "content": "synthetic",
+      "e_relay": true,
+      "coordinate": false,
+      "expect": "hold_protected_embed"
+    },
+    {
+      "id": "missing_e_relay",
+      "kind": 6,
+      "original_kind": 1,
+      "protected": true,
+      "content": "",
+      "e_relay": false,
+      "coordinate": false,
+      "expect": "hold_reference"
+    },
+    {
+      "id": "wrong_kind",
+      "kind": 6,
+      "original_kind": 30402,
+      "protected": true,
+      "content": "",
+      "e_relay": true,
+      "coordinate": true,
+      "expect": "hold_kind"
+    },
+    {
+      "id": "generic_protected_coordinate",
+      "kind": 16,
+      "original_kind": 30402,
+      "protected": true,
+      "content": "",
+      "e_relay": true,
+      "coordinate": true,
+      "expect": "reference_shape_only"
+    },
+    {
+      "id": "generic_ambiguous_version",
+      "kind": 16,
+      "original_kind": 30402,
+      "protected": true,
+      "content": "",
+      "e_relay": true,
+      "coordinate": false,
+      "expect": "hold_spec_conflict"
+    },
+    {
+      "id": "public_notes",
+      "kind": 6,
+      "original_kind": 1,
+      "protected": false,
+      "content": "synthetic",
+      "e_relay": true,
+      "coordinate": false,
+      "expect": "unprotected_shape_only"
+    }
+  ]
+}

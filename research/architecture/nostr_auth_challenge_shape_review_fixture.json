@@ -1,0 +1,91 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/42.md",
+  "status": "synthetic_labels",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "matching_shape",
+      "kind": 22242,
+      "now": 1000,
+      "time": 999,
+      "connected": true,
+      "current": "dummy-A",
+      "event": "dummy-A",
+      "relay": "test-A",
+      "event_relay": "test-A",
+      "expect": "shape_only"
+    },
+    {
+      "id": "old_challenge",
+      "kind": 22242,
+      "now": 1000,
+      "time": 999,
+      "connected": true,
+      "current": "dummy-B",
+      "event": "dummy-A",
+      "relay": "test-A",
+      "event_relay": "test-A",
+      "expect": "hold"
+    },
+    {
+      "id": "other_relay",
+      "kind": 22242,
+      "now": 1000,
+      "time": 999,
+      "connected": true,
+      "current": "dummy-A",
+      "event": "dummy-A",
+      "relay": "test-A",
+      "event_relay": "test-B",
+      "expect": "hold"
+    },
+    {
+      "id": "closed_connection",
+      "kind": 22242,
+      "now": 1000,
+      "time": 999,
+      "connected": false,
+      "current": "dummy-A",
+      "event": "dummy-A",
+      "relay": "test-A",
+      "event_relay": "test-A",
+      "expect": "hold"
+    },
+    {
+      "id": "stale",
+      "kind": 22242,
+      "now": 1000,
+      "time": 399,
+      "connected": true,
+      "current": "dummy-A",
+      "event": "dummy-A",
+      "relay": "test-A",
+      "event_relay": "test-A",
+      "expect": "hold"
+    },
+    {
+      "id": "wrong_kind",
+      "kind": 1,
+      "now": 1000,
+      "time": 999,
+      "connected": true,
+      "current": "dummy-A",
+      "event": "dummy-A",
+      "relay": "test-A",
+      "event_relay": "test-A",
+      "expect": "hold"
+    },
+    {
+      "id": "missing_challenge",
+      "kind": 22242,
+      "now": 1000,
+      "time": 999,
+      "connected": true,
+      "current": null,
+      "event": null,
+      "relay": "test-A",
+      "event_relay": "test-A",
+      "expect": "hold"
+    }
+  ]
+}

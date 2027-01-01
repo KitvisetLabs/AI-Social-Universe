@@ -1,0 +1,45 @@
+{
+  "actual_public_service": null,
+  "cases": [
+    {
+      "id": "valid",
+      "current": true,
+      "noncoercive": true,
+      "review_purpose": true,
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked",
+      "current": false,
+      "noncoercive": true,
+      "review_purpose": true,
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_purpose",
+      "current": true,
+      "noncoercive": true,
+      "review_purpose": false,
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "coercion",
+      "current": true,
+      "noncoercive": false,
+      "review_purpose": true,
+      "expect": {
+        "status": "hold",
+        "authority": false
+      }
+    }
+  ]
+}

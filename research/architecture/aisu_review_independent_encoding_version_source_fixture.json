@@ -1,0 +1,34 @@
+{
+  "scope": "Synthetic digest encoding version and independent source context, no real authorization",
+  "prior_path": "research/architecture/aisu_review_independent_digest_encoding_context_fixture.json",
+  "prior_blob": "f8c4a9f545df3577183c16a5f3678efc4bc588be",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "expected_encoding": "hex-lower-v1",
+  "encoding_version": 1,
+  "cases": [
+    "canonical",
+    "version-bool",
+    "version-float",
+    "version-string",
+    "wrong-encoding",
+    "missing-encoding",
+    "wrong-source",
+    "extra-field",
+    "uppercase-digest",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "exact_header": 3,
+    "exact_digest": 9,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

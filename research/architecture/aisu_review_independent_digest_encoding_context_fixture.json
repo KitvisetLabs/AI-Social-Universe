@@ -1,0 +1,34 @@
+{
+  "scope": "Synthetic digest encoding declaration, exact textual claim vs decoded payload equality",
+  "prior_path": "research/architecture/aisu_review_independent_receipt_digest_value_type_fixture.json",
+  "prior_blob": "a75cb5f10653deab3622583e3f8526168f87b6db",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "expected_encoding": "hex-lower-v1",
+  "cases": [
+    "canonical",
+    "base64-declared",
+    "base64-mislabeled",
+    "uppercase",
+    "trailing-space",
+    "wrong-digest",
+    "missing-encoding",
+    "alias-encoding",
+    "body-mutated",
+    "bytes-value"
+  ],
+  "expected": {
+    "cases": 10,
+    "decoded_digest_equal": 5,
+    "encoding_exact": 7,
+    "text_exact": 4,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

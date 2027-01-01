@@ -24,3 +24,1670 @@ jobs:
         run: python scripts/open_source_guard.py
       - name: Run offline Nostr research fixture tests
         run: python -m unittest discover -s scripts -p 'test_aisu_nostr_fixture.py' -v
+      - name: Check whole-system research module traceability
+        run: |
+          python scripts/validate_module_registry.py
+          python -m unittest discover -s scripts -p 'test_module_registry.py' -v
+      - name: Check offline interface review matrix
+        run: |
+          python scripts/analyze_interface_review.py
+          python -m unittest discover -s scripts -p 'test_interface_review.py' -v
+      - name: Test synthetic WordPress host-local identity and record shape
+        run: |
+          python scripts/analyze_wordpress_host_shape.py
+          python -m unittest discover -s scripts -p 'test_wordpress_host_shape.py' -v
+      - name: Validate Abhidhamma research crosswalk and artificial fee comparison
+        run: |
+          python scripts/analyze_abhidhamma_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_abhidhamma_crosswalk.py' -v
+      - name: Check offline NIP-01 filter subset
+        run: |
+          python scripts/analyze_nostr_filter_subset.py
+          python -m unittest discover -s scripts -p 'test_nostr_filter_subset.py' -v
+      - name: Check offline NIP-01 subscription lifecycle
+        run: |
+          python scripts/analyze_nostr_subscription_lifecycle.py
+          python -m unittest discover -s scripts -p 'test_nostr_subscription_lifecycle.py' -v
+      - name: Check NIP-01 offline event selection subset
+        run: |
+          python scripts/analyze_nostr_event_selection.py
+          python -m unittest discover -s scripts -p 'test_nostr_event_selection.py' -v
+      - name: Check artificial WordPress comment relationship graph
+        run: |
+          python scripts/analyze_wordpress_comment_graph.py
+          python -m unittest discover -s scripts -p 'test_wordpress_comment_graph.py' -v
+      - name: Check synthetic NIP-10 marked thread subset
+        run: |
+          python scripts/analyze_nostr_marked_thread.py
+          python -m unittest discover -s scripts -p 'test_nostr_marked_thread.py' -v
+      - name: Check composed offline WordPress-Nostr mapping review
+        run: |
+          python scripts/analyze_wp_nostr_mapping.py
+          python -m unittest discover -s scripts -p 'test_wp_nostr_mapping.py' -v
+      - name: Verify official BIP340 public test vectors using demonstration code only
+        run: python -m unittest discover -s scripts -p 'test_bip340_public_vectors.py' -v
+      - name: Verify event binding with actual public BIP340 negative controls
+        run: python -m unittest discover -s scripts -p 'test_nostr_event_binding.py' -v
+      - name: Compare NIP-01 canonical bytes across Node and Python
+        run: |
+          node --version
+          python scripts/analyze_nip01_canonical_utf8.py
+          python -m unittest discover -s scripts -p 'test_nip01_canonical_utf8.py' -v
+      - name: Compare PHP and canonical NIP-01 serialization controls
+        run: |
+          php --version
+          python scripts/analyze_php_nip01_utf8.py
+          python -m unittest discover -s scripts -p 'test_php_nip01_utf8.py' -v
+      - name: Check synthetic research and education provenance graph
+        run: |
+          python scripts/analyze_provenance_review.py
+          python -m unittest discover -s scripts -p 'test_provenance_review.py' -v
+      - name: Check independent synthetic knowledge-use constraints
+        run: |
+          python scripts/analyze_knowledge_use_review.py
+          python -m unittest discover -s scripts -p 'test_knowledge_use_review.py' -v
+      - name: Check synthetic host accounting consistency and duplicate controls
+        run: |
+          python scripts/analyze_reconciliation_review.py
+          python -m unittest discover -s scripts -p 'test_reconciliation_review.py' -v
+      - name: Check synthetic basic language filtering and unknown controls
+        run: |
+          python scripts/analyze_language_filter_review.py
+          python -m unittest discover -s scripts -p 'test_language_filter_review.py' -v
+      - name: Check synthetic timestamp and offset provenance controls
+        run: |
+          python scripts/analyze_timestamp_review.py
+          python -m unittest discover -s scripts -p 'test_timestamp_review.py' -v
+      - name: Check nominal capacity units and nonallocation controls
+        run: |
+          python scripts/analyze_capacity_unit_review.py
+          python -m unittest discover -s scripts -p 'test_capacity_unit_review.py' -v
+      - name: Check synthetic messaging evidence markers without secure authorization
+        run: |
+          python scripts/analyze_messaging_boundary_review.py
+          python -m unittest discover -s scripts -p 'test_messaging_boundary_review.py' -v
+      - name: Check synthetic identifier association without follow reassignment
+        run: |
+          python scripts/analyze_identifier_association_review.py
+          python -m unittest discover -s scripts -p 'test_identifier_association_review.py' -v
+      - name: Check real model license label differences without use approval
+        run: |
+          python scripts/analyze_model_license_review.py
+          python -m unittest discover -s scripts -p 'test_model_license_review.py' -v
+      - name: Check advertised synthetic relay byte and character bounds
+        run: |
+          python scripts/analyze_relay_size_review.py
+          python -m unittest discover -s scripts -p 'test_relay_size_review.py' -v
+      - name: Check synthetic deletion request status without erasure claims
+        run: |
+          python scripts/analyze_deletion_replica_review.py
+          python -m unittest discover -s scripts -p 'test_deletion_replica_review.py' -v
+      - name: Check synthetic WordPress pagination mutation and snapshot gaps
+        run: |
+          python scripts/analyze_pagination_consistency_review.py
+          python -m unittest discover -s scripts -p 'test_pagination_consistency_review.py' -v
+      - name: Check synthetic revision parent and host provenance gates
+        run: |
+          python scripts/analyze_revision_provenance_review.py
+          python -m unittest discover -s scripts -p 'test_revision_provenance_review.py' -v
+      - name: Check reported benchmark scaling and tail latency arithmetic
+        run: |
+          python scripts/analyze_benchmark_tail_review.py
+          python -m unittest discover -s scripts -p 'test_benchmark_tail_review.py' -v
+      - name: Check independent synthetic credential evidence markers
+        run: |
+          python scripts/analyze_credential_evidence_review.py
+          python -m unittest discover -s scripts -p 'test_credential_evidence_review.py' -v
+      - name: Check custom metadata exposure and permissions markers
+        run: |
+          python scripts/analyze_custom_type_meta_review.py
+          python -m unittest discover -s scripts -p 'test_custom_type_meta_review.py' -v
+      - name: Check synthetic research version and translation relations
+        run: |
+          python scripts/analyze_research_relation_review.py
+          python -m unittest discover -s scripts -p 'test_research_relation_review.py' -v
+      - name: Check openapi contract review
+        run: |
+          python scripts/analyze_openapi_contract_review.py
+          python -m unittest discover -s scripts -p 'test_openapi_contract_review.py' -v
+      - name: Check wp plugin release evidence
+        run: |
+          python scripts/analyze_wp_plugin_release_evidence.py
+          python -m unittest discover -s scripts -p 'test_wp_plugin_release_evidence.py' -v
+      - name: Check nostr relay list review
+        run: |
+          python scripts/analyze_nostr_relay_list_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_relay_list_review.py' -v
+      - name: Check nostr file hash review
+        run: |
+          python scripts/analyze_nostr_file_hash_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_file_hash_review.py' -v
+      - name: Check nostr list namespace review
+        run: |
+          python scripts/analyze_nostr_list_namespace_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_list_namespace_review.py' -v
+      - name: Check wp wxr portability review
+        run: |
+          python scripts/analyze_wp_wxr_portability_review.py
+          python -m unittest discover -s scripts -p 'test_wp_wxr_portability_review.py' -v
+      - name: Check wp nostr asset evidence composition
+        run: |
+          python scripts/analyze_wp_nostr_asset_evidence_composition.py
+          python -m unittest discover -s scripts -p 'test_wp_nostr_asset_evidence_composition.py' -v
+      - name: Check nostr asset comment scope review
+        run: |
+          python scripts/analyze_nostr_asset_comment_scope_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_asset_comment_scope_review.py' -v
+      - name: Check combined asset and discussion evidence gates
+        run: |
+          python scripts/analyze_wp_asset_discussion_composition.py
+          python -m unittest discover -s scripts -p 'test_wp_asset_discussion_composition.py' -v
+      - name: Check shared-corpus rights evidence controls
+        run: |
+          python scripts/analyze_lm003_rights_gate_crosswalk.py
+          python -m unittest discover -s scripts -p 'test_lm003_rights_gate_crosswalk.py' -v
+      - name: Check lm017 economic proxy domain
+        run: |
+          python scripts/analyze_lm017_economic_proxy_domain.py
+          python -m unittest discover -s scripts -p 'test_lm017_economic_proxy_domain.py' -v
+      - name: Check nostr classified listing review
+        run: |
+          python scripts/analyze_nostr_classified_listing_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_classified_listing_review.py' -v
+      - name: Check nostr expiring listing review
+        run: |
+          python scripts/analyze_nostr_expiring_listing_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_expiring_listing_review.py' -v
+      - name: Check nostr offer temporal composition
+        run: |
+          python scripts/analyze_nostr_offer_temporal_composition.py
+          python -m unittest discover -s scripts -p 'test_nostr_offer_temporal_composition.py' -v
+      - name: Check nostr protected event review
+        run: |
+          python scripts/analyze_nostr_protected_event_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_protected_event_review.py' -v
+      - name: Check nostr protected repost review
+        run: |
+          python scripts/analyze_nostr_protected_repost_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_protected_repost_review.py' -v
+      - name: Check nostr public bech32 review
+        run: |
+          python scripts/analyze_nostr_public_bech32_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_public_bech32_review.py' -v
+      - name: Check nostr public tlv mutation review
+        run: |
+          python scripts/analyze_nostr_public_tlv_mutation_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_public_tlv_mutation_review.py' -v
+      - name: Check nostr uri public link review
+        run: |
+          python scripts/analyze_nostr_uri_public_link_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_uri_public_link_review.py' -v
+      - name: Check nostr auth challenge shape review
+        run: |
+          python scripts/analyze_nostr_auth_challenge_shape_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_auth_challenge_shape_review.py' -v
+      - name: Check nostr protected auth composition
+        run: |
+          python scripts/analyze_nostr_protected_auth_composition.py
+          python -m unittest discover -s scripts -p 'test_nostr_protected_auth_composition.py' -v
+      - name: Check nostr count overlap review
+        run: |
+          python scripts/analyze_nostr_count_overlap_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_count_overlap_review.py' -v
+      - name: Check lm aisu aggregate status boundary
+        run: |
+          python scripts/analyze_lm_aisu_aggregate_status_boundary.py
+          python -m unittest discover -s scripts -p 'test_lm_aisu_aggregate_status_boundary.py' -v
+      - name: Check lm aisu no authority composition
+        run: |
+          python scripts/analyze_lm_aisu_no_authority_composition.py
+          python -m unittest discover -s scripts -p 'test_lm_aisu_no_authority_composition.py' -v
+      - name: Check nostr relay monitor disagreement
+        run: |
+          python scripts/analyze_nostr_relay_monitor_disagreement.py
+          python -m unittest discover -s scripts -p 'test_nostr_relay_monitor_disagreement.py' -v
+      - name: Check cross project role pin review
+        run: |
+          python scripts/analyze_cross_project_role_pin_review.py
+          python -m unittest discover -s scripts -p 'test_cross_project_role_pin_review.py' -v
+      - name: Check nostr relay role monitor composition
+        run: |
+          python scripts/analyze_nostr_relay_role_monitor_composition.py
+          python -m unittest discover -s scripts -p 'test_nostr_relay_role_monitor_composition.py' -v
+      - name: Check cross project scoped dedupe review
+        run: |
+          python scripts/analyze_cross_project_scoped_dedupe_review.py
+          python -m unittest discover -s scripts -p 'test_cross_project_scoped_dedupe_review.py' -v
+      - name: Check nostr eose scope hint review
+        run: |
+          python scripts/analyze_nostr_eose_scope_hint_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_eose_scope_hint_review.py' -v
+      - name: Check nostr page tie boundary review
+        run: |
+          python scripts/analyze_nostr_page_tie_boundary_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_page_tie_boundary_review.py' -v
+      - name: Check nostr page progress scope review
+        run: |
+          python scripts/analyze_nostr_page_progress_scope_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_page_progress_scope_review.py' -v
+      - name: Check nostr eose progress composition
+        run: |
+          python scripts/analyze_nostr_eose_progress_composition.py
+          python -m unittest discover -s scripts -p 'test_nostr_eose_progress_composition.py' -v
+      - name: Check nostr public signature vs finish review
+        run: |
+          python scripts/analyze_nostr_public_signature_vs_finish_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_public_signature_vs_finish_review.py' -v
+      - name: Check nostr scope manifest receipt review
+        run: |
+          python scripts/analyze_nostr_scope_manifest_receipt_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_scope_manifest_receipt_review.py' -v
+      - name: Check nostr manifest freshness replay
+        run: |
+          python scripts/analyze_nostr_manifest_freshness_replay.py
+          python -m unittest discover -s scripts -p 'test_nostr_manifest_freshness_replay.py' -v
+      - name: Check nostr neutral review status
+        run: |
+          python scripts/analyze_nostr_neutral_review_status.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_review_status.py' -v
+      - name: Check nostr checkpoint corollback boundary
+        run: |
+          python scripts/analyze_nostr_checkpoint_corollback_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_checkpoint_corollback_boundary.py' -v
+      - name: Check nostr neutral independent permit review
+        run: |
+          python scripts/analyze_nostr_neutral_independent_permit_review.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_independent_permit_review.py' -v
+      - name: Check nostr local review challenge replay
+        run: |
+          python scripts/analyze_nostr_local_review_challenge_replay.py
+          python -m unittest discover -s scripts -p 'test_nostr_local_review_challenge_replay.py' -v
+      - name: Check nostr local review ordered history
+        run: |
+          python scripts/analyze_nostr_local_review_ordered_history.py
+          python -m unittest discover -s scripts -p 'test_nostr_local_review_ordered_history.py' -v
+      - name: Check nostr review permission version binding
+        run: |
+          python scripts/analyze_nostr_review_permission_version_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_permission_version_binding.py' -v
+      - name: Check nostr review revocation order boundary
+        run: |
+          python scripts/analyze_nostr_review_revocation_order_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_revocation_order_boundary.py' -v
+      - name: Check nostr review revocation persistence
+        run: |
+          python scripts/analyze_nostr_review_revocation_persistence.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_revocation_persistence.py' -v
+      - name: Check nostr review time content boundary
+        run: |
+          python scripts/analyze_nostr_review_time_content_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_time_content_boundary.py' -v
+      - name: Check nostr review independent current witness
+        run: |
+          python scripts/analyze_nostr_review_independent_current_witness.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_independent_current_witness.py' -v
+      - name: Check nostr review witness independence boundary
+        run: |
+          python scripts/analyze_nostr_review_witness_independence_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_witness_independence_boundary.py' -v
+      - name: Check nostr public neutral witness projection
+        run: |
+          python scripts/analyze_nostr_public_neutral_witness_projection.py
+          python -m unittest discover -s scripts -p 'test_nostr_public_neutral_witness_projection.py' -v
+      - name: Check nostr diagnostic minimum disclosure boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_minimum_disclosure_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_minimum_disclosure_boundary.py' -v
+      - name: Check nostr diagnostic purpose scope boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_purpose_scope_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_purpose_scope_boundary.py' -v
+      - name: Check nostr diagnostic recipient endpoint scope
+        run: |
+          python scripts/analyze_nostr_diagnostic_recipient_endpoint_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_recipient_endpoint_scope.py' -v
+      - name: Check nostr diagnostic source alias boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_source_alias_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_source_alias_boundary.py' -v
+      - name: Check nostr diagnostic source content boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_source_content_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_source_content_boundary.py' -v
+      - name: Check nostr diagnostic file recheck boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_file_recheck_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_file_recheck_boundary.py' -v
+      - name: Check nostr diagnostic final scope recheck
+        run: |
+          python scripts/analyze_nostr_diagnostic_final_scope_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_final_scope_recheck.py' -v
+      - name: Check nostr diagnostic independent peer recheck
+        run: |
+          python scripts/analyze_nostr_diagnostic_independent_peer_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_independent_peer_recheck.py' -v
+      - name: Check nostr diagnostic peer role content binding
+        run: |
+          python scripts/analyze_nostr_diagnostic_peer_role_content_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_peer_role_content_binding.py' -v
+      - name: Check nostr diagnostic nonatomic capture boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_nonatomic_capture_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_nonatomic_capture_boundary.py' -v
+      - name: Check nostr diagnostic capture window scope
+        run: |
+          python scripts/analyze_nostr_diagnostic_capture_window_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_capture_window_scope.py' -v
+      - name: Check nostr diagnostic static window capture adverse
+        run: |
+          python scripts/analyze_nostr_diagnostic_static_window_capture_adverse.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_static_window_capture_adverse.py' -v
+      - name: Check nostr diagnostic window overlap boundary
+        run: |
+          python scripts/analyze_nostr_diagnostic_window_overlap_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_window_overlap_boundary.py' -v
+      - name: Check nostr diagnostic sequential purpose scope
+        run: |
+          python scripts/analyze_nostr_diagnostic_sequential_purpose_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_diagnostic_sequential_purpose_scope.py' -v
+      - name: Check nostr sequential review neutral projection
+        run: |
+          python scripts/analyze_nostr_sequential_review_neutral_projection.py
+          python -m unittest discover -s scripts -p 'test_nostr_sequential_review_neutral_projection.py' -v
+      - name: Check nostr review exact tuple zero read
+        run: |
+          python scripts/analyze_nostr_review_exact_tuple_zero_read.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_exact_tuple_zero_read.py' -v
+      - name: Check nostr review final tuple zero read
+        run: |
+          python scripts/analyze_nostr_review_final_tuple_zero_read.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_final_tuple_zero_read.py' -v
+      - name: Check nostr exact tuple source recheck
+        run: |
+          python scripts/analyze_nostr_exact_tuple_source_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_exact_tuple_source_recheck.py' -v
+      - name: Check nostr review marker bytes scope
+        run: |
+          python scripts/analyze_nostr_review_marker_bytes_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_review_marker_bytes_scope.py' -v
+      - name: Check nostr marker independent tick scope
+        run: |
+          python scripts/analyze_nostr_marker_independent_tick_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_marker_independent_tick_scope.py' -v
+      - name: Check nostr clock fixture exact bytes
+        run: |
+          python scripts/analyze_nostr_clock_fixture_exact_bytes.py
+          python -m unittest discover -s scripts -p 'test_nostr_clock_fixture_exact_bytes.py' -v
+      - name: Check nostr scope before clock observations
+        run: |
+          python scripts/analyze_nostr_scope_before_clock_observations.py
+          python -m unittest discover -s scripts -p 'test_nostr_scope_before_clock_observations.py' -v
+      - name: Check nostr strict review context bytes
+        run: |
+          python scripts/analyze_nostr_strict_review_context_bytes.py
+          python -m unittest discover -s scripts -p 'test_nostr_strict_review_context_bytes.py' -v
+      - name: Check nostr context receiver epoch binding
+        run: |
+          python scripts/analyze_nostr_context_receiver_epoch_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_context_receiver_epoch_binding.py' -v
+      - name: Check nostr receiver nested epoch record
+        run: |
+          python scripts/analyze_nostr_receiver_nested_epoch_record.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_nested_epoch_record.py' -v
+      - name: Check nostr receiver record terminal clock binding
+        run: |
+          python scripts/analyze_nostr_receiver_record_terminal_clock_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_record_terminal_clock_binding.py' -v
+      - name: Check nostr receiver record encoding scope
+        run: |
+          python scripts/analyze_nostr_receiver_record_encoding_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_record_encoding_scope.py' -v
+      - name: Check nostr receiver byte pin terminal scope
+        run: |
+          python scripts/analyze_nostr_receiver_byte_pin_terminal_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_byte_pin_terminal_scope.py' -v
+      - name: Check nostr receiver independent epoch floor
+        run: |
+          python scripts/analyze_nostr_receiver_independent_epoch_floor.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_independent_epoch_floor.py' -v
+      - name: Check nostr receiver epoch origin scope
+        run: |
+          python scripts/analyze_nostr_receiver_epoch_origin_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_epoch_origin_scope.py' -v
+      - name: Check nostr receiver role common writer boundary
+        run: |
+          python scripts/analyze_nostr_receiver_role_common_writer_boundary.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_role_common_writer_boundary.py' -v
+      - name: Check nostr receiver origin receipt digest binding
+        run: |
+          python scripts/analyze_nostr_receiver_origin_receipt_digest_binding.py
+          python -m unittest discover -s scripts -p 'test_nostr_receiver_origin_receipt_digest_binding.py' -v
+      - name: Check nostr origin receipt review context digest
+        run: |
+          python scripts/analyze_nostr_origin_receipt_review_context_digest.py
+          python -m unittest discover -s scripts -p 'test_nostr_origin_receipt_review_context_digest.py' -v
+      - name: Check nostr versioned origin review receipt
+        run: |
+          python scripts/analyze_nostr_versioned_origin_review_receipt.py
+          python -m unittest discover -s scripts -p 'test_nostr_versioned_origin_review_receipt.py' -v
+      - name: Check nostr versioned review terminal floor scope
+        run: |
+          python scripts/analyze_nostr_versioned_review_terminal_floor_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_versioned_review_terminal_floor_scope.py' -v
+      - name: Check nostr version marker restore scope
+        run: |
+          python scripts/analyze_nostr_version_marker_restore_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_version_marker_restore_scope.py' -v
+      - name: Check nostr restore independent marker identity
+        run: |
+          python scripts/analyze_nostr_restore_independent_marker_identity.py
+          python -m unittest discover -s scripts -p 'test_nostr_restore_independent_marker_identity.py' -v
+      - name: Check nostr restore terminal identity recheck
+        run: |
+          python scripts/analyze_nostr_restore_terminal_identity_recheck.py
+          python -m unittest discover -s scripts -p 'test_nostr_restore_terminal_identity_recheck.py' -v
+      - name: Check nostr terminal same bytes inode replacement
+        run: |
+          python scripts/analyze_nostr_terminal_same_bytes_inode_replacement.py
+          python -m unittest discover -s scripts -p 'test_nostr_terminal_same_bytes_inode_replacement.py' -v
+      - name: Check nostr neutral hold cannot authorize punitive action
+        run: |
+          python scripts/analyze_nostr_neutral_hold_cannot_authorize_punitive_action.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_hold_cannot_authorize_punitive_action.py' -v
+      - name: Check nostr neutral public receipt minimal bytes
+        run: |
+          python scripts/analyze_nostr_neutral_public_receipt_minimal_bytes.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_public_receipt_minimal_bytes.py' -v
+      - name: Check nostr neutral receipt failure scope
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_failure_scope.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_failure_scope.py' -v
+      - name: Check nostr neutral receipt unexpected failure
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_unexpected_failure.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_unexpected_failure.py' -v
+      - name: Check nostr neutral receipt stale output
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_stale_output.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stale_output.py' -v
+      - name: Check nostr neutral receipt partial write
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_partial_write.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_partial_write.py' -v
+      - name: Check nostr neutral receipt staged replace
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_staged_replace.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_staged_replace.py' -v
+      - name: Check nostr neutral receipt stage collision
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_stage_collision.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_collision.py' -v
+      - name: Check nostr neutral receipt stage terminal
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_stage_terminal.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_terminal.py' -v
+      - name: Check nostr neutral receipt stage inode
+        run: |
+          python scripts/analyze_nostr_neutral_receipt_stage_inode.py
+          python -m unittest discover -s scripts -p 'test_nostr_neutral_receipt_stage_inode.py' -v
+      - name: Check aisu loopback host namespace
+        run: |
+          python scripts/analyze_aisu_loopback_host_namespace.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_host_namespace.py' -v
+      - name: Check aisu loopback redirect boundary
+        run: |
+          python scripts/analyze_aisu_loopback_redirect_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_redirect_boundary.py' -v
+      - name: Check aisu loopback redirect header ambiguity
+        run: |
+          python scripts/analyze_aisu_loopback_redirect_header_ambiguity.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_redirect_header_ambiguity.py' -v
+      - name: Check aisu loopback relative redirect scope
+        run: |
+          python scripts/analyze_aisu_loopback_relative_redirect_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_relative_redirect_scope.py' -v
+      - name: Check aisu loopback public content gate
+        run: |
+          python scripts/analyze_aisu_loopback_public_content_gate.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_public_content_gate.py' -v
+      - name: Check aisu loopback bounded receipt length
+        run: |
+          python scripts/analyze_aisu_loopback_bounded_receipt_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_bounded_receipt_length.py' -v
+      - name: Check aisu loopback receipt exact bytes
+        run: |
+          python scripts/analyze_aisu_loopback_receipt_exact_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_receipt_exact_bytes.py' -v
+      - name: Check aisu loopback equal body origin
+        run: |
+          python scripts/analyze_aisu_loopback_equal_body_origin.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_equal_body_origin.py' -v
+      - name: Check aisu loopback equal body route
+        run: |
+          python scripts/analyze_aisu_loopback_equal_body_route.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_equal_body_route.py' -v
+      - name: Check aisu loopback method scope
+        run: |
+          python scripts/analyze_aisu_loopback_method_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_method_scope.py' -v
+      - name: Check aisu loopback conditional receipt
+        run: |
+          python scripts/analyze_aisu_loopback_conditional_receipt.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_conditional_receipt.py' -v
+      - name: Check aisu loopback partial representation
+        run: |
+          python scripts/analyze_aisu_loopback_partial_representation.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_partial_representation.py' -v
+      - name: Check aisu loopback range overlap
+        run: |
+          python scripts/analyze_aisu_loopback_range_overlap.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_overlap.py' -v
+      - name: Check aisu loopback range metadata
+        run: |
+          python scripts/analyze_aisu_loopback_range_metadata.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_metadata.py' -v
+      - name: Check aisu loopback duplicate range
+        run: |
+          python scripts/analyze_aisu_loopback_duplicate_range.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_duplicate_range.py' -v
+      - name: Check aisu loopback range truncation
+        run: |
+          python scripts/analyze_aisu_loopback_range_truncation.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_truncation.py' -v
+      - name: Check aisu loopback range read timeout
+        run: |
+          python scripts/analyze_aisu_loopback_range_read_timeout.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_range_read_timeout.py' -v
+      - name: Check aisu loopback unsatisfied range
+        run: |
+          python scripts/analyze_aisu_loopback_unsatisfied_range.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_unsatisfied_range.py' -v
+      - name: Check aisu loopback if range semantics
+        run: |
+          python scripts/analyze_aisu_loopback_if_range_semantics.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_if_range_semantics.py' -v
+      - name: Check aisu loopback language scope
+        run: |
+          python scripts/analyze_aisu_loopback_language_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_language_scope.py' -v
+      - name: Check aisu loopback coding scope
+        run: |
+          python scripts/analyze_aisu_loopback_coding_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_coding_scope.py' -v
+      - name: Check aisu loopback digest scope
+        run: |
+          python scripts/analyze_aisu_loopback_digest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_digest_scope.py' -v
+      - name: Check aisu loopback digest common writer
+        run: |
+          python scripts/analyze_aisu_loopback_digest_common_writer.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_digest_common_writer.py' -v
+      - name: Check aisu loopback content location scope
+        run: |
+          python scripts/analyze_aisu_loopback_content_location_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_content_location_scope.py' -v
+      - name: Check aisu loopback revision time scope
+        run: |
+          python scripts/analyze_aisu_loopback_revision_time_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_revision_time_scope.py' -v
+      - name: Check aisu loopback cache age boundary
+        run: |
+          python scripts/analyze_aisu_loopback_cache_age_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_age_boundary.py' -v
+      - name: Check aisu loopback cache corrected age
+        run: |
+          python scripts/analyze_aisu_loopback_cache_corrected_age.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_corrected_age.py' -v
+      - name: Check aisu loopback cache clock order
+        run: |
+          python scripts/analyze_aisu_loopback_cache_clock_order.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_clock_order.py' -v
+      - name: Check aisu loopback cache clock interval
+        run: |
+          python scripts/analyze_aisu_loopback_cache_clock_interval.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_clock_interval.py' -v
+      - name: Check aisu loopback cache uncertainty provenance
+        run: |
+          python scripts/analyze_aisu_loopback_cache_uncertainty_provenance.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_uncertainty_provenance.py' -v
+      - name: Check aisu loopback cache observation bytes
+        run: |
+          python scripts/analyze_aisu_loopback_cache_observation_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_bytes.py' -v
+      - name: Check aisu loopback cache observation common writer
+        run: |
+          python scripts/analyze_aisu_loopback_cache_observation_common_writer.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_common_writer.py' -v
+      - name: Check aisu loopback cache observation revision
+        run: |
+          python scripts/analyze_aisu_loopback_cache_observation_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_observation_revision.py' -v
+      - name: Check aisu loopback cache review binding
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_binding.py' -v
+      - name: Check aisu loopback cache review schema
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_schema.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_schema.py' -v
+      - name: Check aisu loopback cache review bounded encoding
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_bounded_encoding.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_bounded_encoding.py' -v
+      - name: Check aisu loopback cache review frozen bytes
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_frozen_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_frozen_bytes.py' -v
+      - name: Check aisu loopback cache review manifest pin
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_manifest_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_manifest_pin.py' -v
+      - name: Check aisu loopback cache review manifest scope
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_manifest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_manifest_scope.py' -v
+      - name: Check aisu loopback cache review challenge scope
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_challenge_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_challenge_scope.py' -v
+      - name: Check aisu loopback cache review challenge state
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_challenge_state.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_challenge_state.py' -v
+      - name: Check aisu loopback cache review state reread
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_state_reread.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_state_reread.py' -v
+      - name: Check aisu loopback cache review restore witness
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_restore_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_restore_witness.py' -v
+      - name: Check aisu loopback cache review witness floor
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_witness_floor.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_witness_floor.py' -v
+      - name: Check aisu loopback cache review floor scope
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_floor_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_floor_scope.py' -v
+      - name: Check aisu loopback cache review floor bytes
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_floor_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_floor_bytes.py' -v
+      - name: Check aisu loopback cache review floor revision
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_floor_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_floor_revision.py' -v
+      - name: Check aisu loopback cache review floor update receipt
+        run: |
+          python scripts/analyze_aisu_loopback_cache_review_floor_update_receipt.py
+          python -m unittest discover -s scripts -p 'test_aisu_loopback_cache_review_floor_update_receipt.py' -v
+      - name: Check aisu review update predecessor anchor
+        run: |
+          python scripts/analyze_aisu_review_update_predecessor_anchor.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_update_predecessor_anchor.py' -v
+      - name: Check aisu review update same revision fork
+        run: |
+          python scripts/analyze_aisu_review_update_same_revision_fork.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_update_same_revision_fork.py' -v
+      - name: Check aisu review fork neutral hold
+        run: |
+          python scripts/analyze_aisu_review_fork_neutral_hold.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_neutral_hold.py' -v
+      - name: Check aisu review fork observer scope
+        run: |
+          python scripts/analyze_aisu_review_fork_observer_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_observer_scope.py' -v
+      - name: Check aisu review fork origin dependency
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_dependency.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_dependency.py' -v
+      - name: Check aisu review fork origin manifest pin
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_manifest_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_manifest_pin.py' -v
+      - name: Check aisu review fork origin manifest update
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_manifest_update.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_manifest_update.py' -v
+      - name: Check aisu review fork origin transition delta
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_transition_delta.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_delta.py' -v
+      - name: Check aisu review fork origin transition review scope
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_transition_review_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_review_scope.py' -v
+      - name: Check aisu review fork origin transition validity
+        run: |
+          python scripts/analyze_aisu_review_fork_origin_transition_validity.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_origin_transition_validity.py' -v
+      - name: Check aisu review fork clock source pin
+        run: |
+          python scripts/analyze_aisu_review_fork_clock_source_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_source_pin.py' -v
+      - name: Check aisu review fork clock pin revision
+        run: |
+          python scripts/analyze_aisu_review_fork_clock_pin_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_pin_revision.py' -v
+      - name: Check aisu review fork clock transition endpoint
+        run: |
+          python scripts/analyze_aisu_review_fork_clock_transition_endpoint.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_clock_transition_endpoint.py' -v
+      - name: Check aisu review fork endpoint context observation
+        run: |
+          python scripts/analyze_aisu_review_fork_endpoint_context_observation.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_endpoint_context_observation.py' -v
+      - name: Check aisu review fork observation time receipt pin
+        run: |
+          python scripts/analyze_aisu_review_fork_observation_time_receipt_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_time_receipt_pin.py' -v
+      - name: Check aisu review fork observation producer revision
+        run: |
+          python scripts/analyze_aisu_review_fork_observation_producer_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_fork_observation_producer_revision.py' -v
+      - name: Check aisu observation producer transition receipt
+        run: |
+          python scripts/analyze_aisu_observation_producer_transition_receipt.py
+          python -m unittest discover -s scripts -p 'test_aisu_observation_producer_transition_receipt.py' -v
+      - name: Check aisu transition review window
+        run: |
+          python scripts/analyze_aisu_transition_review_window.py
+          python -m unittest discover -s scripts -p 'test_aisu_transition_review_window.py' -v
+      - name: Check aisu transition review clock provenance
+        run: |
+          python scripts/analyze_aisu_transition_review_clock_provenance.py
+          python -m unittest discover -s scripts -p 'test_aisu_transition_review_clock_provenance.py' -v
+      - name: Check aisu review clock revision transition
+        run: |
+          python scripts/analyze_aisu_review_clock_revision_transition.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_clock_revision_transition.py' -v
+      - name: Check aisu review clock retained history
+        run: |
+          python scripts/analyze_aisu_review_clock_retained_history.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_clock_retained_history.py' -v
+      - name: Check aisu review history common writer boundary
+        run: |
+          python scripts/analyze_aisu_review_history_common_writer_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_history_common_writer_boundary.py' -v
+      - name: Check aisu review persisted witness lifecycle
+        run: |
+          python scripts/analyze_aisu_review_persisted_witness_lifecycle.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_persisted_witness_lifecycle.py' -v
+      - name: Check aisu review witness sampling transient
+        run: |
+          python scripts/analyze_aisu_review_witness_sampling_transient.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_witness_sampling_transient.py' -v
+      - name: Check aisu review sample timestamp provenance
+        run: |
+          python scripts/analyze_aisu_review_sample_timestamp_provenance.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_sample_timestamp_provenance.py' -v
+      - name: Check aisu review capture receipt exact pin
+        run: |
+          python scripts/analyze_aisu_review_capture_receipt_exact_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_receipt_exact_pin.py' -v
+      - name: Check aisu review capture source coreplacement
+        run: |
+          python scripts/analyze_aisu_review_capture_source_coreplacement.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_source_coreplacement.py' -v
+      - name: Check aisu review capture replay lifecycle
+        run: |
+          python scripts/analyze_aisu_review_capture_replay_lifecycle.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_replay_lifecycle.py' -v
+      - name: Check aisu review capture epoch rollover
+        run: |
+          python scripts/analyze_aisu_review_capture_epoch_rollover.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_rollover.py' -v
+      - name: Check aisu review capture epoch source transition
+        run: |
+          python scripts/analyze_aisu_review_capture_epoch_source_transition.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_capture_epoch_source_transition.py' -v
+      - name: Check aisu review membership receipt lifecycle
+        run: |
+          python scripts/analyze_aisu_review_membership_receipt_lifecycle.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_membership_receipt_lifecycle.py' -v
+
+      - name: Check aisu review membership witness rollback
+        run: |
+          python scripts/analyze_aisu_review_membership_witness_rollback.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_membership_witness_rollback.py' -v
+
+      - name: Check aisu review membership event manifest
+        run: |
+          python scripts/analyze_aisu_review_membership_event_manifest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_membership_event_manifest.py' -v
+
+      - name: Check aisu review event window absence
+        run: |
+          python scripts/analyze_aisu_review_event_window_absence.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_event_window_absence.py' -v
+
+      - name: Check aisu review event window scope pin
+        run: |
+          python scripts/analyze_aisu_review_event_window_scope_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_event_window_scope_pin.py' -v
+
+      - name: Check aisu review adjacent window coverage
+        run: |
+          python scripts/analyze_aisu_review_adjacent_window_coverage.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_adjacent_window_coverage.py' -v
+
+      - name: Check aisu review boundary event attribution
+        run: |
+          python scripts/analyze_aisu_review_boundary_event_attribution.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_boundary_event_attribution.py' -v
+
+      - name: Check aisu review scoped event identity
+        run: |
+          python scripts/analyze_aisu_review_scoped_event_identity.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_scoped_event_identity.py' -v
+
+      - name: Check aisu review namespace key collision
+        run: |
+          python scripts/analyze_aisu_review_namespace_key_collision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_namespace_key_collision.py' -v
+
+      - name: Check aisu review opaque id version scope
+        run: |
+          python scripts/analyze_aisu_review_opaque_id_version_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_opaque_id_version_scope.py' -v
+
+      - name: Check aisu review scope version succession
+        run: |
+          python scripts/analyze_aisu_review_scope_version_succession.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_scope_version_succession.py' -v
+
+      - name: Check aisu review scope transition record presence
+        run: |
+          python scripts/analyze_aisu_review_scope_transition_record_presence.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_scope_transition_record_presence.py' -v
+
+      - name: Check aisu review scope translation manifest
+        run: |
+          python scripts/analyze_aisu_review_scope_translation_manifest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_scope_translation_manifest.py' -v
+
+      - name: Check aisu review translation route uniqueness
+        run: |
+          python scripts/analyze_aisu_review_translation_route_uniqueness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_translation_route_uniqueness.py' -v
+
+      - name: Check aisu review ordered manifest scope
+        run: |
+          python scripts/analyze_aisu_review_ordered_manifest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_ordered_manifest_scope.py' -v
+
+      - name: Check aisu review prefix completion scope
+        run: |
+          python scripts/analyze_aisu_review_prefix_completion_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_prefix_completion_scope.py' -v
+
+      - name: Check aisu review prefix full boundary record
+        run: |
+          python scripts/analyze_aisu_review_prefix_full_boundary_record.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_prefix_full_boundary_record.py' -v
+
+      - name: Check aisu review multi boundary manifest
+        run: |
+          python scripts/analyze_aisu_review_multi_boundary_manifest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_multi_boundary_manifest.py' -v
+
+      - name: Check aisu review boundary context binding
+        run: |
+          python scripts/analyze_aisu_review_boundary_context_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_boundary_context_binding.py' -v
+
+      - name: Check aisu review directional context scope
+        run: |
+          python scripts/analyze_aisu_review_directional_context_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_directional_context_scope.py' -v
+
+      - name: Check aisu review source document presence scope
+        run: |
+          python scripts/analyze_aisu_review_source_document_presence_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_document_presence_scope.py' -v
+
+      - name: Check aisu review document content scope
+        run: |
+          python scripts/analyze_aisu_review_document_content_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_document_content_scope.py' -v
+
+      - name: Check aisu review raw json scope
+        run: |
+          python scripts/analyze_aisu_review_raw_json_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_raw_json_scope.py' -v
+
+      - name: Check aisu review declared representation scope
+        run: |
+          python scripts/analyze_aisu_review_declared_representation_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_declared_representation_scope.py' -v
+
+      - name: Check aisu review field representation scope
+        run: |
+          python scripts/analyze_aisu_review_field_representation_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_field_representation_scope.py' -v
+
+      - name: Check aisu review missing field policy scope
+        run: |
+          python scripts/analyze_aisu_review_missing_field_policy_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_missing_field_policy_scope.py' -v
+
+      - name: Check aisu review null empty typed scope
+        run: |
+          python scripts/analyze_aisu_review_null_empty_typed_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_null_empty_typed_scope.py' -v
+
+      - name: Check aisu review numeric representation scope
+        run: |
+          python scripts/analyze_aisu_review_numeric_representation_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_numeric_representation_scope.py' -v
+
+      - name: Check aisu review numeric unit scope
+        run: |
+          python scripts/analyze_aisu_review_numeric_unit_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_numeric_unit_scope.py' -v
+
+      - name: Check aisu review numeric declaration bounds
+        run: |
+          python scripts/analyze_aisu_review_numeric_declaration_bounds.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_numeric_declaration_bounds.py' -v
+
+      - name: Check aisu review numeric endpoint semantics
+        run: |
+          python scripts/analyze_aisu_review_numeric_endpoint_semantics.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_numeric_endpoint_semantics.py' -v
+
+      - name: Check aisu review endpoint boolean scope
+        run: |
+          python scripts/analyze_aisu_review_endpoint_boolean_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_endpoint_boolean_scope.py' -v
+
+      - name: Check aisu review numeric flag type scope
+        run: |
+          python scripts/analyze_aisu_review_numeric_flag_type_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_numeric_flag_type_scope.py' -v
+
+      - name: Check aisu review decimal parser scope
+        run: |
+          python scripts/analyze_aisu_review_decimal_parser_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_decimal_parser_scope.py' -v
+
+      - name: Check aisu review large integer exact scope
+        run: |
+          python scripts/analyze_aisu_review_large_integer_exact_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_large_integer_exact_scope.py' -v
+
+      - name: Check aisu review decimal roundtrip scope
+        run: |
+          python scripts/analyze_aisu_review_decimal_roundtrip_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_decimal_roundtrip_scope.py' -v
+
+      - name: Check aisu review signed zero roundtrip scope
+        run: |
+          python scripts/analyze_aisu_review_signed_zero_roundtrip_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_signed_zero_roundtrip_scope.py' -v
+
+      - name: Check aisu review signed zero witness scope
+        run: |
+          python scripts/analyze_aisu_review_signed_zero_witness_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_signed_zero_witness_scope.py' -v
+
+      - name: Check aisu review signed token declared type scope
+        run: |
+          python scripts/analyze_aisu_review_signed_token_declared_type_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_signed_token_declared_type_scope.py' -v
+
+      - name: Check aisu review token schema preparse scope
+        run: |
+          python scripts/analyze_aisu_review_token_schema_preparse_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_token_schema_preparse_scope.py' -v
+
+      - name: Check aisu review token whitespace scope
+        run: |
+          python scripts/analyze_aisu_review_token_whitespace_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_token_whitespace_scope.py' -v
+
+      - name: Check aisu review unicode sign scope
+        run: |
+          python scripts/analyze_aisu_review_unicode_sign_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_unicode_sign_scope.py' -v
+
+      - name: Check aisu review unicode label normalization scope
+        run: |
+          python scripts/analyze_aisu_review_unicode_label_normalization_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_unicode_label_normalization_scope.py' -v
+
+      - name: Check aisu review key value normalization scope
+        run: |
+          python scripts/analyze_aisu_review_key_value_normalization_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_key_value_normalization_scope.py' -v
+
+      - name: Check aisu review field key normalization collision
+        run: |
+          python scripts/analyze_aisu_review_field_key_normalization_collision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_field_key_normalization_collision.py' -v
+
+      - name: Check aisu review projection witness preservation
+        run: |
+          python scripts/analyze_aisu_review_projection_witness_preservation.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_projection_witness_preservation.py' -v
+
+      - name: Check aisu review independent digest witness
+        run: |
+          python scripts/analyze_aisu_review_independent_digest_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_witness.py' -v
+
+      - name: Check aisu review digest document context
+        run: |
+          python scripts/analyze_aisu_review_digest_document_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_digest_document_context.py' -v
+
+      - name: Check aisu review context type alias scope
+        run: |
+          python scripts/analyze_aisu_review_context_type_alias_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_context_type_alias_scope.py' -v
+
+      - name: Check aisu review missing null context scope
+        run: |
+          python scripts/analyze_aisu_review_missing_null_context_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_missing_null_context_scope.py' -v
+
+      - name: Check aisu review annotation empty collection scope
+        run: |
+          python scripts/analyze_aisu_review_annotation_empty_collection_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_annotation_empty_collection_scope.py' -v
+
+      - name: Check aisu review annotation member order scope
+        run: |
+          python scripts/analyze_aisu_review_annotation_member_order_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_annotation_member_order_scope.py' -v
+
+      - name: Check aisu review nested member field scope
+        run: |
+          python scripts/analyze_aisu_review_nested_member_field_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_member_field_scope.py' -v
+
+      - name: Check aisu review nested duplicate label scope
+        run: |
+          python scripts/analyze_aisu_review_nested_duplicate_label_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_duplicate_label_scope.py' -v
+
+      - name: Check aisu review nested source label collision
+        run: |
+          python scripts/analyze_aisu_review_nested_source_label_collision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_source_label_collision.py' -v
+
+      - name: Check aisu review source canonicalization collision
+        run: |
+          python scripts/analyze_aisu_review_source_canonicalization_collision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_canonicalization_collision.py' -v
+
+      - name: Check aisu review source delimiter tuple scope
+        run: |
+          python scripts/analyze_aisu_review_source_delimiter_tuple_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_delimiter_tuple_scope.py' -v
+
+      - name: Check aisu review json tuple byte frame scope
+        run: |
+          python scripts/analyze_aisu_review_json_tuple_byte_frame_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_json_tuple_byte_frame_scope.py' -v
+
+      - name: Check aisu review json trailing duplicate scope
+        run: |
+          python scripts/analyze_aisu_review_json_trailing_duplicate_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_json_trailing_duplicate_scope.py' -v
+
+      - name: Check aisu review recursive escaped json names
+        run: |
+          python scripts/analyze_aisu_review_recursive_escaped_json_names.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_recursive_escaped_json_names.py' -v
+
+      - name: Check aisu review nested key normalization policy
+        run: |
+          python scripts/analyze_aisu_review_nested_key_normalization_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_key_normalization_policy.py' -v
+
+      - name: Check aisu review independent mixed normalization policy
+        run: |
+          python scripts/analyze_aisu_review_independent_mixed_normalization_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_mixed_normalization_policy.py' -v
+
+      - name: Check aisu review policy declaration schema scope
+        run: |
+          python scripts/analyze_aisu_review_policy_declaration_schema_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_declaration_schema_scope.py' -v
+
+      - name: Check aisu review policy version unknown fields
+        run: |
+          python scripts/analyze_aisu_review_policy_version_unknown_fields.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_version_unknown_fields.py' -v
+
+      - name: Check aisu review policy migration metadata
+        run: |
+          python scripts/analyze_aisu_review_policy_migration_metadata.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_migration_metadata.py' -v
+
+      - name: Check aisu review migration chain exact edges
+        run: |
+          python scripts/analyze_aisu_review_migration_chain_exact_edges.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_migration_chain_exact_edges.py' -v
+
+      - name: Check aisu review migration edge context binding
+        run: |
+          python scripts/analyze_aisu_review_migration_edge_context_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_migration_edge_context_binding.py' -v
+
+      - name: Check aisu review migration adjacent witness pins
+        run: |
+          python scripts/analyze_aisu_review_migration_adjacent_witness_pins.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_migration_adjacent_witness_pins.py' -v
+
+      - name: Check aisu review edge witness independent blob binding
+        run: |
+          python scripts/analyze_aisu_review_edge_witness_independent_blob_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_edge_witness_independent_blob_binding.py' -v
+
+      - name: Check aisu review witness manifest exact scope
+        run: |
+          python scripts/analyze_aisu_review_witness_manifest_exact_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_witness_manifest_exact_scope.py' -v
+
+      - name: Check aisu review source repository manifest scope
+        run: |
+          python scripts/analyze_aisu_review_source_repository_manifest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_repository_manifest_scope.py' -v
+
+      - name: Check aisu review same blob revision scope
+        run: |
+          python scripts/analyze_aisu_review_same_blob_revision_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_same_blob_revision_scope.py' -v
+
+      - name: Check aisu review same path distinct blob scope
+        run: |
+          python scripts/analyze_aisu_review_same_path_distinct_blob_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_same_path_distinct_blob_scope.py' -v
+
+      - name: Check aisu review workflow prefix mutation scope
+        run: |
+          python scripts/analyze_aisu_review_workflow_prefix_mutation_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_workflow_prefix_mutation_scope.py' -v
+
+      - name: Check aisu review append boundary offset scope
+        run: |
+          python scripts/analyze_aisu_review_append_boundary_offset_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_append_boundary_offset_scope.py' -v
+
+      - name: Check aisu review independent range partition scope
+        run: |
+          python scripts/analyze_aisu_review_independent_range_partition_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_range_partition_scope.py' -v
+
+      - name: Check aisu review segment label digest binding
+        run: |
+          python scripts/analyze_aisu_review_segment_label_digest_binding.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_segment_label_digest_binding.py' -v
+
+      - name: Check aisu review segment envelope digest scope
+        run: |
+          python scripts/analyze_aisu_review_segment_envelope_digest_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_segment_envelope_digest_scope.py' -v
+
+      - name: Check aisu review hash serialization declaration
+        run: |
+          python scripts/analyze_aisu_review_hash_serialization_declaration.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_hash_serialization_declaration.py' -v
+
+      - name: Check aisu review hash declaration schema exact
+        run: |
+          python scripts/analyze_aisu_review_hash_declaration_schema_exact.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_hash_declaration_schema_exact.py' -v
+
+      - name: Check aisu review known protocol version gate
+        run: |
+          python scripts/analyze_aisu_review_known_protocol_version_gate.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_known_protocol_version_gate.py' -v
+
+      - name: Check aisu review independent protocol digest matrix
+        run: |
+          python scripts/analyze_aisu_review_independent_protocol_digest_matrix.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_protocol_digest_matrix.py' -v
+
+      - name: Check aisu review independent matrix duplicate rows
+        run: |
+          python scripts/analyze_aisu_review_independent_matrix_duplicate_rows.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_matrix_duplicate_rows.py' -v
+
+      - name: Check aisu review typed matrix pair aliases
+        run: |
+          python scripts/analyze_aisu_review_typed_matrix_pair_aliases.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_typed_matrix_pair_aliases.py' -v
+
+      - name: Check aisu review matrix source namespace scope
+        run: |
+          python scripts/analyze_aisu_review_matrix_source_namespace_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_matrix_source_namespace_scope.py' -v
+
+      - name: Check aisu review matrix namespace alias scope
+        run: |
+          python scripts/analyze_aisu_review_matrix_namespace_alias_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_matrix_namespace_alias_scope.py' -v
+
+      - name: Check aisu review pinned namespace mapping scope
+        run: |
+          python scripts/analyze_aisu_review_pinned_namespace_mapping_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_pinned_namespace_mapping_scope.py' -v
+
+      - name: Check aisu review raw namespace mapping rows
+        run: |
+          python scripts/analyze_aisu_review_raw_namespace_mapping_rows.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_raw_namespace_mapping_rows.py' -v
+
+      - name: Check aisu review namespace version doc pin
+        run: |
+          python scripts/analyze_aisu_review_namespace_version_doc_pin.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_namespace_version_doc_pin.py' -v
+
+      - name: Check aisu review namespace digest algorithm scope
+        run: |
+          python scripts/analyze_aisu_review_namespace_digest_algorithm_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_namespace_digest_algorithm_scope.py' -v
+
+      - name: Check aisu review namespace raw serialization frame
+        run: |
+          python scripts/analyze_aisu_review_namespace_raw_serialization_frame.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_namespace_raw_serialization_frame.py' -v
+
+      - name: Check aisu review unicode frame offset scope
+        run: |
+          python scripts/analyze_aisu_review_unicode_frame_offset_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_unicode_frame_offset_scope.py' -v
+
+      - name: Check aisu review utf8 segment boundary lengths
+        run: |
+          python scripts/analyze_aisu_review_utf8_segment_boundary_lengths.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_segment_boundary_lengths.py' -v
+
+      - name: Check aisu review utf8 segment content manifest
+        run: |
+          python scripts/analyze_aisu_review_utf8_segment_content_manifest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_segment_content_manifest.py' -v
+
+      - name: Check aisu review utf8 segment digest context
+        run: |
+          python scripts/analyze_aisu_review_utf8_segment_digest_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_segment_digest_context.py' -v
+
+      - name: Check aisu review utf8 typed segment context
+        run: |
+          python scripts/analyze_aisu_review_utf8_typed_segment_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_typed_segment_context.py' -v
+
+      - name: Check aisu review utf8 nested manifest schema
+        run: |
+          python scripts/analyze_aisu_review_utf8_nested_manifest_schema.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_nested_manifest_schema.py' -v
+
+      - name: Check aisu review utf8 nested duplicate fields
+        run: |
+          python scripts/analyze_aisu_review_utf8_nested_duplicate_fields.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_nested_duplicate_fields.py' -v
+
+      - name: Check aisu review utf8 sibling key scope
+        run: |
+          python scripts/analyze_aisu_review_utf8_sibling_key_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_sibling_key_scope.py' -v
+
+      - name: Check aisu review utf8 lexical policy declaration
+        run: |
+          python scripts/analyze_aisu_review_utf8_lexical_policy_declaration.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_lexical_policy_declaration.py' -v
+
+      - name: Check aisu review utf8 policy context witness
+        run: |
+          python scripts/analyze_aisu_review_utf8_policy_context_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_utf8_policy_context_witness.py' -v
+
+      - name: Check aisu review policy declaration schema presence
+        run: |
+          python scripts/analyze_aisu_review_policy_declaration_schema_presence.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_declaration_schema_presence.py' -v
+
+      - name: Check aisu review policy raw revision witness
+        run: |
+          python scripts/analyze_aisu_review_policy_raw_revision_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_raw_revision_witness.py' -v
+
+      - name: Check aisu review policy serialization envelope
+        run: |
+          python scripts/analyze_aisu_review_policy_serialization_envelope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_serialization_envelope.py' -v
+
+      - name: Check aisu review policy digest field schema
+        run: |
+          python scripts/analyze_aisu_review_policy_digest_field_schema.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_digest_field_schema.py' -v
+
+      - name: Check aisu review digest encoding context
+        run: |
+          python scripts/analyze_aisu_review_digest_encoding_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_digest_encoding_context.py' -v
+
+      - name: Check aisu review digest canonical type boundary
+        run: |
+          python scripts/analyze_aisu_review_digest_canonical_type_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_digest_canonical_type_boundary.py' -v
+
+      - name: Check aisu review typed serialization policy
+        run: |
+          python scripts/analyze_aisu_review_typed_serialization_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_typed_serialization_policy.py' -v
+
+      - name: Check aisu review serialization policy key presence
+        run: |
+          python scripts/analyze_aisu_review_serialization_policy_key_presence.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_serialization_policy_key_presence.py' -v
+
+      - name: Check aisu review serialization policy raw duplicate
+        run: |
+          python scripts/analyze_aisu_review_serialization_policy_raw_duplicate.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_serialization_policy_raw_duplicate.py' -v
+
+      - name: Check aisu review nested policy context local keys
+        run: |
+          python scripts/analyze_aisu_review_nested_policy_context_local_keys.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_policy_context_local_keys.py' -v
+
+      - name: Check aisu review path specific typed policy context
+        run: |
+          python scripts/analyze_aisu_review_path_specific_typed_policy_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_path_specific_typed_policy_context.py' -v
+
+      - name: Check aisu review path local raw order boundary
+        run: |
+          python scripts/analyze_aisu_review_path_local_raw_order_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_path_local_raw_order_boundary.py' -v
+
+      - name: Check aisu review independent path serialization policy
+        run: |
+          python scripts/analyze_aisu_review_independent_path_serialization_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_path_serialization_policy.py' -v
+
+      - name: Check aisu review nested policy source witness
+        run: |
+          python scripts/analyze_aisu_review_nested_policy_source_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_policy_source_witness.py' -v
+
+      - name: Check aisu review nested typed source identity
+        run: |
+          python scripts/analyze_aisu_review_nested_typed_source_identity.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_typed_source_identity.py' -v
+
+      - name: Check aisu review raw lexical source tuple
+        run: |
+          python scripts/analyze_aisu_review_raw_lexical_source_tuple.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_raw_lexical_source_tuple.py' -v
+
+      - name: Check aisu review source tuple frame version length
+        run: |
+          python scripts/analyze_aisu_review_source_tuple_frame_version_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_source_tuple_frame_version_length.py' -v
+
+      - name: Check aisu review independent framed digest witness
+        run: |
+          python scripts/analyze_aisu_review_independent_framed_digest_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_framed_digest_witness.py' -v
+
+      - name: Check aisu review framed digest value context
+        run: |
+          python scripts/analyze_aisu_review_framed_digest_value_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_framed_digest_value_context.py' -v
+
+      - name: Check aisu review independent typed witness intersection
+        run: |
+          python scripts/analyze_aisu_review_independent_typed_witness_intersection.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_typed_witness_intersection.py' -v
+
+      - name: Check aisu review typed witness source kind revision
+        run: |
+          python scripts/analyze_aisu_review_typed_witness_source_kind_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_typed_witness_source_kind_revision.py' -v
+
+      - name: Check aisu review independent source alias policy
+        run: |
+          python scripts/analyze_aisu_review_independent_source_alias_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_source_alias_policy.py' -v
+
+      - name: Check aisu review independent alias version pair
+        run: |
+          python scripts/analyze_aisu_review_independent_alias_version_pair.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_alias_version_pair.py' -v
+
+      - name: Check aisu review alias version policy revision witness
+        run: |
+          python scripts/analyze_aisu_review_alias_version_policy_revision_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_alias_version_policy_revision_witness.py' -v
+
+      - name: Check aisu review independent policy receipt field set
+        run: |
+          python scripts/analyze_aisu_review_independent_policy_receipt_field_set.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_policy_receipt_field_set.py' -v
+
+      - name: Check aisu review raw receipt duplicate boundary
+        run: |
+          python scripts/analyze_aisu_review_raw_receipt_duplicate_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_raw_receipt_duplicate_boundary.py' -v
+
+      - name: Check aisu review nested receipt duplicate scope
+        run: |
+          python scripts/analyze_aisu_review_nested_receipt_duplicate_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_receipt_duplicate_scope.py' -v
+
+      - name: Check aisu review nested receipt raw projection comparator
+        run: |
+          python scripts/analyze_aisu_review_nested_receipt_raw_projection_comparator.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_receipt_raw_projection_comparator.py' -v
+
+      - name: Check aisu review independent receipt serialization declaration
+        run: |
+          python scripts/analyze_aisu_review_independent_receipt_serialization_declaration.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_receipt_serialization_declaration.py' -v
+
+      - name: Check aisu review independent serialization header bytes
+        run: |
+          python scripts/analyze_aisu_review_independent_serialization_header_bytes.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_serialization_header_bytes.py' -v
+
+      - name: Check aisu review independent header body frame lengths
+        run: |
+          python scripts/analyze_aisu_review_independent_header_body_frame_lengths.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_header_body_frame_lengths.py' -v
+
+      - name: Check aisu review independent frame offsets digest
+        run: |
+          python scripts/analyze_aisu_review_independent_frame_offsets_digest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_frame_offsets_digest.py' -v
+
+      - name: Check aisu review independent frame digest envelope
+        run: |
+          python scripts/analyze_aisu_review_independent_frame_digest_envelope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_frame_digest_envelope.py' -v
+
+      - name: Check aisu review independent digest algorithm version
+        run: |
+          python scripts/analyze_aisu_review_independent_digest_algorithm_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_algorithm_version.py' -v
+
+      - name: Check aisu review independent digest declaration lexical
+        run: |
+          python scripts/analyze_aisu_review_independent_digest_declaration_lexical.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_declaration_lexical.py' -v
+
+      - name: Check aisu review independent declaration digest length
+        run: |
+          python scripts/analyze_aisu_review_independent_declaration_digest_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_declaration_digest_length.py' -v
+
+      - name: Check aisu review independent receipt digest value type
+        run: |
+          python scripts/analyze_aisu_review_independent_receipt_digest_value_type.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_receipt_digest_value_type.py' -v
+
+      - name: Check aisu review independent digest encoding context
+        run: |
+          python scripts/analyze_aisu_review_independent_digest_encoding_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_encoding_context.py' -v
+
+      - name: Check aisu review independent encoding version source
+        run: |
+          python scripts/analyze_aisu_review_independent_encoding_version_source.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_encoding_version_source.py' -v
+
+      - name: Check aisu review independent encoding version pair
+        run: |
+          python scripts/analyze_aisu_review_independent_encoding_version_pair.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_encoding_version_pair.py' -v
+
+      - name: Check aisu review independent encoding pair table revision
+        run: |
+          python scripts/analyze_aisu_review_independent_encoding_pair_table_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_encoding_pair_table_revision.py' -v
+
+      - name: Check aisu review independent pair table duplicate schema
+        run: |
+          python scripts/analyze_aisu_review_independent_pair_table_duplicate_schema.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_pair_table_duplicate_schema.py' -v
+
+      - name: Check aisu review independent pair table row identity
+        run: |
+          python scripts/analyze_aisu_review_independent_pair_table_row_identity.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_pair_table_row_identity.py' -v
+
+      - name: Check aisu review independent pair table row revision
+        run: |
+          python scripts/analyze_aisu_review_independent_pair_table_row_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_pair_table_row_revision.py' -v
+
+      - name: Check aisu review independent pair table row digest
+        run: |
+          python scripts/analyze_aisu_review_independent_pair_table_row_digest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_pair_table_row_digest.py' -v
+
+      - name: Check aisu review independent row digest algorithm
+        run: |
+          python scripts/analyze_aisu_review_independent_row_digest_algorithm.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_digest_algorithm.py' -v
+
+      - name: Check aisu review independent row serialization policy
+        run: |
+          python scripts/analyze_aisu_review_independent_row_serialization_policy.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_serialization_policy.py' -v
+
+      - name: Check aisu review independent row frame length
+        run: |
+          python scripts/analyze_aisu_review_independent_row_frame_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_frame_length.py' -v
+
+      - name: Check aisu review independent row frame header
+        run: |
+          python scripts/analyze_aisu_review_independent_row_frame_header.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_frame_header.py' -v
+
+      - name: Check aisu review independent row frame raw header
+        run: |
+          python scripts/analyze_aisu_review_independent_row_frame_raw_header.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_frame_raw_header.py' -v
+
+      - name: Check aisu review independent row raw header digest
+        run: |
+          python scripts/analyze_aisu_review_independent_row_raw_header_digest.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_row_raw_header_digest.py' -v
+
+      - name: Check aisu review independent raw header digest declaration
+        run: |
+          python scripts/analyze_aisu_review_independent_raw_header_digest_declaration.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_raw_header_digest_declaration.py' -v
+
+      - name: Check aisu review independent raw header declaration revision
+        run: |
+          python scripts/analyze_aisu_review_independent_raw_header_declaration_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_raw_header_declaration_revision.py' -v
+
+      - name: Check aisu review independent revision receipt payload
+        run: |
+          python scripts/analyze_aisu_review_independent_revision_receipt_payload.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_revision_receipt_payload.py' -v
+
+      - name: Check aisu review independent revision receipt format
+        run: |
+          python scripts/analyze_aisu_review_independent_revision_receipt_format.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_revision_receipt_format.py' -v
+
+      - name: Check aisu review independent receipt format source scope
+        run: |
+          python scripts/analyze_aisu_review_independent_receipt_format_source_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_receipt_format_source_scope.py' -v
+
+      - name: Check aisu review independent receipt format source tuple
+        run: |
+          python scripts/analyze_aisu_review_independent_receipt_format_source_tuple.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_receipt_format_source_tuple.py' -v
+
+      - name: Check aisu review independent source tuple encoding version
+        run: |
+          python scripts/analyze_aisu_review_independent_source_tuple_encoding_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_source_tuple_encoding_version.py' -v
+
+      - name: Check aisu review independent tuple encoding receipt length
+        run: |
+          python scripts/analyze_aisu_review_independent_tuple_encoding_receipt_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_tuple_encoding_receipt_length.py' -v
+
+      - name: Check aisu review independent tuple receipt length units version
+        run: |
+          python scripts/analyze_aisu_review_independent_tuple_receipt_length_units_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_tuple_receipt_length_units_version.py' -v
+
+      - name: Check aisu review independent length metadata receipt source
+        run: |
+          python scripts/analyze_aisu_review_independent_length_metadata_receipt_source.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_length_metadata_receipt_source.py' -v
+
+      - name: Check aisu review independent metadata payload serialization version
+        run: |
+          python scripts/analyze_aisu_review_independent_metadata_payload_serialization_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_metadata_payload_serialization_version.py' -v
+
+      - name: Check aisu review independent metadata payload context witness
+        run: |
+          python scripts/analyze_aisu_review_independent_metadata_payload_context_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_metadata_payload_context_witness.py' -v
+
+      - name: Check aisu review independent metadata payload witness tuple frame
+        run: |
+          python scripts/analyze_aisu_review_independent_metadata_payload_witness_tuple_frame.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_metadata_payload_witness_tuple_frame.py' -v
+
+      - name: Check aisu review independent witness tuple frame version
+        run: |
+          python scripts/analyze_aisu_review_independent_witness_tuple_frame_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_witness_tuple_frame_version.py' -v
+
+      - name: Check aisu review independent witness frame version length
+        run: |
+          python scripts/analyze_aisu_review_independent_witness_frame_version_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_witness_frame_version_length.py' -v
+
+      - name: Check aisu review independent witness frame length source
+        run: |
+          python scripts/analyze_aisu_review_independent_witness_frame_length_source.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_witness_frame_length_source.py' -v
+
+      - name: Check aisu review independent frame metadata source tuple revision
+        run: |
+          python scripts/analyze_aisu_review_independent_frame_metadata_source_tuple_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_frame_metadata_source_tuple_revision.py' -v
+
+      - name: Check aisu review independent frame metadata source tuple encoding
+        run: |
+          python scripts/analyze_aisu_review_independent_frame_metadata_source_tuple_encoding.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_frame_metadata_source_tuple_encoding.py' -v

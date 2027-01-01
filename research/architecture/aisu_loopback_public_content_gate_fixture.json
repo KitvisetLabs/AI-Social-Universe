@@ -1,0 +1,54 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "match",
+      "status": 200,
+      "types": [
+        "application/json"
+      ],
+      "expect": {
+        "reads": 1,
+        "observed": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_type",
+      "status": 200,
+      "types": [
+        "text/plain"
+      ],
+      "expect": {
+        "reads": 0,
+        "observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_status",
+      "status": 404,
+      "types": [
+        "application/json"
+      ],
+      "expect": {
+        "reads": 0,
+        "observed": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "status": 200,
+      "types": [
+        "application/json",
+        "application/json"
+      ],
+      "expect": {
+        "reads": 0,
+        "observed": false,
+        "authority": false
+      }
+    }
+  ]
+}

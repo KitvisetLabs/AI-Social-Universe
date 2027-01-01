@@ -1,0 +1,57 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "match",
+      "source": "receiver-fixture",
+      "digest": "correct",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_source",
+      "source": "other-fixture",
+      "digest": "correct",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong_digest",
+      "source": "receiver-fixture",
+      "digest": "wrong",
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing_digest",
+      "source": "receiver-fixture",
+      "digest": null,
+      "expect": {
+        "http_match": true,
+        "upper_age": 9,
+        "obs_match": true,
+        "review_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

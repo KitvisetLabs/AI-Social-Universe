@@ -1,0 +1,57 @@
+{
+  "round": "AISU-R234",
+  "scope": "synthetic documentary types only",
+  "cases": [
+    {
+      "id": "int_zero",
+      "candidate": {
+        "value": 0
+      },
+      "witness": {
+        "value": 0
+      }
+    },
+    {
+      "id": "co_bool_false",
+      "candidate": {
+        "value": false
+      },
+      "witness": {
+        "value": false
+      }
+    },
+    {
+      "id": "co_empty_string",
+      "candidate": {
+        "value": ""
+      },
+      "witness": {
+        "value": ""
+      }
+    },
+    {
+      "id": "co_null",
+      "candidate": {
+        "value": null
+      },
+      "witness": {
+        "value": null
+      }
+    },
+    {
+      "id": "co_absent",
+      "candidate": {},
+      "witness": {}
+    },
+    {
+      "id": "co_string_zero",
+      "candidate": {
+        "value": "0"
+      },
+      "witness": {
+        "value": "0"
+      }
+    }
+  ],
+  "actual_authority": null
+}

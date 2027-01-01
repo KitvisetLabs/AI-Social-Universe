@@ -1,0 +1,52 @@
+{
+  "scope": "Synthetic documentary segment envelope hash over independent prior workflow pin; no authority",
+  "pins_path": "research/architecture/aisu_review_same_path_distinct_blob_scope_fixture.json",
+  "pins_blob": "b82fe5a0ba6a0900253448f05747ae0ef9ff9c2c",
+  "cases": [
+    {
+      "id": "canonical",
+      "transform": "none",
+      "claim": "self"
+    },
+    {
+      "id": "swap-label",
+      "transform": "swap",
+      "claim": "self"
+    },
+    {
+      "id": "reverse",
+      "transform": "reverse",
+      "claim": "self"
+    },
+    {
+      "id": "shift",
+      "transform": "shift",
+      "claim": "self"
+    },
+    {
+      "id": "mutate",
+      "transform": "mutate",
+      "claim": "self"
+    },
+    {
+      "id": "extra",
+      "transform": "extra",
+      "claim": "self"
+    },
+    {
+      "id": "stale-claim",
+      "transform": "swap",
+      "claim": "independent"
+    }
+  ],
+  "expected_counts": {
+    "self_envelope_claim": 6,
+    "content_digest_set": 5,
+    "declared_pin_match": 2,
+    "actual_envelope_pin_match": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

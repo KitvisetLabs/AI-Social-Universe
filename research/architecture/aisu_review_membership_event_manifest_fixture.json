@@ -1,0 +1,263 @@
+{
+  "task": "AISU-R210",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "7ba2733e94d64625f5953e1c63594e3c08c65503",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "license_note": "SHA-256 fact only; no standards text copied; synthetic original code",
+  "scope": "independently declared ordered event sequence in an offline toy, not an actual audit or permission",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "witness": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "endpoint_match": true,
+        "manifest_match": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "both_omit_middle",
+      "candidate": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "witness": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "endpoint_match": true,
+        "manifest_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "both_reorder",
+      "candidate": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        }
+      ],
+      "witness": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "endpoint_match": false,
+        "manifest_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "both_duplicate",
+      "candidate": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "witness": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "endpoint_match": true,
+        "manifest_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "both_replace_middle",
+      "candidate": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "C",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "witness": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "C",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "endpoint_match": true,
+        "manifest_match": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_only_missing",
+      "candidate": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "A",
+          "kind": "revocation"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "witness": [
+        {
+          "rev": 2,
+          "src": "A",
+          "kind": "prior"
+        },
+        {
+          "rev": 3,
+          "src": "B",
+          "kind": "receipt"
+        }
+      ],
+      "expected": {
+        "pair": false,
+        "endpoint_match": true,
+        "manifest_match": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

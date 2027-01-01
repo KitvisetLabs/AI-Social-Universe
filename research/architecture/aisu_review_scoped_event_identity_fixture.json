@@ -1,0 +1,177 @@
+{
+  "task": "AISU-R215",
+  "research_owner": "Kanutsanan Pongpanna",
+  "prior_commit": "74a2b6592a5d9ca00b3e1e7e5d465c1f3d6d28e6",
+  "source": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "scope": "synthetic scoped documentary ID, not actual permission or merit",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w2",
+          "event": "r1"
+        }
+      ],
+      "witness": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w2",
+          "event": "r1"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "bare": 1,
+        "scoped": 2,
+        "review": true,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "same_window_duplicate",
+      "candidate": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "witness": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "bare": 1,
+        "scoped": 1,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "relabeled_event",
+      "candidate": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w2",
+          "event": "r2"
+        }
+      ],
+      "witness": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w2",
+          "event": "r2"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "bare": 2,
+        "scoped": 2,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "reordered",
+      "candidate": [
+        {
+          "window": "w2",
+          "event": "r1"
+        },
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "witness": [
+        {
+          "window": "w2",
+          "event": "r1"
+        },
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "bare": 1,
+        "scoped": 2,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "candidate": [
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "witness": [
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "expected": {
+        "pair": true,
+        "bare": 1,
+        "scoped": 1,
+        "review": false,
+        "actual_authority": false
+      }
+    },
+    {
+      "id": "witness_missing",
+      "candidate": [
+        {
+          "window": "w1",
+          "event": "r1"
+        },
+        {
+          "window": "w2",
+          "event": "r1"
+        }
+      ],
+      "witness": [
+        {
+          "window": "w1",
+          "event": "r1"
+        }
+      ],
+      "expected": {
+        "pair": false,
+        "bare": 1,
+        "scoped": 2,
+        "review": false,
+        "actual_authority": false
+      }
+    }
+  ]
+}

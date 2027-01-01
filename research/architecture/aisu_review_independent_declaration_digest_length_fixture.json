@@ -1,0 +1,34 @@
+{
+  "scope": "Synthetic independent digest declaration lexical bytes and typed length receipt; self-consistency not authority",
+  "prior_path": "research/architecture/aisu_review_independent_digest_declaration_lexical_fixture.json",
+  "prior_blob": "e1907e6544fa393b46aa3ec05f22923a645fcc6c",
+  "expected_declaration": {
+    "algorithm": "sha256",
+    "version": 1,
+    "serialization": "compact-json"
+  },
+  "cases": [
+    "canonical",
+    "whitespace-self",
+    "reordered-self",
+    "escaped-self",
+    "duplicate-self",
+    "wrong-digest",
+    "wrong-length",
+    "bool-length",
+    "float-length",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "self_digest": 9,
+    "typed_observed_length": 7,
+    "expected_digest": 5,
+    "raw_declaration_exact": 6,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

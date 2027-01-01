@@ -1,0 +1,89 @@
+{
+  "actual_recovery": null,
+  "cases": [
+    {
+      "id": "unchanged",
+      "initial": "v2",
+      "recovered": "v2",
+      "floor": "v2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "restore_old",
+      "initial": "v3",
+      "recovered": "v2",
+      "floor": "v3",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "all_new_unsupported",
+      "initial": "v3",
+      "recovered": "v3",
+      "floor": "v3",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "corrupt",
+      "initial": "v2",
+      "recovered": "v2\n",
+      "floor": "v2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "initial": "v2",
+      "recovered": null,
+      "floor": "v2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "initial": "v2",
+      "recovered": "v2",
+      "floor": "v2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

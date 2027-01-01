@@ -1,0 +1,159 @@
+{
+  "scope": "Synthetic UTF8 byte segment ranges, independently pinned prior frame",
+  "source_path": "research/architecture/aisu_review_unicode_frame_offset_scope_fixture.json",
+  "source_blob": "6e1f38f792e40ec5ef7e9946b5cd383ed31b4469",
+  "expected_ranges": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      11
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "S1:Café:S2",
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "codepoint-cut",
+      "raw": "S1:Café:S2",
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "merged-segment",
+      "raw": "S1:Café:S2",
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "reverse",
+      "raw": "S1:Café:S2",
+      "ranges": [
+        [
+          9,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "gap",
+      "raw": "S1:Café:S2",
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "decomposed",
+      "raw": "S1:Café:S2",
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          12
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "all_segments_utf8": 5,
+    "disjoint_complete": 5,
+    "raw_match": 5,
+    "exact_ranges": 1,
+    "strict_frame": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

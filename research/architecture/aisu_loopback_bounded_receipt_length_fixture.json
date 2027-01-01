@@ -1,0 +1,55 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "exact",
+      "mode": "exact",
+      "expect": {
+        "reads": 1,
+        "observed": true,
+        "incomplete": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "oversize",
+      "mode": "oversize",
+      "expect": {
+        "reads": 0,
+        "observed": false,
+        "incomplete": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "mode": "missing",
+      "expect": {
+        "reads": 0,
+        "observed": false,
+        "incomplete": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "mode": "duplicate",
+      "expect": {
+        "reads": 0,
+        "observed": false,
+        "incomplete": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "truncated",
+      "mode": "truncated",
+      "expect": {
+        "reads": 1,
+        "observed": false,
+        "incomplete": true,
+        "authority": false
+      }
+    }
+  ]
+}

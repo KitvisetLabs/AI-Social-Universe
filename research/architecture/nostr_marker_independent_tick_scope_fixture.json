@@ -1,0 +1,97 @@
+{
+  "source": "R23 cross-project register; synthetic clock tick",
+  "actual_clock": null,
+  "cases": [
+    {
+      "id": "before",
+      "caller": 14,
+      "terminal": 14,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "caller_old",
+      "caller": 14,
+      "terminal": 18,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "caller_equal_expiry",
+      "caller": 18,
+      "terminal": 18,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "terminal_future",
+      "caller": 14,
+      "terminal": 19,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "clock_missing",
+      "caller": 14,
+      "terminal": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "caller": 14,
+      "terminal": 14,
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "bool_tick",
+      "caller": true,
+      "terminal": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "authority": null,
+  "cases": [
+    {
+      "id": "match",
+      "modified": [
+        "Tue, 1 Dec 2026 00:00:00 GMT"
+      ],
+      "expect": {
+        "bytes_match": true,
+        "message_date_match": true,
+        "revision_claim_match": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "old",
+      "modified": [
+        "Mon, 30 Nov 2026 00:00:00 GMT"
+      ],
+      "expect": {
+        "bytes_match": true,
+        "message_date_match": true,
+        "revision_claim_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future",
+      "modified": [
+        "Wed, 2 Dec 2026 00:00:00 GMT"
+      ],
+      "expect": {
+        "bytes_match": true,
+        "message_date_match": true,
+        "revision_claim_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "missing",
+      "modified": [],
+      "expect": {
+        "bytes_match": true,
+        "message_date_match": true,
+        "revision_claim_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "duplicate",
+      "modified": [
+        "Tue, 1 Dec 2026 00:00:00 GMT",
+        "Tue, 1 Dec 2026 00:00:00 GMT"
+      ],
+      "expect": {
+        "bytes_match": true,
+        "message_date_match": true,
+        "revision_claim_match": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

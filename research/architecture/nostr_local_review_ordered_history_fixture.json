@@ -1,0 +1,122 @@
+{
+  "actual_anchor": null,
+  "cases": [
+    {
+      "id": "fresh",
+      "local": [
+        "a",
+        "b"
+      ],
+      "anchor": [
+        "a",
+        "b"
+      ],
+      "marker": "b",
+      "permit": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "old marker",
+      "local": [
+        "a",
+        "b"
+      ],
+      "anchor": [
+        "a",
+        "b"
+      ],
+      "marker": "a",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "co rollback",
+      "local": [
+        "a"
+      ],
+      "anchor": [
+        "a",
+        "b"
+      ],
+      "marker": "a",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "reorder",
+      "local": [
+        "b",
+        "a"
+      ],
+      "anchor": [
+        "a",
+        "b"
+      ],
+      "marker": "a",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "dupe",
+      "local": [
+        "a",
+        "b",
+        "b"
+      ],
+      "anchor": [
+        "a",
+        "b",
+        "b"
+      ],
+      "marker": "b",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown",
+      "local": [
+        "a",
+        "b"
+      ],
+      "anchor": null,
+      "marker": "b",
+      "permit": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "revoked",
+      "local": [
+        "a",
+        "b"
+      ],
+      "anchor": [
+        "a",
+        "b"
+      ],
+      "marker": "b",
+      "permit": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "actual_consent": null,
+  "cases": [
+    {
+      "id": "matching",
+      "granted": "review",
+      "request": "review",
+      "consent": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "training",
+      "granted": "review",
+      "request": "train",
+      "consent": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "publish",
+      "granted": "review",
+      "request": "publish",
+      "consent": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown",
+      "granted": "review",
+      "request": null,
+      "consent": true,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "expired",
+      "granted": "review",
+      "request": "review",
+      "consent": true,
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "denied",
+      "granted": "review",
+      "request": "review",
+      "consent": false,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

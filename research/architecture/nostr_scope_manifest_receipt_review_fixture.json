@@ -1,0 +1,127 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "matching",
+      "scope": "fixture-a",
+      "finish": true,
+      "parts": [
+        [
+          0,
+          "61"
+        ],
+        [
+          1,
+          "62"
+        ],
+        [
+          2,
+          "63"
+        ]
+      ],
+      "expect": "local_coverage_match_only"
+    },
+    {
+      "id": "missing_middle",
+      "scope": "fixture-a",
+      "finish": true,
+      "parts": [
+        [
+          0,
+          "61"
+        ],
+        [
+          2,
+          "63"
+        ]
+      ],
+      "expect": "hold_coverage"
+    },
+    {
+      "id": "wrong_scope",
+      "scope": "fixture-b",
+      "finish": true,
+      "parts": [
+        [
+          0,
+          "61"
+        ],
+        [
+          1,
+          "62"
+        ],
+        [
+          2,
+          "63"
+        ]
+      ],
+      "expect": "hold_scope"
+    },
+    {
+      "id": "changed_middle",
+      "scope": "fixture-a",
+      "finish": true,
+      "parts": [
+        [
+          0,
+          "61"
+        ],
+        [
+          1,
+          "64"
+        ],
+        [
+          2,
+          "63"
+        ]
+      ],
+      "expect": "hold_digest"
+    },
+    {
+      "id": "duplicate_index",
+      "scope": "fixture-a",
+      "finish": true,
+      "parts": [
+        [
+          0,
+          "61"
+        ],
+        [
+          1,
+          "62"
+        ],
+        [
+          1,
+          "62"
+        ],
+        [
+          2,
+          "63"
+        ]
+      ],
+      "expect": "hold_coverage"
+    },
+    {
+      "id": "no_finish",
+      "scope": "fixture-a",
+      "finish": false,
+      "parts": [
+        [
+          0,
+          "61"
+        ],
+        [
+          1,
+          "62"
+        ],
+        [
+          2,
+          "63"
+        ]
+      ],
+      "expect": "hold_scope"
+    }
+  ]
+}

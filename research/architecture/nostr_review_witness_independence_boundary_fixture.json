@@ -1,0 +1,83 @@
+{
+  "actual_independence": null,
+  "cases": [
+    {
+      "id": "qualified",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "origin": "store3",
+      "independent": true,
+      "final": true,
+      "expect": {
+        "state": "review_only",
+        "authority": false
+      }
+    },
+    {
+      "id": "same origin",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "origin": "store1",
+      "independent": true,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown origin",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "origin": null,
+      "independent": true,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "unknown independence",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "origin": "store3",
+      "independent": null,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "co rollback",
+      "local": "a",
+      "permit_state": "a",
+      "witness": "a",
+      "origin": "store3",
+      "independent": false,
+      "final": true,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    },
+    {
+      "id": "false final",
+      "local": "b",
+      "permit_state": "b",
+      "witness": "b",
+      "origin": "store3",
+      "independent": true,
+      "final": false,
+      "expect": {
+        "state": "hold",
+        "authority": false
+      }
+    }
+  ]
+}

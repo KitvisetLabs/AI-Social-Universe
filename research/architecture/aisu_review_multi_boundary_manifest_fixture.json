@@ -1,0 +1,291 @@
+{
+  "round": "AISU-R225",
+  "scope": "synthetic documentary records only",
+  "cases": [
+    {
+      "id": "exact",
+      "candidate": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "witness": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "co_swapped_edges",
+      "candidate": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "b",
+            "c"
+          ],
+          [
+            "a",
+            "b"
+          ]
+        ]
+      },
+      "witness": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "b",
+            "c"
+          ],
+          [
+            "a",
+            "b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "co_duplicate_edge",
+      "candidate": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "b"
+          ]
+        ]
+      },
+      "witness": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "co_skipped_edge",
+      "candidate": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "c"
+          ]
+        ]
+      },
+      "witness": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "c"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "co_duplicate_segment",
+      "candidate": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b",
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "witness": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b",
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "witness_wrong",
+      "candidate": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "witness": {
+        "segments": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "edges": [
+          [
+            "a",
+            "c"
+          ]
+        ]
+      }
+    }
+  ],
+  "actual_authority": null
+}

@@ -1,0 +1,67 @@
+{
+  "scope": "Synthetic independent documentary policy declaration",
+  "prior_path": "research/architecture/aisu_review_utf8_sibling_key_scope_fixture.json",
+  "prior_blob": "9fe2b763f4b5c1fc73b70456ce6f2957a8e71bdb",
+  "policies": [
+    {
+      "id": "raw-exact",
+      "version": 1
+    },
+    {
+      "id": "decoded-local-exact",
+      "version": 1
+    }
+  ],
+  "cases": [
+    [
+      "raw-exact",
+      1,
+      "canonical"
+    ],
+    [
+      "raw-exact",
+      1,
+      "escaped-single"
+    ],
+    [
+      "decoded-local-exact",
+      1,
+      "canonical"
+    ],
+    [
+      "decoded-local-exact",
+      1,
+      "escaped-single"
+    ],
+    [
+      "decoded-local-exact",
+      1,
+      "local-duplicate"
+    ],
+    [
+      "Decoded-local-exact",
+      1,
+      "canonical"
+    ],
+    [
+      "decoded-local-exact",
+      true,
+      "canonical"
+    ],
+    [
+      "decoded-local-exact",
+      2,
+      "canonical"
+    ]
+  ],
+  "expected": {
+    "policy_known": 5,
+    "loose_policy_known": 6,
+    "accepted": 3,
+    "raw_accepted": 1,
+    "decoded_accepted": 2
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

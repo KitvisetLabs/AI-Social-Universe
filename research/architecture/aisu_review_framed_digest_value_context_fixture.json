@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic documentary independently pinned framed digest declaration and exact source context",
+  "prior_path": "research/architecture/aisu_review_independent_framed_digest_witness_fixture.json",
+  "prior_blob": "9dfd14b5c6fecd6b79619e84dc11ad0dceaef999",
+  "expected_context": {
+    "revision": "R326",
+    "version": 1,
+    "channel": "review"
+  },
+  "cases": [
+    "canonical",
+    "uppercase-digest",
+    "digest-array",
+    "digest-null",
+    "digest-missing",
+    "source-alias",
+    "version-bool",
+    "wrong-channel",
+    "extra-field"
+  ],
+  "expected": {
+    "cases": 9,
+    "digest_exact": 5,
+    "context_exact": 5,
+    "strict": 1,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

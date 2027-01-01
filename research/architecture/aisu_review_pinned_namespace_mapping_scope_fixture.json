@@ -1,0 +1,181 @@
+{
+  "scope": "Synthetic source namespace mapping explicitly pinned; no actual authorization",
+  "expected_mapping": {
+    "S1": "S1",
+    "S2": "S2",
+    "alpha": "S1",
+    "beta": "S2"
+  },
+  "expected_rows": [
+    [
+      "S1",
+      1,
+      2,
+      "D1"
+    ],
+    [
+      "S2",
+      1,
+      2,
+      "D2"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "mapping": {
+        "S1": "S1",
+        "S2": "S2",
+        "alpha": "S1",
+        "beta": "S2"
+      },
+      "rows": [
+        [
+          "S1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "allowed-alias",
+      "mapping": {
+        "S1": "S1",
+        "S2": "S2",
+        "alpha": "S1",
+        "beta": "S2"
+      },
+      "rows": [
+        [
+          "alpha",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "beta",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "self-added-case",
+      "mapping": {
+        "S1": "S1",
+        "S2": "S2",
+        "alpha": "S1",
+        "beta": "S2",
+        "s1": "S1"
+      },
+      "rows": [
+        [
+          "s1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "self-swapped",
+      "mapping": {
+        "S1": "S1",
+        "S2": "S2",
+        "alpha": "S2",
+        "beta": "S1"
+      },
+      "rows": [
+        [
+          "alpha",
+          1,
+          2,
+          "D2"
+        ],
+        [
+          "beta",
+          1,
+          2,
+          "D1"
+        ]
+      ]
+    },
+    {
+      "id": "duplicate-resolved",
+      "mapping": {
+        "S1": "S1",
+        "S2": "S2",
+        "alpha": "S1",
+        "beta": "S2"
+      },
+      "rows": [
+        [
+          "alpha",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "irrelevant-extra-mapping",
+      "mapping": {
+        "S1": "S1",
+        "S2": "S2",
+        "alpha": "S1",
+        "beta": "S2",
+        "other": "S2"
+      },
+      "rows": [
+        [
+          "S1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "self_projection": 6,
+    "independent_projection": 4,
+    "independent_resolved_unique": 4,
+    "declaration_exact": 3,
+    "strict_policy": 2
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

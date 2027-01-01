@@ -1,0 +1,46 @@
+{
+  "scope": "Synthetic namespace mapping raw serialization frame, prior exact pin only",
+  "source_path": "research/architecture/aisu_review_raw_namespace_mapping_rows_fixture.json",
+  "source_git_blob": "275f0a481d50273b42ae36afdd60664d522bc5bd",
+  "cases": [
+    {
+      "id": "canonical",
+      "transform": "none",
+      "length": "actual"
+    },
+    {
+      "id": "pretty",
+      "transform": "pretty",
+      "length": "actual"
+    },
+    {
+      "id": "escape",
+      "transform": "escape",
+      "length": "actual"
+    },
+    {
+      "id": "leading-space",
+      "transform": "space",
+      "length": "actual"
+    },
+    {
+      "id": "wrong-length",
+      "transform": "none",
+      "length": "short"
+    },
+    {
+      "id": "reverse",
+      "transform": "reverse",
+      "length": "actual"
+    }
+  ],
+  "expected_counts": {
+    "parsed_match": 5,
+    "raw_match": 2,
+    "length_match": 5,
+    "strict_frame": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

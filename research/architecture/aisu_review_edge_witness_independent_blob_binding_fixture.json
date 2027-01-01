@@ -1,0 +1,53 @@
+{
+  "scope": "Synthetic edge documentary context independent Git pin; no authority",
+  "source_path": "research/architecture/aisu_review_migration_adjacent_witness_pins_fixture.json",
+  "source_commit": "5b999e717b520fc29c008e206e1b048f42623578",
+  "source_git_blob": "df859b41af899aa287461f365809995bdecfcc42",
+  "cases": [
+    {
+      "id": "canonical",
+      "transform": "none",
+      "claim": "self"
+    },
+    {
+      "id": "wrong-ref",
+      "transform": "ref",
+      "claim": "self"
+    },
+    {
+      "id": "middle",
+      "transform": "middle",
+      "claim": "self"
+    },
+    {
+      "id": "reorder",
+      "transform": "reverse",
+      "claim": "self"
+    },
+    {
+      "id": "skip",
+      "transform": "skip",
+      "claim": "self"
+    },
+    {
+      "id": "extra",
+      "transform": "extra",
+      "claim": "self"
+    },
+    {
+      "id": "stale-claim",
+      "transform": "ref",
+      "claim": "independent"
+    }
+  ],
+  "expected_counts": {
+    "self_digest_match": 6,
+    "linked_adjacency": 5,
+    "declared_independent_match": 2,
+    "actual_independent_match": 1,
+    "strict_combined": 1
+  },
+  "actual_compatibility": null,
+  "actual_migration": null,
+  "actual_authority": null
+}

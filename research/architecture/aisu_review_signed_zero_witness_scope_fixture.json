@@ -1,0 +1,37 @@
+{
+  "round": "AISU-R245",
+  "scope": "synthetic documentary signed-zero witness policy",
+  "cases": [
+    {
+      "id": "canonical",
+      "candidate": "{\"n\":-0}",
+      "witness": "{\"n\":-0}"
+    },
+    {
+      "id": "co_positive",
+      "candidate": "{\"n\":0}",
+      "witness": "{\"n\":0}"
+    },
+    {
+      "id": "co_decimal",
+      "candidate": "{\"n\":-0.0}",
+      "witness": "{\"n\":-0.0}"
+    },
+    {
+      "id": "co_exp",
+      "candidate": "{\"n\":-0e0}",
+      "witness": "{\"n\":-0e0}"
+    },
+    {
+      "id": "witness_positive",
+      "candidate": "{\"n\":-0}",
+      "witness": "{\"n\":0}"
+    },
+    {
+      "id": "witness_decimal",
+      "candidate": "{\"n\":-0}",
+      "witness": "{\"n\":-0.0}"
+    }
+  ],
+  "actual_authority": null
+}

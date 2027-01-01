@@ -1,0 +1,45 @@
+{
+  "actual": null,
+  "cases": [
+    {
+      "id": "stale",
+      "error": "OSError",
+      "old": true,
+      "expect": {
+        "exists": true,
+        "current": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "fresh",
+      "error": null,
+      "old": true,
+      "expect": {
+        "exists": true,
+        "current": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "fresh_absent",
+      "error": null,
+      "old": false,
+      "expect": {
+        "exists": true,
+        "current": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "failed_absent",
+      "error": "OSError",
+      "old": false,
+      "expect": {
+        "exists": false,
+        "current": false,
+        "authority": false
+      }
+    }
+  ]
+}

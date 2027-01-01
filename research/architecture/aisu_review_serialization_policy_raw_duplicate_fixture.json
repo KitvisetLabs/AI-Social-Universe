@@ -1,0 +1,22 @@
+{
+  "scope": "Synthetic raw duplicate policy declaration keys",
+  "prior_path": "research/architecture/aisu_review_serialization_policy_key_presence_fixture.json",
+  "prior_blob": "055fa52c7e6c0d2f35a593329b97884a0832b0f8",
+  "cases": [
+    "canonical",
+    "same-version",
+    "conflicting-version",
+    "escaped-version",
+    "duplicate-flag",
+    "extra-key",
+    "float-version"
+  ],
+  "expected": {
+    "lastwins_projection": 7,
+    "recursive_unique": 3,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

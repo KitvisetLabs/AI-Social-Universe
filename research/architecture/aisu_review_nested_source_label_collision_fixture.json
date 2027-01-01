@@ -1,0 +1,141 @@
+{
+  "scope": "Synthetic source namespaces and nested labels, not real authority",
+  "expected": [
+    {
+      "source": "S1",
+      "label": "A",
+      "revision": 1
+    },
+    {
+      "source": "S2",
+      "label": "B",
+      "revision": 2
+    }
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        {
+          "source": "S1",
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "source": "S2",
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "swap-source",
+      "rows": [
+        {
+          "source": "S2",
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "source": "S1",
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "alias",
+      "rows": [
+        {
+          "source": "S1",
+          "label": "Ａ",
+          "revision": 1
+        },
+        {
+          "source": "S2",
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "other-source-collision",
+      "rows": [
+        {
+          "source": "S9",
+          "label": "Ａ",
+          "revision": 1
+        },
+        {
+          "source": "S1",
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "source": "S2",
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "same-source-collision",
+      "rows": [
+        {
+          "source": "S1",
+          "label": "Ａ",
+          "revision": 1
+        },
+        {
+          "source": "S1",
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "source": "S2",
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "reversed",
+      "rows": [
+        {
+          "source": "S2",
+          "label": "B",
+          "revision": 2
+        },
+        {
+          "source": "S1",
+          "label": "A",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "wrong-source",
+      "rows": [
+        {
+          "source": "S9",
+          "label": "A",
+          "revision": 1
+        },
+        {
+          "source": "S2",
+          "label": "B",
+          "revision": 2
+        }
+      ]
+    }
+  ],
+  "expected_counts": {
+    "normalized_label_projection": 7,
+    "unique_normalized_label": 5,
+    "unique_normalized_source_label": 6,
+    "strict_ordered": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

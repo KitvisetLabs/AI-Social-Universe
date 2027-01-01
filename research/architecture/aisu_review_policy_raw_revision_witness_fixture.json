@@ -1,0 +1,46 @@
+{
+  "scope": "Synthetic raw declaration and independent source revision witness",
+  "prior_path": "research/architecture/aisu_review_policy_declaration_schema_presence_fixture.json",
+  "prior_blob": "955cf69a134662cb148093e7655a47da74d45499",
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "{\"policy\":\"raw-exact\",\"version\":1,\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"purpose\":\"documentary-review\"}",
+      "source_blob": "955cf69a134662cb148093e7655a47da74d45499"
+    },
+    {
+      "id": "whitespace",
+      "raw": "{\n  \"policy\": \"raw-exact\",\n  \"version\": 1,\n  \"document\": \"synthetic-frame\",\n  \"revision\": \"R300\",\n  \"purpose\": \"documentary-review\"\n}",
+      "source_blob": "955cf69a134662cb148093e7655a47da74d45499"
+    },
+    {
+      "id": "reordered",
+      "raw": "{\"purpose\":\"documentary-review\",\"revision\":\"R300\",\"document\":\"synthetic-frame\",\"version\":1,\"policy\":\"raw-exact\"}",
+      "source_blob": "955cf69a134662cb148093e7655a47da74d45499"
+    },
+    {
+      "id": "alias",
+      "raw": "{\"policy\":\"raw-exact\",\"version\":1,\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"purpose\":\"documentary-review\"}",
+      "source_blob": "955CF69A134662CB148093E7655A47DA74D45499"
+    },
+    {
+      "id": "wrong-source",
+      "raw": "{\"policy\":\"raw-exact\",\"version\":1,\"document\":\"synthetic-frame\",\"revision\":\"R300\",\"purpose\":\"documentary-review\"}",
+      "source_blob": "0000000000000000000000000000000000000000"
+    },
+    {
+      "id": "wrong-document",
+      "raw": "{\"policy\":\"raw-exact\",\"version\":1,\"document\":\"Synthetic-frame\",\"revision\":\"R300\",\"purpose\":\"documentary-review\"}",
+      "source_blob": "955cf69a134662cb148093e7655a47da74d45499"
+    }
+  ],
+  "expected": {
+    "decoded_equal": 5,
+    "raw_equal": 3,
+    "source_pin": 4,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

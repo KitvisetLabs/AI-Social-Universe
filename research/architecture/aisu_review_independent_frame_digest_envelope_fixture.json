@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic independently pinned digest envelope with segment label/offset/length and payload digest, self-consistency not authority",
+  "prior_path": "research/architecture/aisu_review_independent_frame_offsets_digest_fixture.json",
+  "prior_blob": "4b9a957a27dd3cb65df8a67879d3ac2c79946446",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "cases": [
+    "canonical",
+    "label-alias",
+    "offset-shift",
+    "length-plus",
+    "swap-labels",
+    "version-bool",
+    "body-mutation",
+    "wrong-envelope-digest",
+    "source-alias",
+    "order-reversed"
+  ],
+  "expected": {
+    "cases": 10,
+    "self_consistent": 9,
+    "envelope_exact": 2,
+    "raw_segments_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}

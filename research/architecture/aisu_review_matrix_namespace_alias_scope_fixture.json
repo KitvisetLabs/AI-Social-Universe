@@ -1,0 +1,137 @@
+{
+  "scope": "Synthetic independent source namespace case-sensitive matrix documentary context",
+  "expected": [
+    [
+      "S1",
+      1,
+      2,
+      "D1"
+    ],
+    [
+      "S2",
+      1,
+      2,
+      "D2"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "canonical",
+      "rows": [
+        [
+          "S1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "lowercase",
+      "rows": [
+        [
+          "s1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "fullwidth",
+      "rows": [
+        [
+          "Ｓ１",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "alias-before",
+      "rows": [
+        [
+          "s1",
+          1,
+          2,
+          "DX"
+        ],
+        [
+          "S1",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    },
+    {
+      "id": "reverse",
+      "rows": [
+        [
+          "S2",
+          1,
+          2,
+          "D2"
+        ],
+        [
+          "S1",
+          1,
+          2,
+          "D1"
+        ]
+      ]
+    },
+    {
+      "id": "swapped",
+      "rows": [
+        [
+          "S2",
+          1,
+          2,
+          "D1"
+        ],
+        [
+          "S1",
+          1,
+          2,
+          "D2"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "normalized_last_wins": 5,
+    "exact_context_map": 2,
+    "normalized_unique": 5,
+    "strict_map": 2,
+    "exact_order": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

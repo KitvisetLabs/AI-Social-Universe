@@ -1,0 +1,25 @@
+{
+  "scope": "Synthetic path-local raw compact serialization order/type",
+  "prior_path": "research/architecture/aisu_review_path_specific_typed_policy_context_fixture.json",
+  "prior_blob": "d55301a6afc45c628ebf090677f3f1a5caf7703e",
+  "cases": [
+    "canonical",
+    "policy-reversed",
+    "context-reversed",
+    "top-reversed",
+    "whitespace",
+    "policy-bool",
+    "context-float"
+  ],
+  "expected": {
+    "decoded_equal": 7,
+    "typed_equal": 5,
+    "policy_raw_equal": 5,
+    "context_raw_equal": 5,
+    "whole_raw_equal": 1,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

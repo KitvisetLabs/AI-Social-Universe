@@ -1,0 +1,139 @@
+{
+  "actual_window": null,
+  "cases": [
+    {
+      "id": "joint",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": true,
+      "permit": true,
+      "purpose": true,
+      "expect": {
+        "sequential_match": true,
+        "joint_observed": true,
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": "category_only"
+      }
+    },
+    {
+      "id": "adverse",
+      "states": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "window": false,
+      "permit": true,
+      "purpose": true,
+      "expect": {
+        "sequential_match": true,
+        "joint_observed": false,
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "unknown window",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": null,
+      "permit": true,
+      "purpose": true,
+      "expect": {
+        "sequential_match": true,
+        "joint_observed": true,
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "wrong capture",
+      "states": [
+        [
+          2,
+          3
+        ]
+      ],
+      "window": true,
+      "permit": true,
+      "purpose": true,
+      "expect": {
+        "sequential_match": false,
+        "joint_observed": false,
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "permit denied",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": true,
+      "permit": false,
+      "purpose": true,
+      "expect": {
+        "sequential_match": true,
+        "joint_observed": true,
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    },
+    {
+      "id": "wrong purpose",
+      "states": [
+        [
+          3,
+          3
+        ]
+      ],
+      "window": true,
+      "permit": true,
+      "purpose": false,
+      "expect": {
+        "sequential_match": true,
+        "joint_observed": true,
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "review_diagnostic": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "actual_writer": null,
+  "cases": [
+    {
+      "id": "separate_stipulated",
+      "producer_writer": "writer1",
+      "observer_writer": "writer2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "same_writer",
+      "producer_writer": "writer1",
+      "observer_writer": "writer1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "reversed",
+      "producer_writer": "writer2",
+      "observer_writer": "writer1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "producer_writer": "writer1",
+      "observer_writer": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "producer_writer": "writer1",
+      "observer_writer": "writer2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

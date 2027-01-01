@@ -1,0 +1,124 @@
+{
+  "scope": "Synthetic source labels, raw source namespace remains independent",
+  "expected": [
+    {
+      "source": "S1",
+      "label": "A"
+    },
+    {
+      "source": "S2",
+      "label": "A"
+    }
+  ],
+  "cases": [
+    {
+      "id": "exact",
+      "rows": [
+        [
+          "S1",
+          "A"
+        ],
+        [
+          "S2",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "source-alias",
+      "rows": [
+        [
+          "Ｓ１",
+          "A"
+        ],
+        [
+          "S2",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "source-collision",
+      "rows": [
+        [
+          "S1",
+          "A"
+        ],
+        [
+          "Ｓ１",
+          "A"
+        ],
+        [
+          "S2",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "label-alias",
+      "rows": [
+        [
+          "S1",
+          "Ａ"
+        ],
+        [
+          "S2",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "label-collision",
+      "rows": [
+        [
+          "S1",
+          "A"
+        ],
+        [
+          "S1",
+          "Ａ"
+        ],
+        [
+          "S2",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "reversed",
+      "rows": [
+        [
+          "S2",
+          "A"
+        ],
+        [
+          "S1",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "wrong-source",
+      "rows": [
+        [
+          "S9",
+          "A"
+        ],
+        [
+          "S2",
+          "A"
+        ]
+      ]
+    }
+  ],
+  "expected_counts": {
+    "canonical_pair_set": 6,
+    "unique_raw_pair": 7,
+    "unique_canonical_pair": 5,
+    "raw_source_set": 4,
+    "strict_ordered": 1
+  },
+  "actual_identity": null,
+  "actual_authority": null,
+  "actual_deployment": null
+}

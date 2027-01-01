@@ -1,0 +1,304 @@
+{
+  "scope": "Synthetic nested exact field scope",
+  "prior_path": "research/architecture/aisu_review_utf8_typed_segment_context_fixture.json",
+  "prior_blob": "d73491693a2a5adccfca55962ee40faa8c79d963",
+  "cases": [
+    {
+      "id": "canonical",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "start": 0,
+              "end": 3
+            }
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "extra-top",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "start": 0,
+              "end": 3
+            }
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ],
+        "extra": null
+      }
+    },
+    {
+      "id": "extra-segment",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "start": 0,
+              "end": 3
+            },
+            "extra": null
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "extra-range",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "start": 0,
+              "end": 3,
+              "extra": null
+            }
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "missing-start",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "end": 3
+            }
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "null-start",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "start": null,
+              "end": 3
+            }
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "alias-key",
+      "manifest": {
+        "document": "synthetic-frame",
+        "revision": "R300",
+        "segments": [
+          {
+            "index": 0,
+            "label": "prefix",
+            "range": {
+              "end": 3,
+              "Start": 0
+            }
+          },
+          {
+            "index": 1,
+            "label": "annotation",
+            "range": {
+              "start": 3,
+              "end": 8
+            }
+          },
+          {
+            "index": 2,
+            "label": "separator",
+            "range": {
+              "start": 8,
+              "end": 9
+            }
+          },
+          {
+            "index": 3,
+            "label": "suffix",
+            "range": {
+              "start": 9,
+              "end": 11
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "projection_match": 4,
+    "field_sets_exact": 2,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

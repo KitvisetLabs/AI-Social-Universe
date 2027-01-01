@@ -1,0 +1,101 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "fresh",
+      "tick": 20,
+      "context": "case-A",
+      "decision": "review",
+      "clock": 21,
+      "expected_tick": 20,
+      "independent_clock": 21,
+      "expect": {
+        "receipt_pin": true,
+        "clock_match": true,
+        "age": 1,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "expired",
+      "tick": 20,
+      "context": "case-A",
+      "decision": "review",
+      "clock": 23,
+      "expected_tick": 20,
+      "independent_clock": 23,
+      "expect": {
+        "receipt_pin": true,
+        "clock_match": true,
+        "age": 3,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "stale-clock",
+      "tick": 20,
+      "context": "case-A",
+      "decision": "review",
+      "clock": 21,
+      "expected_tick": 20,
+      "independent_clock": 23,
+      "expect": {
+        "receipt_pin": true,
+        "clock_match": false,
+        "age": 1,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future",
+      "tick": 22,
+      "context": "case-A",
+      "decision": "review",
+      "clock": 21,
+      "expected_tick": 22,
+      "independent_clock": 21,
+      "expect": {
+        "receipt_pin": true,
+        "clock_match": true,
+        "age": -1,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "wrong-context",
+      "tick": 20,
+      "context": "case-B",
+      "decision": "review",
+      "clock": 21,
+      "expected_tick": 20,
+      "independent_clock": 21,
+      "expect": {
+        "receipt_pin": false,
+        "clock_match": true,
+        "age": 1,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "co-stale",
+      "tick": 20,
+      "context": "case-A",
+      "decision": "review",
+      "clock": 21,
+      "expected_tick": 20,
+      "independent_clock": 21,
+      "expect": {
+        "receipt_pin": true,
+        "clock_match": true,
+        "age": 1,
+        "fixture_match": true,
+        "authority": false
+      }
+    }
+  ]
+}

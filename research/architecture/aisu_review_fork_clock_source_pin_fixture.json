@@ -1,0 +1,89 @@
+{
+  "schema": "toy only",
+  "cases": [
+    {
+      "id": "baseline",
+      "source": "toy-review-clock",
+      "context": "case-A",
+      "tick": 21,
+      "pretty": false,
+      "expect": {
+        "toy_age": 1,
+        "numeric_window": true,
+        "clock_pin": true,
+        "fixture_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "other-source",
+      "source": "toy-other",
+      "context": "case-A",
+      "tick": 21,
+      "pretty": false,
+      "expect": {
+        "toy_age": 1,
+        "numeric_window": true,
+        "clock_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "other-context",
+      "source": "toy-review-clock",
+      "context": "case-B",
+      "tick": 21,
+      "pretty": false,
+      "expect": {
+        "toy_age": 1,
+        "numeric_window": true,
+        "clock_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "pretty",
+      "source": "toy-review-clock",
+      "context": "case-A",
+      "tick": 21,
+      "pretty": true,
+      "expect": {
+        "toy_age": 1,
+        "numeric_window": true,
+        "clock_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "same-window-stale",
+      "source": "toy-review-clock",
+      "context": "case-A",
+      "tick": 20,
+      "pretty": false,
+      "expect": {
+        "toy_age": 0,
+        "numeric_window": true,
+        "clock_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "out-window",
+      "source": "toy-review-clock",
+      "context": "case-A",
+      "tick": 23,
+      "pretty": false,
+      "expect": {
+        "toy_age": 3,
+        "numeric_window": false,
+        "clock_pin": false,
+        "fixture_match": false,
+        "authority": false
+      }
+    }
+  ]
+}

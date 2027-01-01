@@ -1,0 +1,80 @@
+{
+  "source": "https://github.com/nostr-protocol/nips/blob/8b67ed190132be48668d8d0e04384e25f842435c/67.md",
+  "status": "synthetic_only",
+  "actual_values": null,
+  "cases": [
+    {
+      "id": "fresh_match",
+      "manifest": "matching",
+      "now": 100,
+      "observed": 99,
+      "sequence": 2,
+      "seen": [
+        1
+      ],
+      "expect": "review_only"
+    },
+    {
+      "id": "replay",
+      "manifest": "matching",
+      "now": 100,
+      "observed": 99,
+      "sequence": 2,
+      "seen": [
+        2
+      ],
+      "expect": "hold_replay"
+    },
+    {
+      "id": "stale",
+      "manifest": "matching",
+      "now": 100,
+      "observed": 89,
+      "sequence": 2,
+      "seen": [
+        1
+      ],
+      "expect": "hold_time"
+    },
+    {
+      "id": "future",
+      "manifest": "matching",
+      "now": 100,
+      "observed": 101,
+      "sequence": 2,
+      "seen": [
+        1
+      ],
+      "expect": "hold_time"
+    },
+    {
+      "id": "unknown_time",
+      "manifest": "matching",
+      "now": 100,
+      "observed": null,
+      "sequence": 2,
+      "seen": [
+        1
+      ],
+      "expect": "hold_time"
+    },
+    {
+      "id": "wrong_scope",
+      "manifest": "wrong_scope",
+      "now": 100,
+      "observed": 99,
+      "sequence": 2,
+      "seen": [],
+      "expect": "hold_manifest"
+    },
+    {
+      "id": "changed_bytes",
+      "manifest": "changed_middle",
+      "now": 100,
+      "observed": 99,
+      "sequence": 2,
+      "seen": [],
+      "expect": "hold_manifest"
+    }
+  ]
+}

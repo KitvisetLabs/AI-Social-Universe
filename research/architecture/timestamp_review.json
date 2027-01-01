@@ -1,0 +1,90 @@
+{
+  "id": "AISU-R21",
+  "status": "synthetic_timestamp_metadata_only",
+  "sources": [
+    {
+      "creator": "G. Klyne and C. Newman, IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc3339.html#section-5.1",
+      "version": "RFC3339 July 2002 §§4.3,5.1,5.6",
+      "rights": "Internet Society ©2002, RFC terms; independent code, factual paraphrase",
+      "accessed": "2026-12-29"
+    },
+    {
+      "creator": "U. Sharma and C. Bormann, IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc9557.html#section-2.2",
+      "version": "RFC9557 April 2024 §§2.2–2.3 (updates RFC3339)",
+      "rights": "IETF Trust BCP78 terms; no source code copied",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "lens": {
+    "creator": "Ayya Agganyani, prepared by Ayya Vimala",
+    "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html",
+    "version": "SuttaCentral 2016 archive, Paṭṭhāna 1.1.1–2",
+    "rights": "translation-specific license unverified, reference/analogy only",
+    "accessed": "2026-12-29",
+    "use": "Conditionality motivates distinguishing observation, interpretation and missing evidence; never technical or health proof"
+  },
+  "module_ids": [
+    "M01",
+    "M02",
+    "M06",
+    "M07",
+    "M11",
+    "M17"
+  ],
+  "cases": [
+    [
+      "2026-01-02T12:00:00+07:00",
+      "2026-01-02T05:00:00+00:00",
+      "explicit_nonzero_offset"
+    ],
+    [
+      "2026-01-02T05:00:00Z",
+      "2026-01-02T05:00:00+00:00",
+      "local_offset_unknown"
+    ],
+    [
+      "2026-01-02T05:00:00-00:00",
+      "2026-01-02T05:00:00+00:00",
+      "legacy_local_offset_unknown"
+    ],
+    [
+      "2026-01-02T05:00:00+00:00",
+      "2026-01-02T05:00:00+00:00",
+      "utc_preferred"
+    ],
+    [
+      "2026-01-02T12:00:00",
+      null,
+      null
+    ],
+    [
+      "2026-02-30T12:00:00Z",
+      null,
+      null
+    ],
+    [
+      "2026-01-02T12:00:60Z",
+      null,
+      null
+    ],
+    [
+      "2026-01-02T12:00:00+07:90",
+      null,
+      null
+    ],
+    [
+      "2026-01-02T12:00:00.125Z",
+      null,
+      null
+    ],
+    [
+      "2026-01-02T12:00:00+07:00[Asia/Bangkok]",
+      null,
+      null
+    ]
+  ],
+  "limits": "Whole-second uppercase RFC3339 subset with explicit offsets; fractional, leap-second, lower-case or IXDTF suffix outside local fixture scope, not inherently invalid RFC. UTC normalization for comparison only; retain source string and offset semantics. No trusted-clock proof, physical location, profiling or user data.",
+  "next": "review real host and relay time claims separately from receipt and signature provenance; actual R06 gates remain"
+}

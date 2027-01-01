@@ -1,0 +1,95 @@
+{
+  "actual_receiver": null,
+  "cases": [
+    {
+      "id": "valid",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "first_epoch": "r2",
+      "last_epoch": "r2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "stale",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "first_epoch": "r1",
+      "last_epoch": "r1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "different",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "first_epoch": "r2",
+      "last_epoch": "r1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "missing",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "first_epoch": null,
+      "last_epoch": "r2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "changed_context",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"relay\"}",
+      "first_epoch": "r2",
+      "last_epoch": "r2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "initial": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "final": "{\"purpose\":\"sequential\",\"recipient\":\"reviewer\",\"endpoint\":\"offline\"}",
+      "first_epoch": "r2",
+      "last_epoch": "r2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "id": "valid",
+      "tick": 23,
+      "expiry": 24,
+      "reviewer": "A",
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "fresh": true,
+        "independent_match": true,
+        "authority": false
+      }
+    },
+    {
+      "id": "expired",
+      "tick": 25,
+      "expiry": 24,
+      "reviewer": "A",
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "fresh": false,
+        "independent_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "coextended",
+      "tick": 25,
+      "expiry": 30,
+      "reviewer": "A",
+      "expect": {
+        "pair": true,
+        "review_pin": false,
+        "fresh": true,
+        "independent_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "substituted",
+      "tick": 23,
+      "expiry": 24,
+      "reviewer": "B",
+      "expect": {
+        "pair": true,
+        "review_pin": false,
+        "fresh": true,
+        "independent_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "future_start",
+      "tick": 21,
+      "expiry": 24,
+      "reviewer": "A",
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "fresh": false,
+        "independent_match": false,
+        "authority": false
+      }
+    },
+    {
+      "id": "inclusive_end",
+      "tick": 24,
+      "expiry": 24,
+      "reviewer": "A",
+      "expect": {
+        "pair": true,
+        "review_pin": true,
+        "fresh": true,
+        "independent_match": true,
+        "authority": false
+      }
+    }
+  ]
+}

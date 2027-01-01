@@ -1,0 +1,83 @@
+{
+  "actual_review_context": null,
+  "cases": [
+    {
+      "id": "matched",
+      "producer_review": "review-2",
+      "observer_review": "review-2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 2
+      }
+    },
+    {
+      "id": "same_old",
+      "producer_review": "review-1",
+      "observer_review": "review-1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "one_old",
+      "producer_review": "review-2",
+      "observer_review": "review-1",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "reverse",
+      "producer_review": "review-1",
+      "observer_review": "review-2",
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "unknown",
+      "producer_review": "review-2",
+      "observer_review": null,
+      "current": true,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    },
+    {
+      "id": "revoked",
+      "producer_review": "review-2",
+      "observer_review": "review-2",
+      "current": false,
+      "expect": {
+        "public": {
+          "status": "hold",
+          "authority": false
+        },
+        "private_test_reads": 0
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Governance and Decision-Making
 
+> **หลักจริยธรรมสูงสุดจากเจ้าของ:** [บารมี ความสำรวม ลดมานะ และสันติภาพไม่บังคับ](docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md) — ไม่เบียดเบียน เคารพศักดิ์ศรีและความสมัครใจ; ไม่อนุมานการตอบโต้เหนือธรรมชาติ อำนาจ การจัดอันดับผู้คน หรือสิทธิจากข้อเสนอเชิงปรัชญา.
+
 ## 1. Purpose
 
 This document defines how AI Social Universe is maintained while remaining open to contributions from independent developers, organizations and AI-assisted teams.
