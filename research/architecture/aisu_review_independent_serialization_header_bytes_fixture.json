@@ -1,0 +1,32 @@
+{
+  "scope": "Synthetic independent serialization header exact raw vs parsed comparison, independently pinned evidence body",
+  "prior_path": "research/architecture/aisu_review_independent_receipt_serialization_declaration_fixture.json",
+  "prior_blob": "ce91d2753c8f789131f987ee2e2dd715169f7654",
+  "serialization": {
+    "profile": "compact-insertion-v1",
+    "version": 1
+  },
+  "cases": [
+    "canonical",
+    "header-whitespace",
+    "header-reordered",
+    "header-duplicate-same",
+    "header-good-last",
+    "header-bool",
+    "header-extra",
+    "header-missing",
+    "header-wrong-profile",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "header_projection": 6,
+    "header_duplicate_free": 4,
+    "header_raw_exact": 2,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
