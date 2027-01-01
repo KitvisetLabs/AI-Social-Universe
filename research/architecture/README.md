@@ -1768,3 +1768,7 @@ Pin R306 blob `9fe2b763f4b5c1fc73b70456ce6f2957a8e71bdb`. Exact typed policy ide
 ### R308 / R220 — independent policy context witness (A10)
 Pin R307 blob `9552b11c37ecd6478c0ddfda762953c835b29cba` as source for exact policy identifiers/versions. Context separately declares document, revision and purpose; loose policy 6/8, typed5/8, exact context5/8, strict conjunction2/8. Case aliases and Boolean version held. Synthetic only; actual authority, compatibility and migration remain unknown. Next: independent context declaration schema and typed presence.
 - [Fixture](aisu_review_utf8_policy_context_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_policy_context_witness.py)
+
+### R309 / R221 — declaration key schema and typed presence (A10)
+Pin R308 exact blob `0d9c572470ffd7aafc35d405b7151ccbc92b86d5`. Projection equality 3/7, exact key sets4/7, typed required fields2/7, strict1/7. Missing/null/alias and Boolean/string version held; extra null distinct from declared absence. Synthetic only; real authority, compatibility and migration unknown. Next: bind declaration raw bytes and independent revision digest.
+- [Fixture](aisu_review_policy_declaration_schema_presence_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_declaration_schema_presence.py)
