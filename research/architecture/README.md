@@ -1752,3 +1752,7 @@ Pin R302 context fixture blob `9cccc8128598dcfe0bb244e2c680c82b2409c820`; numeri
 ### R304 / R216 — exact nested documentary schema (A10)
 R303 independently pinned blob `d73491693a2a5adccfca55962ee40faa8c79d963`: projection matches 4/7, exact key sets 2/7, strict match 1/7. Additional keys at top, segment and range are distinct from declared content; missing, null and alias start held. Synthetic only, no authority/compatibility/migration conclusion. Next: unknown field duplication and strict nested types.
 - [Fixture](aisu_review_utf8_nested_manifest_schema_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_nested_manifest_schema.py)
+
+### R305 / R217 — raw nested duplicate boundary (A10)
+Pin R304 exact blob `9759f0339107e2f4e300f70c3b41f6ae3db9eac4`. Recursive decoded-key uniqueness rejects same-value, conflicting last-wins and escaped duplicate keys at all nested levels. Last-wins equals target 6/7; unique 2/7; strict 1/7. Unknown field is unique but not exact. Synthetic documentation only, no actual authority/compatibility/migration. Next: key at separate sibling object boundary versus duplicate at same scope.
+- [Fixture](aisu_review_utf8_nested_duplicate_fields_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_nested_duplicate_fields.py)
