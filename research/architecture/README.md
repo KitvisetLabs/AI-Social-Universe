@@ -1760,3 +1760,7 @@ Pin R304 exact blob `9759f0339107e2f4e300f70c3b41f6ae3db9eac4`. Recursive decode
 ### R306 / R218 — sibling key namespaces (A10)
 Pin R305 raw fixture blob `ca57139e797e77b87793dac4e80aefd2c404a293`. Global key uniqueness rejects every candidate (0/6) because distinct sibling objects legitimately repeat keys; object-local uniqueness accepts 4/6, last-wins equality4/6, strict decoded exact2/6 (canonical and single escaped key). Local duplicates held; changed sibling content/extra fields held. Synthetic only, no actual authority/compatibility/migration. Next: independently declared raw lexical vs decoded-key policies at sibling scope.
 - [Fixture](aisu_review_utf8_sibling_key_scope_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_sibling_key_scope.py)
+
+### R307 / R219 — lexical versus decoded policy declaration (A10)
+Pin R306 blob `9fe2b763f4b5c1fc73b70456ce6f2957a8e71bdb`. Exact typed policy identity accepts five declarations from eight, loose identity six because Boolean true aliases integer 1; raw-exact accepts1, decoded-local-exact accepts2, three total. Escaped single key only under decoded policy; duplicate held regardless. Synthetic documentary only, no authority, compatibility or migration conclusion. Next: pin independent policy context and version.
+- [Fixture](aisu_review_utf8_lexical_policy_declaration_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_lexical_policy_declaration.py)
