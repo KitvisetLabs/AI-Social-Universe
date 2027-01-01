@@ -1,0 +1,43 @@
+{
+  "scope": "Synthetic documentary row revision binding; no actual authority",
+  "prior_path": "research/architecture/aisu_review_independent_pair_table_row_identity_fixture.json",
+  "prior_blob": "6db1822fcc392231b961e37b009b068d3e998b73",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "cases": [
+    "canonical",
+    "revision-swapped",
+    "source-swapped",
+    "id-swapped",
+    "revision-alias",
+    "revision-type",
+    "source-type",
+    "missing-key",
+    "extra-key",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed": 6,
+    "identity": 5,
+    "context_exact": 2,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null
+}

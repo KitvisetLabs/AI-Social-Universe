@@ -1946,3 +1946,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R263: independently pinned pair row identity and source
 - [Fixture](aisu_review_independent_pair_table_row_identity_fixture.json): typed8/10, unique IDs6/10 and unique pairs6/10 are distinct predicates, exact table2/10, body9/10, strict1/10. No actual authority. Next: explicit independent row context and exact source revision.
+
+### R264 independent row revision/source context
+- [Fixture](aisu_review_independent_pair_table_row_revision_fixture.json); typed 6/10, identity 5/10, exact context 2/10, strict 1/10. Source and revision swapping are independently held. Synthetic documentary policy only; no real rights or authority. Next: separately declared row-level source digests.
