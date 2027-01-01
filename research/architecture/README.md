@@ -1922,3 +1922,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R257: independent receipt digest value type and length
 - [Fixture](aisu_review_independent_receipt_digest_value_type_fixture.json): lexical digest4/10, expected digest3/10, typed length9/10, body9/10, strict1/10. No actual authority. Next: independent encoding declaration and witness claim type.
+
+
+### R258: independent digest encoding context
+- [Fixture](aisu_review_independent_digest_encoding_context_fixture.json): equal decoded bytes5/10, exact encoding7/10, exact text4/10, body9/10, strict1/10. No actual authority. Next: bind encoding to version and declared source context.
