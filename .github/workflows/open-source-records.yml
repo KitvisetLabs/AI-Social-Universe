@@ -1481,3 +1481,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_nested_receipt_duplicate_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_nested_receipt_duplicate_scope.py' -v
+
+      - name: Check aisu review nested receipt raw projection comparator
+        run: |
+          python scripts/analyze_aisu_review_nested_receipt_raw_projection_comparator.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_nested_receipt_raw_projection_comparator.py' -v

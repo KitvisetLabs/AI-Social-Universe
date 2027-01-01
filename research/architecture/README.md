@@ -1882,3 +1882,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R247: nested receipt duplicate scope
 - [Fixture](aisu_review_nested_receipt_duplicate_scope_fixture.json): sibling schema names allowed; projection6/10, five local duplicate cases denied, strict2/10. No real authority. Next: independent path-local raw lexical declaration.
+
+
+### R248: nested receipt independent raw/projection comparator
+- [Fixture](aisu_review_nested_receipt_raw_projection_comparator_fixture.json): default projection6/10, duplicate-free projection5/10, independent canonical bytes1/10; no authority implied. Next: independently declared field order and serialization context rather than assumed canonical policy.

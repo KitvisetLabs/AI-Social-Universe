@@ -1,0 +1,37 @@
+{
+  "scope": "Synthetic independent nested receipt canonical byte comparator vs duplicate-free parsed projection; not real authority",
+  "prior_path": "research/architecture/aisu_review_nested_receipt_duplicate_scope_fixture.json",
+  "prior_blob": "541a4cb429fda2e251f583d352a67d5e5a9f91f4",
+  "expected_context": {
+    "policy": {
+      "schema": 1,
+      "kind": "policy"
+    },
+    "receipt": {
+      "schema": 2,
+      "kind": "receipt"
+    }
+  },
+  "cases": [
+    "canonical",
+    "whitespace",
+    "reordered-top",
+    "reordered-policy",
+    "escaped-schema",
+    "duplicate-same",
+    "alias-schema",
+    "bool-schema",
+    "swapped",
+    "wrong-blob"
+  ],
+  "expected": {
+    "cases": 10,
+    "projection_exact": 6,
+    "duplicate_denied": 1,
+    "strict_projection": 5,
+    "raw_exact": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
