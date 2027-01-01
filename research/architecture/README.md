@@ -1858,3 +1858,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R241: exact typed source-kind and revision witness
 - [Fixture](aisu_review_typed_witness_source_kind_revision_fixture.json): raw bytes 9/10, independent typed source context 2/10, strict intersection 1/10. No actual authorization. Next: explicit independently declared source alias policy and evidence kind.
+
+
+### R242: independently declared source alias policy
+- [Fixture](aisu_review_independent_source_alias_policy_fixture.json): eight allowed alias values, five exact other scopes, two strict passes/ten cases; explicit alias is not automatic normalization or authorization. Next: independently bind alias declarations to source/version context.
