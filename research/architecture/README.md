@@ -1949,3 +1949,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R264 independent row revision/source context
 - [Fixture](aisu_review_independent_pair_table_row_revision_fixture.json); typed 6/10, identity 5/10, exact context 2/10, strict 1/10. Source and revision swapping are independently held. Synthetic documentary policy only; no real rights or authority. Next: separately declared row-level source digests.
+
+### R265 independently pinned row payload digest
+- [Fixture](aisu_review_independent_pair_table_row_digest_fixture.json); self-rehash does not satisfy independent digest pin. Nine controls; strict 1/9. Synthetic no authority. Next source digest algorithm scope.
