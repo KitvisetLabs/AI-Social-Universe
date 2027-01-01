@@ -1748,3 +1748,7 @@ Pin R301 manifest blob `a85bd6fcd93c244caffcadde41048c995697dac2` and transitive
 ### R303 / R215 — typed UTF8 segment context (A10)
 Pin R302 context fixture blob `9cccc8128598dcfe0bb244e2c680c82b2409c820`; numeric-coercion projection accepts 4/6, exact primitive types 3/6, exact serialized declared scope 1/6, strict 1/6. Boolean index, fractional-syntax numeric start, string end cannot establish exact scope. Synthetic documentary only, actual authority, compatibility and migration unknown. Next: nested manifest schema strict field key/presence.
 - [Fixture](aisu_review_utf8_typed_segment_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_typed_segment_context.py)
+
+### R304 / R216 — exact nested documentary schema (A10)
+R303 independently pinned blob `d73491693a2a5adccfca55962ee40faa8c79d963`: projection matches 4/7, exact key sets 2/7, strict match 1/7. Additional keys at top, segment and range are distinct from declared content; missing, null and alias start held. Synthetic only, no authority/compatibility/migration conclusion. Next: unknown field duplication and strict nested types.
+- [Fixture](aisu_review_utf8_nested_manifest_schema_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_nested_manifest_schema.py)
