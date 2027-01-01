@@ -1846,3 +1846,7 @@ Pin R324 blob `cb141bc5fa06ee250df873a9f477ccddb831dfb0` transitively to typed s
 ### R326 / R238 — independent frame digest witness (A10)
 Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate self-digests6/7; independent content digest3/7; typed header6/7; exact length5/7; strict1/7. Whitespace/reordered/wrong-source content may be self-consistent, not independent evidence. Synthetic only, no actual authority/compatibility/migration. Next: independently declared digest value/type and frame source context.
 - [Fixture](aisu_review_independent_framed_digest_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_independent_framed_digest_witness.py)
+
+
+### R239: independent framed digest value and context
+- [Fixture](aisu_review_framed_digest_value_context_fixture.json): exact typed digest and independent source context; expected strict 1/9 (8 holds). No actual authorization, compatibility or migration. Next: independent encoding declaration with malformed digest lexical controls.
