@@ -1772,3 +1772,7 @@ Pin R307 blob `9552b11c37ecd6478c0ddfda762953c835b29cba` as source for exact pol
 ### R309 / R221 — declaration key schema and typed presence (A10)
 Pin R308 exact blob `0d9c572470ffd7aafc35d405b7151ccbc92b86d5`. Projection equality 3/7, exact key sets4/7, typed required fields2/7, strict1/7. Missing/null/alias and Boolean/string version held; extra null distinct from declared absence. Synthetic only; real authority, compatibility and migration unknown. Next: bind declaration raw bytes and independent revision digest.
 - [Fixture](aisu_review_policy_declaration_schema_presence_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_declaration_schema_presence.py)
+
+### R310 / R222 — independent raw declaration revision witness (A10)
+Pin R309 actual prior blob `955cf69a134662cb148093e7655a47da74d45499`; derive expected compact UTF8 declaration SHA256 from pinned canonical declaration. Decoded equality5/6, raw-byte equality3/6, exact source revision4/6, strict conjunction1/6. Whitespace/order policies distinct; alias or wrong source held even for same raw bytes. Synthetic only; no real authority, compatibility or migration. Next: explicit independent serialization/version declaration and raw-byte witness envelope.
+- [Fixture](aisu_review_policy_raw_revision_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_raw_revision_witness.py)

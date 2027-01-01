@@ -1351,3 +1351,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_policy_declaration_schema_presence.py
           python -m unittest discover -s scripts -p 'test_aisu_review_policy_declaration_schema_presence.py' -v
+
+      - name: Check aisu review policy raw revision witness
+        run: |
+          python scripts/analyze_aisu_review_policy_raw_revision_witness.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_policy_raw_revision_witness.py' -v
