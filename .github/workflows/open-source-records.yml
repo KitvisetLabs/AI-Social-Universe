@@ -1471,3 +1471,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_policy_receipt_field_set.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_policy_receipt_field_set.py' -v
+
+      - name: Check aisu review raw receipt duplicate boundary
+        run: |
+          python scripts/analyze_aisu_review_raw_receipt_duplicate_boundary.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_raw_receipt_duplicate_boundary.py' -v

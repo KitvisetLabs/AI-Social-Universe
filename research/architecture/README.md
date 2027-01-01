@@ -1874,3 +1874,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R245: independently pinned receipt field set
 - [Fixture](aisu_review_independent_policy_receipt_field_set_fixture.json): exact bytes9/10, field set6/10, typed context2/10, strict1/10. No actual authorization. Next: raw duplicate field receipt parser against independent field declaration.
+
+
+### R246: raw receipt duplicate field parser
+- [Fixture](aisu_review_raw_receipt_duplicate_boundary_fixture.json): default parsed projection 5/10, four local duplicate cases rejected; strict2/10 (canonical and whitespace only). Prior evidence blob exact. No actual permission. Next: nested duplicate scopes vs distinct sibling fields.
