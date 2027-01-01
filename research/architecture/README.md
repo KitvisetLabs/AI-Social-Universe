@@ -1826,3 +1826,7 @@ Pin R319 exact prior chain. Decoded equality7/7, exact primitive types5/7, compa
 ### R321 / R233 — independently declared path serialization policy (A10)
 Pin R320 exact prior blob `304c5f6592e55def196e4fb28f04d1b0a47cc4ff`. Independent declared policy raw-exact, context decoded-exact, fixed envelope path order. Known policy5/7 context5/7 header5/7 shape6/7 strict1/7. Swapping policies, aliases, missing or extra header held. Synthetic only, no authority/compatibility/migration. Next: nested independently declared policy keys and raw source witness.
 - [Fixture](aisu_review_independent_path_serialization_policy_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_independent_path_serialization_policy.py)
+
+### R322 / R234 — nested independent policy source witness (A10)
+Pin R321 blob `95349e8e29b98ffb1cca0a2af4e12b2bf1c64b59`. Policy projection4/7, exact source5/7, exact keys5/7, strict1/7. Source case alias/wrong source, swapped policy, unknown nested field or missing policy held. Synthetic documentary only, no actual authority/compatibility/migration. Next: fully typed nested source metadata identity.
+- [Fixture](aisu_review_nested_policy_source_witness_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_nested_policy_source_witness.py)

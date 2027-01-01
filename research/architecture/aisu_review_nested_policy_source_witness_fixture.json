@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic independently pinned nested serialization policy source witness",
+  "prior_path": "research/architecture/aisu_review_independent_path_serialization_policy_fixture.json",
+  "prior_blob": "95349e8e29b98ffb1cca0a2af4e12b2bf1c64b59",
+  "cases": [
+    "canonical",
+    "swap-policy-context",
+    "case-alias",
+    "source-uppercase",
+    "wrong-source",
+    "unknown-nested-key",
+    "missing-policy"
+  ],
+  "expected": {
+    "policy_projection": 4,
+    "source_pin": 5,
+    "exact_keys": 5,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
