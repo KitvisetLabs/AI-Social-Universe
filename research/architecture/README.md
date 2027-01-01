@@ -1934,3 +1934,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R260: independent encoding/version pair witness
 - [Fixture](aisu_review_independent_encoding_version_pair_fixture.json): explicitly declared pairs6/10, context8/10, digest text9/10, body9/10, strict2/10. No actual authorization. Next: exact pair table revision and independent receipt source scope.
+
+
+### R261: independently pinned encoding pair table revision
+- [Fixture](aisu_review_independent_encoding_pair_table_revision_fixture.json): pair8/10, exact context5/10, body9/10, strict2/10. No actual authorization. Next: explicit typed table schema and duplicate rows.

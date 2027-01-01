@@ -1,0 +1,42 @@
+{
+  "scope": "Synthetic independent encoding pair table revision and exact receipt context; no actual authorization",
+  "prior_path": "research/architecture/aisu_review_independent_encoding_version_pair_fixture.json",
+  "prior_blob": "58be6f43d1c2b688993db62b85f695686de0bd8c",
+  "allowed_pairs": [
+    [
+      "hex-lower-v1",
+      1
+    ],
+    [
+      "base64-v2",
+      2
+    ]
+  ],
+  "expected_context": {
+    "table_revision": "R348",
+    "schema_version": 1,
+    "purpose": "documentary-review"
+  },
+  "cases": [
+    "canonical-hex",
+    "canonical-base64",
+    "wrong-table-revision",
+    "wrong-table-blob",
+    "bool-schema",
+    "unlisted-pair",
+    "bool-pair",
+    "wrong-context",
+    "extra-field",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "pair_exact": 8,
+    "context_exact": 5,
+    "body_exact": 9,
+    "strict": 2,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
