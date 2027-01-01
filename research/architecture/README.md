@@ -1862,3 +1862,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R242: independently declared source alias policy
 - [Fixture](aisu_review_independent_source_alias_policy_fixture.json): eight allowed alias values, five exact other scopes, two strict passes/ten cases; explicit alias is not automatic normalization or authorization. Next: independently bind alias declarations to source/version context.
+
+
+### R243: independent exact alias/version pair witness
+- [Fixture](aisu_review_independent_alias_version_pair_fixture.json): allowed pair 5/10, independent source context 8/10, strict intersection 3/10; no real compatibility or permission inferred. Next: same alias/version tuple with independent policy revision pin.
