@@ -1,0 +1,118 @@
+{
+  "scope": "Synthetic revision receipt envelope digest and context",
+  "prior_path": "research/architecture/aisu_review_independent_raw_header_declaration_revision_fixture.json",
+  "prior_blob": "96fc5b022c0ba3c7b2524341e56d3668dc69e5b6",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "expected_digests": [
+    "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+    "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d"
+  ],
+  "cases": [
+    "canonical",
+    "receipt-id-swapped",
+    "revision-alias",
+    "receipt-id-bool",
+    "extra-field",
+    "source-revision-swapped",
+    "digest-swapped",
+    "whitespace-rehash",
+    "receipt-reordered",
+    "body-mutated"
+  ],
+  "expected": {
+    "cases": 10,
+    "typed": 8,
+    "context_exact": 4,
+    "pin_exact": 7,
+    "payload_matches": 3,
+    "body_exact": 9,
+    "strict": 1,
+    "held": 9
+  },
+  "actual_authority": null,
+  "algorithms": [
+    {
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "policies": [
+    {
+      "serialization": "raw-v1",
+      "version": 1
+    },
+    {
+      "serialization": "raw-v2",
+      "version": 2
+    }
+  ],
+  "frames": [
+    {
+      "offset": 0,
+      "length": 1
+    },
+    {
+      "offset": 1,
+      "length": 1
+    }
+  ],
+  "headers": [
+    {
+      "name": "record-A",
+      "schema": "frame-A",
+      "version": 1,
+      "length": 1
+    },
+    {
+      "name": "record-B",
+      "schema": "frame-B",
+      "version": 2,
+      "length": 1
+    }
+  ],
+  "raw_headers": [
+    "{\"name\":\"record-A\",\"schema\":\"frame-A\",\"version\":1,\"length\":1}",
+    "{\"name\":\"record-B\",\"schema\":\"frame-B\",\"version\":2,\"length\":1}"
+  ],
+  "declaration_context": [
+    {
+      "row_id": "row-01",
+      "source": "document-A",
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "row_id": "row-02",
+      "source": "document-B",
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "source_revisions": [
+    "document-A@r1",
+    "document-B@r2"
+  ],
+  "receipt_ids": [
+    "receipt-01",
+    "receipt-02"
+  ]
+}
