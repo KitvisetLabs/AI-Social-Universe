@@ -1902,3 +1902,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R252: independent frame offsets and segment digests
 - [Fixture](aisu_review_independent_frame_offsets_digest_fixture.json): exact ranges5/10, digest claims8/10, raw segments8/10, intersection1/10; no actual authority. Next: independently declared digest envelope binds label/offset/length.
+
+
+### R253: independently pinned frame digest envelope
+- [Fixture](aisu_review_independent_frame_digest_envelope_fixture.json): self-consistent digest9/10 but exact envelope2/10, raw segments9/10, strict1/10. No actual authorization. Next: exact digest-envelope algorithm/version declaration and type scope.
