@@ -1970,3 +1970,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R271 independent raw header digest witness
 - [Fixture](aisu_review_independent_row_raw_header_digest_fixture.json); prior exact blob supplies independently declared raw bytes. Candidate whitespace+self-rehash matches itself but not independent digest. Typed8/10 pin exact5/10 raw exact6/10 strict1/10. Synthetic only. Next digest declaration schema and source context.
+
+### R272 independent raw digest declaration and source scope
+- [Fixture](aisu_review_independent_raw_header_digest_declaration_fixture.json); typed7/10 context exact4/10 independent pin5/10 payload matches6/10 strict1/10. Matching digest without source/row/algorithm context is insufficient. Synthetic only; next declaration revision binding.
