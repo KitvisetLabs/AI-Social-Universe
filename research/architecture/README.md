@@ -1740,3 +1740,7 @@ Reproduce `python scripts/analyze_aisu_review_utf8_segment_boundary_lengths.py`,
 ### R301 / R213 — UTF8 segment content and label manifest (A10)
 Pin R300 fixture blob `fa2d523789397b15c567635cf8e2225a0c5e9316`: raw UTF8 frame and ranges [0,3), [3,8), [8,9), [9,11). Independent exact label/offset declaration; per-segment SHA256 multiset admits 5/6, ordered content 4/6, label multiset 3/6, strict manifest 1/6. Swapped labels are not a new permission. Synthetic documentary fixture only; real identity, authority, migration, compatibility remain unknown. Next: independent digest declaration keyed to segment label and position.
 - [Fixture](aisu_review_utf8_segment_content_manifest_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_segment_content_manifest.py)
+
+### R302 / R214 — UTF8 content digest context (A10)
+Pin R301 manifest blob `a85bd6fcd93c244caffcadde41048c995697dac2` and transitively R300 raw/range fixture. Per-segment digest binds independent document/revision declaration, index, label, byte range, content hash in JSON tuple. Content multiset accepts 5/6, context 4/6, ordered contextual digests 1/6, strict 1/6. Same raw content does not authorize document/revision alias. Synthetic only; authority, compatibility and migration remain unknown. Next: typed context field/serialization controls.
+- [Fixture](aisu_review_utf8_segment_digest_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_segment_digest_context.py)
