@@ -1930,3 +1930,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R259: independent encoding/version/source header
 - [Fixture](aisu_review_independent_encoding_version_source_fixture.json): exact header3/10, exact digest9/10, body9/10, strict1/10. No actual authorization. Next: explicit encoding/version pair compatibility declaration and source context.
+
+
+### R260: independent encoding/version pair witness
+- [Fixture](aisu_review_independent_encoding_version_pair_fixture.json): explicitly declared pairs6/10, context8/10, digest text9/10, body9/10, strict2/10. No actual authorization. Next: exact pair table revision and independent receipt source scope.
