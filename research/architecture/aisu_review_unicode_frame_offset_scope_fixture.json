@@ -1,0 +1,48 @@
+{
+  "scope": "Synthetic namespace frame tied to prior exact mapping pin, no real authority",
+  "source_path": "research/architecture/aisu_review_raw_namespace_mapping_rows_fixture.json",
+  "source_blob": "275f0a481d50273b42ae36afdd60664d522bc5bd",
+  "expected_raw": "S1:Café:S2",
+  "expected_offset": 9,
+  "cases": [
+    {
+      "id": "canonical",
+      "raw": "S1:Café:S2",
+      "offset": 9
+    },
+    {
+      "id": "codepoint-offset",
+      "raw": "S1:Café:S2",
+      "offset": 8
+    },
+    {
+      "id": "decomposed",
+      "raw": "S1:Café:S2",
+      "offset": 10
+    },
+    {
+      "id": "fullwidth",
+      "raw": "Ｓ１:Café:S2",
+      "offset": 13
+    },
+    {
+      "id": "leading-space",
+      "raw": " S1:Café:S2",
+      "offset": 10
+    },
+    {
+      "id": "text-offset",
+      "raw": "S1:Café:S2",
+      "offset": "9"
+    }
+  ],
+  "expected_counts": {
+    "normalized_match": 5,
+    "raw_match": 3,
+    "typed_actual_offset": 4,
+    "strict_frame": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

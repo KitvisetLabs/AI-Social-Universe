@@ -1724,3 +1724,9 @@ Reproduce `python scripts/analyze_aisu_review_namespace_digest_algorithm_scope.p
 6 กรณี synthetic ตรึง R295 mapping blob275f0a481d50273b42ae36afdd60664d522bc5bd. Parsed tuple match5/6, exact raw2/6, declared byte length5/6, strict frame1/6. Pretty/escape/leading space ไม่เท่า raw; raw เดิมแต่ length ผิดต้อง hold. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_namespace_raw_serialization_frame.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_namespace_raw_serialization_frame.py' -v`; [fixture](./aisu_review_namespace_raw_serialization_frame_fixture.json).
+
+## AISU-R299: Unicode byte offset ต่างจาก codepoint offset และ normalized text
+
+6 กรณี synthetic S1:Café:S2 จาก pinned mapping R295; suffix S2 เริ่ม byte9 (codepoint8). Normalized NFKC match5/6, raw exact3/6, typed actual byte offset4/6, strict1/6. Decomposed/fullwidth รูปแบบใหม่เปลี่ยน offsets แต่อาจ normalize ตรง; leading space/string offset ไม่รับ raw witness. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_unicode_frame_offset_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_unicode_frame_offset_scope.py' -v`; [fixture](./aisu_review_unicode_frame_offset_scope_fixture.json).

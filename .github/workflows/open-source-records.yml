@@ -1296,3 +1296,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_namespace_raw_serialization_frame.py
           python -m unittest discover -s scripts -p 'test_aisu_review_namespace_raw_serialization_frame.py' -v
+
+      - name: Check aisu review unicode frame offset scope
+        run: |
+          python scripts/analyze_aisu_review_unicode_frame_offset_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_unicode_frame_offset_scope.py' -v
