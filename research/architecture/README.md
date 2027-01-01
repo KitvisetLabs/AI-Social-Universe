@@ -1736,3 +1736,7 @@ Reproduce `python scripts/analyze_aisu_review_unicode_frame_offset_scope.py`, `p
 6 กรณี synthetic จาก pinned R299 frame S1:Café:S2. Exact ranges [0,3),[3,8),[8,9),[9,11); all segments UTF8 valid5/6, disjoint complete5/6, raw match5/6, exact range1/6, strict1/6. Codepoint cut ตัด multibyte, merged/reverse/gap/decomposed แม้บางกรณี byte coverage สมบูรณ์ไม่ใช่ independent segmentation. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_utf8_segment_boundary_lengths.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_utf8_segment_boundary_lengths.py' -v`; [fixture](./aisu_review_utf8_segment_boundary_lengths_fixture.json).
+
+### R301 / R213 — UTF8 segment content and label manifest (A10)
+Pin R300 fixture blob `fa2d523789397b15c567635cf8e2225a0c5e9316`: raw UTF8 frame and ranges [0,3), [3,8), [8,9), [9,11). Independent exact label/offset declaration; per-segment SHA256 multiset admits 5/6, ordered content 4/6, label multiset 3/6, strict manifest 1/6. Swapped labels are not a new permission. Synthetic documentary fixture only; real identity, authority, migration, compatibility remain unknown. Next: independent digest declaration keyed to segment label and position.
+- [Fixture](aisu_review_utf8_segment_content_manifest_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_utf8_segment_content_manifest.py)
