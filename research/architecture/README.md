@@ -1806,3 +1806,7 @@ Pin R314 blob `555cc4b6f1dc8a68219388d80b8e532da1f5e9c8` as historical control. 
 ### R316 / R228 — independent serialization policy key presence (A10)
 Pin R315 blob `02495d1cff636e9c2417801dafd2022444831434`. Projection4/7; exact key set4/7; required primitive type2/7; strict1/7. Extra/null/missing/key alias and Boolean/integer field substitution remain held. Synthetic documentary only, no authority/compatibility/migration. Next: raw duplicate declaration fields vs typed projection.
 - [Fixture](aisu_review_serialization_policy_key_presence_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_serialization_policy_key_presence.py)
+
+### R317 / R229 — raw duplicate policy field scope (A10)
+Pin R316 exact `055fa52c7e6c0d2f35a593329b97884a0832b0f8` and transitive declared policy. Last-wins projection7/7, recursive unique3/7, strict1/7. Same or conflicting decoded duplicate/escaped keys held; extra field and float alias not evidence of exact policy. Synthetic documentary only, no authority/compatibility/migration. Next: exact duplicate scope at policy vs nested context.
+- [Fixture](aisu_review_serialization_policy_raw_duplicate_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_serialization_policy_raw_duplicate.py)
