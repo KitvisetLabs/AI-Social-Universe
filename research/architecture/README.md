@@ -1964,3 +1964,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R269 independently declared row frame header
 - [Fixture](aisu_review_independent_row_frame_header_fixture.json); typed7/10 header exact3/10 length matches5/10 digest exact6/10 strict1/10. Same lengths do not identify schema or revision. Synthetic documentary only. Next independently pinned raw header bytes.
+
+### R270 independent raw frame header vs decoded projection
+- [Fixture](aisu_review_independent_row_frame_raw_header_fixture.json); parsed8/10 typed6/10 decoded equal5/10 raw exact2/10 strict1/10. Whitespace, ordering and Unicode escape may preserve projection but not raw evidence. Synthetic documentary only; next independently scoped byte digest.
