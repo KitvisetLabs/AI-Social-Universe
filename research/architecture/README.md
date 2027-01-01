@@ -2000,3 +2000,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R281 independent length metadata receipt source
 - [Fixture](aisu_review_independent_length_metadata_receipt_source_fixture.json); typed7/10 metadata exact3/10 metadata pin6/10 match4/10 payload pin6/10 match7/10 strict1/10. Separate metadata and payload rehash independently held. Synthetic only; next metadata serialization version.
+
+### R282 metadata versus payload serialization/version receipts
+- [Fixture](aisu_review_independent_metadata_payload_serialization_version_fixture.json); typed7/10 metadata exact5/10 metadata pin6/10 match5/10 payload pin5/10 match6/10 strict1/10. Independent self-rehash channels held. Synthetic only; next metadata context witness digest.
