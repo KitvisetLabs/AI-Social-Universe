@@ -1786,3 +1786,7 @@ Pin R310 blob `f7df6bb058dbfcbc164bd9cda2926b9f331520ca`: independent declared s
 ### R312 / R224 — exact digest field schema (A10)
 Pin R311 blob `8dc59c20894f13a73195d750e683d323e1ec3820` and transitively the R310 declaration. Exact key sets6/8; digest value3/8; required primitive types4/8; strict conjunction1/8. Uppercase, wrong, list/null/missing digest and Boolean version or extra key held. Synthetic only; no actual authorization, compatibility or migration. Next: raw digest lexical validation and independent context/version field binding.
 - [Fixture](aisu_review_policy_digest_field_schema_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_policy_digest_field_schema.py)
+
+### R313 / R225 — exact typed digest encoding context (A10)
+Pin R312 blob `7135e74820ab7d43a0c3e754372b1e9395d7b67e` and transitive source. Decoded bytes5/7, lower-hex lexical4/7, context5/7, strict1/7. Whitespace/case aliases and list representation held; no actual authorization, compatibility or migration. Owner noncoercive ethical framework above remains binding research context. Next: separate digest lexical declaration and policy context witness.
+- [Fixture](aisu_review_digest_encoding_context_fixture.json) · [Analyzer](../../scripts/analyze_aisu_review_digest_encoding_context.py)

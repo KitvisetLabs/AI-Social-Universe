@@ -1366,3 +1366,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_policy_digest_field_schema.py
           python -m unittest discover -s scripts -p 'test_aisu_review_policy_digest_field_schema.py' -v
+
+      - name: Check aisu review digest encoding context
+        run: |
+          python scripts/analyze_aisu_review_digest_encoding_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_digest_encoding_context.py' -v

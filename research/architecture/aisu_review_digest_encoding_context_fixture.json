@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic typed digest encoding context",
+  "prior_path": "research/architecture/aisu_review_policy_digest_field_schema_fixture.json",
+  "prior_blob": "7135e74820ab7d43a0c3e754372b1e9395d7b67e",
+  "expected": {
+    "decoded_bytes": 5,
+    "lexical_lower_hex": 4,
+    "context_match": 5,
+    "strict": 1
+  },
+  "cases": [
+    "canonical",
+    "uppercase",
+    "space",
+    "wrong-digest",
+    "encoding-alias",
+    "wrong-context",
+    "byte-list"
+  ],
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}
