@@ -1958,3 +1958,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R267 independent row serialization policy
 - [Fixture](aisu_review_independent_row_serialization_policy_fixture.json); declared raw serialization/version and independently pinned digest. Strict 1/10; newline self-rehash held. Synthetic documentary only. Next independent length/frame declaration.
+
+### R268 independent row byte length and offset
+- [Fixture](aisu_review_independent_row_frame_length_fixture.json); typed 5/10, pinned frame exact3/10, actual frame matches2/10, strict1/10. Append+self-rehash cannot satisfy independent frame. Synthetic documentary only; next independently pinned header/schema.
