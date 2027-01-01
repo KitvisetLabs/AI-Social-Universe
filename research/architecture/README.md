@@ -2021,3 +2021,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R288 independent frame metadata source tuple revision
 - [Fixture](aisu_review_independent_frame_metadata_source_tuple_revision_fixture.json); typed7/10 metadata exact3/10 pin6/10 match4/10 separate payload pin6/10 match7/10 strict1/10. Path alias and namespace/revision swaps held. Synthetic only; next independent raw source tuple encoding.
+
+### R289 independent raw metadata source tuple encoding
+- [Fixture](aisu_review_independent_frame_metadata_source_tuple_encoding_fixture.json); typed7/10 context exact4/10 naive equal5/10 independent pin6/10 witness match3/10 strict1/10. Boundary move preserves naive string, lexical escape holds raw evidence. Synthetic only; next independent metadata tuple framing declaration.
