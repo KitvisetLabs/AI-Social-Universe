@@ -1712,3 +1712,9 @@ Reproduce `python scripts/analyze_aisu_review_raw_namespace_mapping_rows.py`, `p
 7 กรณี synthetic ตรึง R295 fixture blob275f0a481d50273b42ae36afdd60664d522bc5bd ที่ exact commit9414c600f7f4f35562657d661f237ef14a179f12. Mapping projection7/7, version exact int1 3/7, ordered rows6/7, strict1/7. Bool/string/unknown/missing version, reverse และ extra ไม่ใช่ declaration เดิม แม้ map เท่ากัน. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
 
 Reproduce `python scripts/analyze_aisu_review_namespace_version_doc_pin.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_namespace_version_doc_pin.py' -v`; [fixture](./aisu_review_namespace_version_doc_pin_fixture.json).
+
+## AISU-R297: mapping digest algorithm และ source revision อิสระ
+
+7 กรณี synthetic ตรึง R295 mapping fixture exact blob275f0a481d50273b42ae36afdd60664d522bc5bd. Self digest7/7, algorithm exact5/7, revision6/7, independent digest3/7, strict1/7. Alias SHA256 คืน digest เดียวแต่ declaration ไม่ตรง; reversed list/dict/changed namespace/stale revision แยกกัน. ไม่มี authority/compatibility/migration จริง. M01/M11/M17 PR3 unmerged A10 original ไม่ใช้เครดิต B5.
+
+Reproduce `python scripts/analyze_aisu_review_namespace_digest_algorithm_scope.py`, `python -m unittest discover -s scripts -p 'test_aisu_review_namespace_digest_algorithm_scope.py' -v`; [fixture](./aisu_review_namespace_digest_algorithm_scope_fixture.json).

@@ -1,0 +1,58 @@
+{
+  "scope": "Synthetic independent namespace version digest policy, no actual authority",
+  "source_path": "research/architecture/aisu_review_raw_namespace_mapping_rows_fixture.json",
+  "source_git_blob": "275f0a481d50273b42ae36afdd60664d522bc5bd",
+  "source_revision": "9414c600f7f4f35562657d661f237ef14a179f12",
+  "expected_policy": {
+    "version": 1,
+    "algorithm": "sha256",
+    "serialization": "compact-json-list"
+  },
+  "cases": [
+    {
+      "id": "canonical",
+      "algorithm": "sha256",
+      "change": "none"
+    },
+    {
+      "id": "sha512",
+      "algorithm": "sha512",
+      "change": "none"
+    },
+    {
+      "id": "uppercase",
+      "algorithm": "SHA256",
+      "change": "none"
+    },
+    {
+      "id": "reverse",
+      "algorithm": "sha256",
+      "change": "reverse"
+    },
+    {
+      "id": "dict",
+      "algorithm": "sha256",
+      "change": "dict"
+    },
+    {
+      "id": "changed-mapping",
+      "algorithm": "sha256",
+      "change": "mapping"
+    },
+    {
+      "id": "stale-revision",
+      "algorithm": "sha256",
+      "change": "revision"
+    }
+  ],
+  "expected_counts": {
+    "self_digest": 7,
+    "algorithm_exact": 5,
+    "source_revision_exact": 6,
+    "independent_digest": 3,
+    "strict": 1
+  },
+  "actual_authority": null,
+  "actual_compatibility": null,
+  "actual_migration": null
+}

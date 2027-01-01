@@ -1286,3 +1286,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_namespace_version_doc_pin.py
           python -m unittest discover -s scripts -p 'test_aisu_review_namespace_version_doc_pin.py' -v
+
+      - name: Check aisu review namespace digest algorithm scope
+        run: |
+          python scripts/analyze_aisu_review_namespace_digest_algorithm_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_namespace_digest_algorithm_scope.py' -v
