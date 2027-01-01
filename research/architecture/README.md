@@ -1914,3 +1914,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R255: independent digest declaration lexical comparator
 - [Fixture](aisu_review_independent_digest_declaration_lexical_fixture.json): projection7/10, duplicate-free5/10, raw declaration2/10, body9/10, strict1/10. No actual authorization. Next: independent declaration digest/length and raw witness identity.
+
+
+### R256: independent declaration digest/length comparator
+- [Fixture](aisu_review_independent_declaration_digest_length_fixture.json): self digest9/10, typed observed length7/10, expected digest5/10, raw6/10, body9/10, strict1/10. No actual authority. Next: receipt raw declaration algorithm and digest value type binding.

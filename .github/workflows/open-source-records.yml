@@ -1521,3 +1521,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_digest_declaration_lexical.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_digest_declaration_lexical.py' -v
+
+      - name: Check aisu review independent declaration digest length
+        run: |
+          python scripts/analyze_aisu_review_independent_declaration_digest_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_declaration_digest_length.py' -v
