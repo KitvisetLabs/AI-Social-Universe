@@ -2009,3 +2009,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R284 independent metadata/payload context witness tuple frame
 - [Fixture](aisu_review_independent_metadata_payload_witness_tuple_frame_fixture.json); typed7/10 context exact4/10 naive concatenation5/10 pin exact6/10 witness match3/10 strict1/10; boundary move defeats naive equality and escaped raw representation held. Synthetic only; next independent witness tuple frame version.
+
+### R285 independent witness tuple frame/version
+- [Fixture](aisu_review_independent_witness_tuple_frame_version_fixture.json); typed7/10 context exact4/10 independent pin6/10 matching witness3/10 strict1/10; frame/version swap and self-rehash held. Synthetic only; next version-specific frame length.
