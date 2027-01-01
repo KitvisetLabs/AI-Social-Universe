@@ -1866,3 +1866,7 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R243: independent exact alias/version pair witness
 - [Fixture](aisu_review_independent_alias_version_pair_fixture.json): allowed pair 5/10, independent source context 8/10, strict intersection 3/10; no real compatibility or permission inferred. Next: same alias/version tuple with independent policy revision pin.
+
+
+### R244: independent alias version policy revision witness
+- [Fixture](aisu_review_alias_version_policy_revision_witness_fixture.json): pair8/10, scope4/10, strict2/10; predecessor table is independently blob pinned. No actual authority or compatibility; next: independently scoped raw policy schema field set.

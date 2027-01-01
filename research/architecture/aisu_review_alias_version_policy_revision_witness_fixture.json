@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic independent alias/version policy revision witness; no inferred actual permission",
+  "prior_path": "research/architecture/aisu_review_independent_alias_version_pair_fixture.json",
+  "prior_blob": "4964a817cb5ceec8cea50cbe47fd2fddb08c8e76",
+  "expected_context": {
+    "policy_revision": "R331",
+    "policy_schema": 1,
+    "channel": "review"
+  },
+  "allowed_pairs": [
+    [
+      "review-fixture",
+      1
+    ],
+    [
+      "review-fixture",
+      2
+    ],
+    [
+      "review-fixture-v1",
+      2
+    ]
+  ],
+  "cases": [
+    "canonical",
+    "declared-alias",
+    "wrong-policy-revision",
+    "policy-schema-bool",
+    "wrong-policy-blob",
+    "pair-unlisted",
+    "pair-bool",
+    "wrong-channel",
+    "extra-field",
+    "missing-policy-revision"
+  ],
+  "expected": {
+    "cases": 10,
+    "pair_exact": 8,
+    "scope_exact": 4,
+    "strict": 2,
+    "held": 8
+  },
+  "actual_authority": null,
+  "actual_compatibility": null
+}
