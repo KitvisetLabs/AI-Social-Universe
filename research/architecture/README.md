@@ -2081,3 +2081,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R308 independently declared Unicode normalization projection
 [Fixture](aisu_review_city_game_independent_unicode_policy_fixture.json) exact immutable raw and independent raw/NFC/NFD projected evidence kept separate. Four matched/eight held expected; normalization projection may match another source spelling but never substitute raw receipt; candidate policy swap and unknown mode held. No actual authority. Next: declared normalization transform/version and raw collision multiplicity.
+
+### R309 independent transform revision and collision multiplicity
+[Fixture](aisu_review_city_game_transform_revision_collision_fixture.json) NFC projection produces one distinct projected digest from two distinct raw evidence receipts. Three matching/nine held expected; independent transform revision, raw multiplicity, exact ordered or independently disclosed multiset policy preserved. Deduplication by projection loses evidence and is held. No actual authority. Next: collision group identity witness and transform scope.
