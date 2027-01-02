@@ -2039,3 +2039,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R294 city/game robust common decision across feasible completions
 - [Fixture](aisu_review_city_game_robust_common_decision_fixture.json); toy one-unit opportunity, fixed action max-min vs completion-informed upper. Known baseline both2/3; unknown first two counts with total2 yields three supports, common robust0 vs adaptive1/3; total3 gives robust1/3 vs adaptive1/2. Unknown total both0; impossible/Boolean total held. No actual decisions/population/forecast, owner strategy root README. Next partial information partition and uncertainty-safe comparison.
+
+### R295 city/game partial-information partition
+- [Fixture](aisu_review_city_game_partial_information_partition_fixture.json); three-support toy, no info robust0, first-zero and first-full two-cell partitions1/3 (full revelation upper1/3), middle-isolated two-cell partition0. Same cell count does not identify information value. Four malformed partitions held. No actual population/decision/forecast; owner strategy root README. Next partition cost thresholds and common policies under uncertain signals.
