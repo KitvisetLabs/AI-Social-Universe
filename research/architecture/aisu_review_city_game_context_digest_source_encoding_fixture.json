@@ -1,0 +1,188 @@
+{
+  "scope": "Synthetic independently pinned context segment source envelope and encoding declaration",
+  "prior_path": "research/architecture/aisu_review_city_game_relation_offsets_segment_digest_fixture.json",
+  "prior_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "encoding-alias",
+      "receipt": {
+        "encoding": "json",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "source-field-swap",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context_digest",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "source-revision",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R322",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "source-blob",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "0000000000000000000000000000000000000000",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "source-frame",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "typed-length",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": "471",
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "selfhash-space",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 472,
+        "byte_digest": "ded3aae21503352299bd07c1b492a6e16f9a10fadee2598948d81ab1412b0925",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"} "
+      }
+    },
+    {
+      "id": "selfhash-duplicate",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 487,
+        "byte_digest": "4cc2cfde81a5dc36017daf44fa229c159922897e84b65ba29182be78301d5203",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":false,\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "selfhash-boolean",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 475,
+        "byte_digest": "2bbdfab07ff7233c546c05d4ae6a82ba56198180ee0fd713b75a78ef5d386b1c",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":false,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "digest-case",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "D39C2A8E31FB0E0E69157302B246EBA54E3482C0B74C70E449DDB7D424AF6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}"
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "encoding": "utf8-json-canonical-v1",
+        "source_field": "context",
+        "source_blob": "83aca0f5af4c3ae8f5f48b3a9db21f6df0a7652b",
+        "source_revision": "R321",
+        "source_frame_digest": "69a3824c4ee102ebc29418f56a5433f3cd2521fbc83e69c3a15b1d8be3c1f975",
+        "byte_length": 471,
+        "byte_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200",
+        "raw": "{\"from\":{\"evidence_digest\":\"4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de\",\"id\":\"predecessor\"},\"graph_digest\":\"b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774\",\"ordinal\":0,\"relation_type\":\"directed-source-receipt\",\"schema\":\"synthetic-edge-context-v1\",\"to\":{\"evidence_digest\":\"e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141\",\"id\":\"subject\"},\"witness\":\"8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0\"}",
+        "actual": true
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "context_bytes": 471,
+    "decisions": {
+      "exact": "synthetic-match",
+      "encoding-alias": "held",
+      "source-field-swap": "held",
+      "source-revision": "held",
+      "source-blob": "held",
+      "source-frame": "held",
+      "typed-length": "held",
+      "selfhash-space": "held",
+      "selfhash-duplicate": "held",
+      "selfhash-boolean": "held",
+      "digest-case": "held",
+      "extra-field": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
