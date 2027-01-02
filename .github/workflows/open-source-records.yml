@@ -1811,3 +1811,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_frame_field_offsets.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_frame_field_offsets.py' -v
+
+      - name: Check aisu review city game field digest context
+        run: |
+          python scripts/analyze_aisu_review_city_game_field_digest_context.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_field_digest_context.py' -v

@@ -2096,3 +2096,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R313 independently parsed field offsets
 [Fixture](aisu_review_city_game_frame_field_offsets_fixture.json) parse the prior independent 301-byte frame's five fields from BE32 boundaries, exact offsets, label order, UTF8 and no trailing bytes. One matching/eleven held expected (misreported offset, overlap, label/order, truncation or self-rehash). No actual authority. Next: independent per-field digest and framing context.
+
+### R314 independent per-field content digest and context
+[Fixture](aisu_review_city_game_field_digest_context_fixture.json) five field digests computed from independently pinned exact frame byte slices; context digest additionally binds frame, label, offsets, length and scope. One matching/eleven held expected, self-rehash substitution or label/context/multiplicity changes held. No actual authority. Next: context algorithm/serialization declaration boundaries.

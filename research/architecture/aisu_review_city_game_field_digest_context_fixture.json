@@ -1,0 +1,907 @@
+{
+  "scope": "Synthetic field digest and independent framing context",
+  "prior_path": "research/architecture/aisu_review_city_game_frame_field_offsets_fixture.json",
+  "prior_blob": "5fe0632e3df131902b8af022d3a1376a1d4cfeb7",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "field-digest-swap",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "674c87087e5d70ed14b60f7e771052a601ebb57abf8529d3748e1cf53992ecf3"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-swap",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "215795cdd6af2e3628ee0af89727f3cc681e9e0fa790cff0459497ec370086a5"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "offset-selfhash",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 31,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "c819861b82b06d5ff41bcd57c640316e9c6800f8c158caf57fe7d7853927ffa4"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "length-selfhash",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 30,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "ab4917a38c758b62c1e379ccea369a1a81bef1276a808e7aba3bbc0fd8d0636f"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frame-substitute",
+      "receipt": {
+        "frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "f69884cc0cec25a90e1dc6da7f96e4540f542644079d4f62290098b3bb010328"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "36230eb7f17619e4c100528a558bc6cf988902d9a793aa710a3e89aed3efa6bd"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e8e38db7baac24f6a0219d1927f0f3029f2fb305a66d3daf4bb4bfb15dc34e55"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e1290d8e40763fd0ae37e88afa85ab698c155d964b2f4d1f610773781a4f28f0"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "68813d68dc7e89c129660a392f773322969828f4985573cf66c20d40a3fc621b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-swap",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "actual"
+            },
+            "context_digest": "43aa82f590b30409b8cc187a77c200e5ab1c01207726bf33f5957e0494696821"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "omit-field",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duplicate-field",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          },
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reorder",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "context-digest",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": 31,
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "typed-length",
+      "receipt": {
+        "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+        "fields": [
+          {
+            "context": {
+              "label": "repository",
+              "prefix_offset": 26,
+              "payload_offset": 30,
+              "length": "31",
+              "end": 61,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e78eeba458cdeb63ea79100341f8affbcb819e6aba7909c0d7fac1839f0a77a6"
+          },
+          {
+            "context": {
+              "label": "commit",
+              "prefix_offset": 61,
+              "payload_offset": 65,
+              "length": 40,
+              "end": 105,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232"
+          },
+          {
+            "context": {
+              "label": "path",
+              "prefix_offset": 105,
+              "payload_offset": 109,
+              "length": 80,
+              "end": 189,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6"
+          },
+          {
+            "context": {
+              "label": "blob",
+              "prefix_offset": 189,
+              "payload_offset": 193,
+              "length": 40,
+              "end": 233,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc"
+          },
+          {
+            "context": {
+              "label": "group_witness",
+              "prefix_offset": 233,
+              "payload_offset": 237,
+              "length": 64,
+              "end": 301,
+              "frame_digest": "598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab",
+              "segment_digest": "ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289",
+              "scope": "synthetic-field-v1"
+            },
+            "context_digest": "e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40"
+          }
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "fields": 5,
+    "decisions": {
+      "exact": "synthetic-match",
+      "field-digest-swap": "held",
+      "label-swap": "held",
+      "offset-selfhash": "held",
+      "length-selfhash": "held",
+      "frame-substitute": "held",
+      "scope-swap": "held",
+      "omit-field": "held",
+      "duplicate-field": "held",
+      "reorder": "held",
+      "context-digest": "held",
+      "typed-length": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
