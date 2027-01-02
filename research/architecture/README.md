@@ -2054,3 +2054,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R299 city/game finite partial-disclosure identification
 - [Fixture](aisu_review_city_game_partial_disclosure_identification_fixture.json); under one undisclosed candidate support, identified robust optima[0,1/4] with common policy0. Unknown signal association gives each possible completion optimum1/3 but common policy0: lower bound of optima not a deployable guarantee. Four toy/five held; unbounded missing count held. No actual decision/forecast/population. Owner grand strategy root README. Next count/identity disclosure refinement.
+
+### R300 city/game count and identity disclosure refinement
+- [Fixture](aisu_review_city_game_count_identity_disclosure_refinement_fixture.json); exact one hidden identity gives identified optimum1/3 but common0; count range1–2 widens identified[0,1/3] without improving common0. Requiring/excluding one exact candidate raises common1/3; known-plus-range excluding adverse candidate raises common1/4. Six toy/four held. No actual decision/forecast/population; owner grand strategy root README. Next partial identity evidence receipt and uncertain candidate universe.
