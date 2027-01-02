@@ -2063,3 +2063,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R302 independent receipt identity association
 [Fixture](aisu_review_city_game_receipt_identity_binding_fixture.json) pins independent case-to-reference association in comparator, not candidate. Six matched cases and six held; swapping reference ID and receipt together cannot reverse a prior count-one common robust 0 into specific completion 1/3. No actual authority or forecast. Next: independent association revision and multiplicity.
+
+### R303 association revision and multiplicity
+[Fixture](aisu_review_city_game_association_revision_multiplicity_fixture.json) compares entire ordered batch of six independent prior case-to-reference entries at exact R302. One exact and nine held (duplicate/omission/reorder/relabel/revision/type/field changes); individual valid row not enough for batch completeness. No actual authority or forecast. Next: explicitly distinguish batch order and multiset policy.

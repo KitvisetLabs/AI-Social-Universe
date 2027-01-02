@@ -1,0 +1,329 @@
+{
+  "scope": "Synthetic batch association revision and exact multiplicity",
+  "prior_path": "research/architecture/aisu_review_city_game_receipt_identity_binding_fixture.json",
+  "prior_blob": "84f81eff3c2b9c53fca8a65b9dc1fb7943816411",
+  "cases": [
+    {
+      "id": "exact",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "duplicate",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "omit",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        }
+      ]
+    },
+    {
+      "id": "replace-with-duplicate",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "reorder",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "relabel",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "old-revision",
+      "revision": "R301",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "future-revision",
+      "revision": "R303",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "typed-revision",
+      "revision": 302,
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "extra-field",
+      "revision": "R302",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one",
+          "actual": true
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "cases": 10,
+    "matched": 1,
+    "held": 9,
+    "decisions": {
+      "exact": "synthetic-match",
+      "duplicate": "held",
+      "omit": "held",
+      "replace-with-duplicate": "held",
+      "reorder": "held",
+      "relabel": "held",
+      "old-revision": "held",
+      "future-revision": "held",
+      "typed-revision": "held",
+      "extra-field": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
