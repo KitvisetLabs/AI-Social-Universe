@@ -1,0 +1,92 @@
+{
+  "scope": "Synthetic independently declared policy/batch serialization; no actual authority",
+  "prior_path": "research/architecture/aisu_review_city_game_independent_order_multiset_fixture.json",
+  "prior_blob": "a9cd2486b56f09424b1383649927ad9b657dc647",
+  "cases": [
+    {
+      "id": "ordered-exact",
+      "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "multiset-exact",
+      "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "multiset-permute",
+      "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "ordered-permute",
+      "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "scope-swap",
+      "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"actual\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "unknown-format",
+      "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"json\"}"
+    },
+    {
+      "id": "noncanonical-whitespace",
+      "raw": "{\n  \"scope\": \"synthetic-association-batch\",\n  \"revision\": \"R304\",\n  \"serialization\": \"utf8-json-canonical-v1\",\n  \"policy\": \"ordered\",\n  \"rows\": [\n    {\n      \"case_id\": \"count-one\",\n      \"reference_id\": \"count-one\"\n    },\n    {\n      \"case_id\": \"count-range\",\n      \"reference_id\": \"count-range\"\n    },\n    {\n      \"case_id\": \"identity-required\",\n      \"reference_id\": \"identity-required\"\n    },\n    {\n      \"case_id\": \"identity-excluded\",\n      \"reference_id\": \"identity-excluded\"\n    },\n    {\n      \"case_id\": \"known-plus-range\",\n      \"reference_id\": \"known-plus-range\"\n    },\n    {\n      \"case_id\": \"known-exclude-adverse\",\n      \"reference_id\": \"known-exclude-adverse\"\n    }\n  ]\n}"
+    },
+    {
+      "id": "duplicate-field",
+      "raw": "{\"policy\":\"multiset\",\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "policy-swap",
+      "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "duplicate-row",
+      "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"},{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "unknown-field",
+      "raw": "{\"actual\":true,\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    },
+    {
+      "id": "typed-revision",
+      "raw": "{\"policy\":\"ordered\",\"revision\":304,\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+    }
+  ],
+  "policy": {
+    "ordered-exact": "ordered",
+    "multiset-exact": "multiset",
+    "multiset-permute": "multiset",
+    "ordered-permute": "ordered",
+    "scope-swap": "ordered",
+    "unknown-format": "ordered",
+    "noncanonical-whitespace": "ordered",
+    "duplicate-field": "ordered",
+    "policy-swap": "ordered",
+    "duplicate-row": "multiset",
+    "unknown-field": "ordered",
+    "typed-revision": "ordered"
+  },
+  "expected": {
+    "cases": 12,
+    "matched": 3,
+    "held": 9,
+    "decisions": {
+      "ordered-exact": "synthetic-match",
+      "multiset-exact": "synthetic-match",
+      "multiset-permute": "synthetic-match",
+      "ordered-permute": "held",
+      "scope-swap": "held",
+      "unknown-format": "held",
+      "noncanonical-whitespace": "held",
+      "duplicate-field": "held",
+      "policy-swap": "held",
+      "duplicate-row": "held",
+      "unknown-field": "held",
+      "typed-revision": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

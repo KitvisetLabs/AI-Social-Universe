@@ -1766,3 +1766,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_independent_order_multiset.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_independent_order_multiset.py' -v
+
+      - name: Check aisu review city game policy batch serialization
+        run: |
+          python scripts/analyze_aisu_review_city_game_policy_batch_serialization.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_policy_batch_serialization.py' -v

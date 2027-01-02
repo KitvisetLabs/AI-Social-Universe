@@ -2069,3 +2069,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R304 independently declared order vs multiset
 [Fixture](aisu_review_city_game_independent_order_multiset_fixture.json) three matched and nine held: order-sensitive exact row order only, multiset allows permutation but not duplicate/replacement/omission or candidate policy change. No actual rights or authority. Next: independent serialization of policy and batch scope.
+
+### R305 policy and batch serialization
+[Fixture](aisu_review_city_game_policy_batch_serialization_fixture.json) requires canonical raw JSON with independently declared scope/revision/format/policy, rejects duplicate keys even when projected values match. Three matches and nine held expected; multiset reorder valid only under independent multiset policy. No actual authority. Next: raw envelope hash and byte length.
