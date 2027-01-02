@@ -2117,3 +2117,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R320 independent typed relation context frame/source revision
 [Fixture](aisu_review_city_game_relation_context_frame_revision_fixture.json) seven length-prefixed fields independently bind exact R319 revision/repository/commit/path/blob plus canonical typed context and digest. 779-byte frame, one matching/eleven held expected; source/revision/type/domain/context/order/length rewrites held even self-hashed. No actual authority. Next: exact field offsets and independent context segment digest.
+
+### R321 independently parsed relation offsets and context segment digest
+[Fixture](aisu_review_city_game_relation_offsets_segment_digest_fixture.json) parse exact seven-field 779-byte frame; context segment offset240 length471, independent SHA256 equals declared final digest field. One matching/eleven held expected, offset/label/digest/multiplicity/trailing/self-hash changes held. No actual authority. Next: independent context digest source envelope and encoding declaration.
