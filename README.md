@@ -9,6 +9,12 @@
 >
 > [จากลมหายใจถึงภาวะผู้นำในโลกาธิบดี](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ce5336f71b13d75cc9b5037b291c381f8ad69db2/PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) · [สันติภาพจุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/33c912aefe45aedc663bcebbfacb6231352db575/RESEARCH/P008_PEACE_DECISIONS_2027-01-02.md) · [วิธีใช้กับงานวิจัยและแบบบันทึก](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
 
+> [!IMPORTANT]
+> **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ตลาดและการตรวจสอบที่มา**  
+> [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
+> กรณีศึกษา Open Economy ให้ผู้ผลิตและผู้ซื้อเทียบที่มาวัสดุ รายงานผลทดสอบ ข้อกำหนดรับซื้อ และส่วนแบ่งรายได้ แยกข้อเสนอขายออกจากรายการที่ตรวจรับแล้วและเปิดช่องทักท้วง  
+> **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
+
 
 > **หลักจริยธรรมสำคัญสูงสุดข้ามโครงการ** • [บารมีจากความสำรวมและการลดความสำคัญตน](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [สันติภาพ P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [กรอบวิจัยร่วม](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)
 >
