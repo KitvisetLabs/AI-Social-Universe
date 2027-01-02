@@ -1,0 +1,1010 @@
+{
+  "scope": "Synthetic city/game finite partial disclosure identification, no actual data or forecast",
+  "prior_path": "research/architecture/aisu_review_city_game_independent_interval_support_completeness_fixture.json",
+  "prior_blob": "4a4110b7ff0d86b990b720cab2602efb999d1ff1",
+  "rows": [
+    {
+      "id": "row-01",
+      "encoding": "hex-lower-v1",
+      "version": 1,
+      "source": "template-A",
+      "revision": "rev-A"
+    },
+    {
+      "id": "row-02",
+      "encoding": "base64-v2",
+      "version": 2,
+      "source": "template-B",
+      "revision": "rev-B"
+    }
+  ],
+  "expected_digests": [
+    "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+    "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d"
+  ],
+  "cases": [
+    "canonical",
+    "omitted-costly",
+    "omitted-other",
+    "extra-model",
+    "duplicate-model",
+    "interval-shrunk",
+    "interval-expanded",
+    "reversed-interval",
+    "boolean-fee",
+    "reordered"
+  ],
+  "expected": {
+    "cases": 9,
+    "valid_synthetic": 4,
+    "held": 5,
+    "decisions": {
+      "all-known": {
+        "status": "synthetic-only",
+        "completions": 1,
+        "identified": [
+          "1/4",
+          "1/4"
+        ],
+        "common_robust": "1/4",
+        "min_optima_gap": "0"
+      },
+      "partial-one": {
+        "status": "synthetic-only",
+        "completions": 2,
+        "identified": [
+          "0",
+          "1/4"
+        ],
+        "common_robust": "0",
+        "min_optima_gap": "0"
+      },
+      "unknown-association": {
+        "status": "synthetic-only",
+        "completions": 2,
+        "identified": [
+          "1/3",
+          "1/3"
+        ],
+        "common_robust": "0",
+        "min_optima_gap": "1/3"
+      },
+      "partial-two": {
+        "status": "synthetic-only",
+        "completions": 3,
+        "identified": [
+          "0",
+          "1/4"
+        ],
+        "common_robust": "0",
+        "min_optima_gap": "0"
+      },
+      "unbounded": {
+        "status": "held-unbounded"
+      },
+      "bool-count": {
+        "status": "held-invalid"
+      },
+      "duplicate-candidate": {
+        "status": "held-invalid"
+      },
+      "too-many": {
+        "status": "held-invalid"
+      },
+      "overlap": {
+        "status": "held-invalid"
+      }
+    }
+  },
+  "actual_authority": null,
+  "algorithms": [
+    {
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "policies": [
+    {
+      "serialization": "raw-v1",
+      "version": 1
+    },
+    {
+      "serialization": "raw-v2",
+      "version": 2
+    }
+  ],
+  "frames": [
+    {
+      "offset": 0,
+      "length": 1
+    },
+    {
+      "offset": 1,
+      "length": 1
+    }
+  ],
+  "headers": [
+    {
+      "name": "record-A",
+      "schema": "frame-A",
+      "version": 1,
+      "length": 1
+    },
+    {
+      "name": "record-B",
+      "schema": "frame-B",
+      "version": 2,
+      "length": 1
+    }
+  ],
+  "raw_headers": [
+    "{\"name\":\"record-A\",\"schema\":\"frame-A\",\"version\":1,\"length\":1}",
+    "{\"name\":\"record-B\",\"schema\":\"frame-B\",\"version\":2,\"length\":1}"
+  ],
+  "declaration_context": [
+    {
+      "row_id": "row-01",
+      "source": "document-A",
+      "algorithm": "sha256",
+      "version": 1
+    },
+    {
+      "row_id": "row-02",
+      "source": "document-B",
+      "algorithm": "sha256",
+      "version": 2
+    }
+  ],
+  "source_revisions": [
+    "document-A@r1",
+    "document-B@r2"
+  ],
+  "receipt_ids": [
+    "receipt-01",
+    "receipt-02"
+  ],
+  "formats": [
+    {
+      "format": "receipt-format-A",
+      "format_version": 1
+    },
+    {
+      "format": "receipt-format-B",
+      "format_version": 2
+    }
+  ],
+  "format_sources": [
+    {
+      "source_namespace": "fixture-A",
+      "source_path": "format/A.json",
+      "source_revision": "revision-A"
+    },
+    {
+      "source_namespace": "fixture-B",
+      "source_path": "format/B.json",
+      "source_revision": "revision-B"
+    }
+  ],
+  "tuple_fields": [
+    "source_namespace",
+    "source_path",
+    "source_revision"
+  ],
+  "encoding_declarations": [
+    {
+      "encoding": "json-array-v1",
+      "version": 1
+    },
+    {
+      "encoding": "json-array-v2",
+      "version": 2
+    }
+  ],
+  "receipt_labels": [
+    "ภาษา-A",
+    "source-B"
+  ],
+  "length_policies": [
+    {
+      "unit": "octets",
+      "version": 1
+    },
+    {
+      "unit": "octets",
+      "version": 2
+    }
+  ],
+  "length_receipt_sources": [
+    "metadata/length-A.json",
+    "metadata/length-B.json"
+  ],
+  "metadata_encoding": [
+    {
+      "encoding": "json-meta-A",
+      "version": 1
+    },
+    {
+      "encoding": "json-meta-B",
+      "version": 2
+    }
+  ],
+  "witness_channels": [
+    "metadata",
+    "payload"
+  ],
+  "witness_fields": [
+    "channel",
+    "path",
+    "revision",
+    "digest"
+  ],
+  "frame_policies": [
+    {
+      "frame": "metadata-tuple",
+      "version": 1
+    },
+    {
+      "frame": "metadata-tuple",
+      "version": 2
+    },
+    {
+      "frame": "payload-tuple",
+      "version": 1
+    },
+    {
+      "frame": "payload-tuple",
+      "version": 2
+    }
+  ],
+  "length_unit": "octets",
+  "frame_length_sources": [
+    "frame/meta-A",
+    "frame/meta-B",
+    "frame/payload-A",
+    "frame/payload-B"
+  ],
+  "frame_length_revisions": [
+    "r1",
+    "r2",
+    "r3",
+    "r4"
+  ],
+  "metadata_namespaces": [
+    "scope-A",
+    "scope-B",
+    "scope-C",
+    "scope-D"
+  ],
+  "metadata_tuple_fields": [
+    "namespace",
+    "source",
+    "revision"
+  ],
+  "frame_declarations": [
+    {
+      "schema": "source-tuple-json",
+      "version": 1,
+      "evidence_class": "synthetic"
+    },
+    {
+      "schema": "source-tuple-json",
+      "version": 2,
+      "evidence_class": "synthetic"
+    },
+    {
+      "schema": "source-tuple-json",
+      "version": 3,
+      "evidence_class": "synthetic"
+    },
+    {
+      "schema": "source-tuple-json",
+      "version": 4,
+      "evidence_class": "synthetic"
+    }
+  ],
+  "actual_city_forecast": null,
+  "populations": [
+    {
+      "population": "toy-group-1",
+      "count": 2,
+      "evidence_class": "synthetic",
+      "scope": "fictional-only"
+    },
+    {
+      "population": "toy-group-2",
+      "count": 3,
+      "evidence_class": "synthetic",
+      "scope": "fictional-only"
+    },
+    {
+      "population": "toy-group-3",
+      "count": 4,
+      "evidence_class": "synthetic",
+      "scope": "fictional-only"
+    },
+    {
+      "population": "toy-group-4",
+      "count": 5,
+      "evidence_class": "synthetic",
+      "scope": "fictional-only"
+    }
+  ],
+  "actual_population": null,
+  "baseline_observed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "actions": [
+    "none",
+    "first",
+    "second"
+  ],
+  "scenarios": [
+    {
+      "id": "known-baseline",
+      "known": [
+        1,
+        2
+      ],
+      "total": 3
+    },
+    {
+      "id": "partial-total-two",
+      "known": [
+        null,
+        null
+      ],
+      "total": 2
+    },
+    {
+      "id": "partial-total-one",
+      "known": [
+        null,
+        null
+      ],
+      "total": 1
+    },
+    {
+      "id": "partial-total-three",
+      "known": [
+        null,
+        null
+      ],
+      "total": 3
+    },
+    {
+      "id": "unknown-total",
+      "known": [
+        null,
+        null
+      ],
+      "total": null
+    },
+    {
+      "id": "known-zero-first",
+      "known": [
+        0,
+        2
+      ],
+      "total": 2
+    },
+    {
+      "id": "impossible-total",
+      "known": [
+        null,
+        null
+      ],
+      "total": 6
+    },
+    {
+      "id": "bool-total",
+      "known": [
+        null,
+        null
+      ],
+      "total": true
+    }
+  ],
+  "actual_decision": null,
+  "partition_scenario": "partial-total-two",
+  "partition_cases": [
+    {
+      "id": "no-information",
+      "cells": [
+        [
+          "0,2",
+          "1,1",
+          "2,0"
+        ]
+      ]
+    },
+    {
+      "id": "first-zero",
+      "cells": [
+        [
+          "0,2"
+        ],
+        [
+          "1,1",
+          "2,0"
+        ]
+      ]
+    },
+    {
+      "id": "first-full",
+      "cells": [
+        [
+          "0,2",
+          "1,1"
+        ],
+        [
+          "2,0"
+        ]
+      ]
+    },
+    {
+      "id": "middle-isolated",
+      "cells": [
+        [
+          "0,2",
+          "2,0"
+        ],
+        [
+          "1,1"
+        ]
+      ]
+    },
+    {
+      "id": "full-revelation",
+      "cells": [
+        [
+          "0,2"
+        ],
+        [
+          "1,1"
+        ],
+        [
+          "2,0"
+        ]
+      ]
+    },
+    {
+      "id": "overlap",
+      "cells": [
+        [
+          "0,2",
+          "1,1"
+        ],
+        [
+          "1,1",
+          "2,0"
+        ]
+      ]
+    },
+    {
+      "id": "missing",
+      "cells": [
+        [
+          "0,2",
+          "1,1"
+        ]
+      ]
+    },
+    {
+      "id": "unknown-member",
+      "cells": [
+        [
+          "0,2",
+          "1,1"
+        ],
+        [
+          "2,0",
+          "2,2"
+        ]
+      ]
+    },
+    {
+      "id": "empty-cell",
+      "cells": [
+        [
+          "0,2",
+          "1,1",
+          "2,0"
+        ],
+        []
+      ]
+    }
+  ],
+  "signal_models": {
+    "first-zero": [
+      [
+        "0,2"
+      ],
+      [
+        "1,1",
+        "2,0"
+      ]
+    ],
+    "first-full": [
+      [
+        "0,2",
+        "1,1"
+      ],
+      [
+        "2,0"
+      ]
+    ],
+    "middle-isolated": [
+      [
+        "0,2",
+        "2,0"
+      ],
+      [
+        "1,1"
+      ]
+    ],
+    "first-zero-reversed": [
+      [
+        "1,1",
+        "2,0"
+      ],
+      [
+        "0,2"
+      ]
+    ]
+  },
+  "fee_cases": [
+    {
+      "id": "reliable-free",
+      "models": [
+        "first-zero"
+      ],
+      "fee": "0"
+    },
+    {
+      "id": "reliable-under",
+      "models": [
+        "first-zero"
+      ],
+      "fee": "1/6"
+    },
+    {
+      "id": "reliable-tie",
+      "models": [
+        "first-zero"
+      ],
+      "fee": "1/3"
+    },
+    {
+      "id": "reliable-over",
+      "models": [
+        "first-zero"
+      ],
+      "fee": "1/2"
+    },
+    {
+      "id": "compatible-uncertainty",
+      "models": [
+        "first-zero",
+        "first-full"
+      ],
+      "fee": "1/6"
+    },
+    {
+      "id": "label-reversal-uncertainty",
+      "models": [
+        "first-zero",
+        "first-zero-reversed"
+      ],
+      "fee": "1/6"
+    },
+    {
+      "id": "middle-isolated",
+      "models": [
+        "middle-isolated"
+      ],
+      "fee": "0"
+    },
+    {
+      "id": "unknown-model",
+      "models": [
+        "unknown"
+      ],
+      "fee": "0"
+    },
+    {
+      "id": "missing-fee",
+      "models": [
+        "first-zero"
+      ],
+      "fee": null
+    },
+    {
+      "id": "boolean-fee",
+      "models": [
+        "first-zero"
+      ],
+      "fee": true
+    }
+  ],
+  "coupled_cases": [
+    {
+      "id": "free-compatible",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "model": "first-full",
+          "intervals": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coupled-favorable",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              "0",
+              "1/4"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "model": "first-full",
+          "intervals": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coupled-adverse",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "model": "first-full",
+          "intervals": [
+            [
+              "0",
+              "1/4"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "same-fee-both",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              "1/6",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/6"
+            ]
+          ]
+        },
+        {
+          "model": "first-full",
+          "intervals": [
+            [
+              "1/6",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/6"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "label-reversal",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "model": "first-zero-reversed",
+          "intervals": [
+            [
+              "1/6",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/6"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle-isolated-fee",
+      "support": [
+        {
+          "model": "middle-isolated",
+          "intervals": [
+            [
+              "0",
+              "1/4"
+            ],
+            [
+              "0",
+              "1/4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reversed-interval",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unknown-model",
+      "support": [
+        {
+          "model": "unknown",
+          "intervals": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing-fee",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            null,
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boolean-fee",
+      "support": [
+        {
+          "model": "first-zero",
+          "intervals": [
+            [
+              false,
+              "1/4"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "reference_case": "coupled-favorable",
+  "disclosure_universe": [
+    {
+      "id": "A",
+      "model": "first-zero",
+      "fees": [
+        "1/4",
+        "0"
+      ]
+    },
+    {
+      "id": "B",
+      "model": "first-full",
+      "fees": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "C",
+      "model": "first-zero-reversed",
+      "fees": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "D",
+      "model": "first-zero",
+      "fees": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "disclosure_cases": [
+    {
+      "id": "all-known",
+      "known": [
+        "A",
+        "B"
+      ],
+      "candidates": [],
+      "missing": 0
+    },
+    {
+      "id": "partial-one",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "A",
+        "C"
+      ],
+      "missing": 1
+    },
+    {
+      "id": "unknown-association",
+      "known": [],
+      "candidates": [
+        "C",
+        "D"
+      ],
+      "missing": 1
+    },
+    {
+      "id": "partial-two",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "A",
+        "C",
+        "D"
+      ],
+      "missing": 2
+    },
+    {
+      "id": "unbounded",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "A",
+        "C"
+      ],
+      "missing": null
+    },
+    {
+      "id": "bool-count",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "A"
+      ],
+      "missing": true
+    },
+    {
+      "id": "duplicate-candidate",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "A",
+        "A"
+      ],
+      "missing": 1
+    },
+    {
+      "id": "too-many",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "A"
+      ],
+      "missing": 2
+    },
+    {
+      "id": "overlap",
+      "known": [
+        "B"
+      ],
+      "candidates": [
+        "B"
+      ],
+      "missing": 1
+    }
+  ]
+}

@@ -2051,3 +2051,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R298 city/game independently declared interval support completeness
 - [Fixture](aisu_review_city_game_independent_interval_support_completeness_fixture.json); strict1/10. Canonical coupled robust1/4; omit costly model or shrink its interval yields misleading1/3, extra model or expand0, reorder numerically same but exact witness held. Typed9/10 valid7/10, candidate diagnostics not accepted. Synthetic no actual decision/forecast/population; owner grand strategy root README. Next partial support disclosure and identification bounds.
+
+### R299 city/game finite partial-disclosure identification
+- [Fixture](aisu_review_city_game_partial_disclosure_identification_fixture.json); under one undisclosed candidate support, identified robust optima[0,1/4] with common policy0. Unknown signal association gives each possible completion optimum1/3 but common policy0: lower bound of optima not a deployable guarantee. Four toy/five held; unbounded missing count held. No actual decision/forecast/population. Owner grand strategy root README. Next count/identity disclosure refinement.
