@@ -1821,3 +1821,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_context_algorithm_serialization.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_context_algorithm_serialization.py' -v
+
+      - name: Check aisu review city game manifest digest length revision
+        run: |
+          python scripts/analyze_aisu_review_city_game_manifest_digest_length_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_manifest_digest_length_revision.py' -v

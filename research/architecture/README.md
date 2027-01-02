@@ -2102,3 +2102,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R315 independent context algorithm/serialization manifest
 [Fixture](aisu_review_city_game_context_algorithm_serialization_fixture.json) five field receipts in exact canonical manifest independently pin SHA256, UTF8 encoding, schema, scope and revision. One matching/eleven held expected; candidate self-hash cannot authorize algorithm/serialization alias, whitespace, duplicate field, count type, revision, permutation or digest rewrites. No actual authority. Next: exact manifest digest length and independent revision evidence.
+
+### R316 independent manifest digest, byte length and revision
+[Fixture](aisu_review_city_game_manifest_digest_length_revision_fixture.json) prior canonical receipt independently pins 2097 UTF8 bytes, SHA256, revision, path and blob. One matching/eleven held expected; self-hash cannot replace independently pinned revision or scope. No actual authority. Next: independent manifest source receipt relation and raw/parsed comparator.

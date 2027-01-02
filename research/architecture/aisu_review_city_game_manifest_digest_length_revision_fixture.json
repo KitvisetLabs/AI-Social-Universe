@@ -1,0 +1,188 @@
+{
+  "scope": "Synthetic independent manifest digest, byte length and revision source",
+  "prior_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+  "prior_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "revision-swap",
+      "receipt": {
+        "source_revision": "R316",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "blob-swap",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "0000000000000000000000000000000000000000",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "path-alias",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "./research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "length-type",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": "2097",
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "unit-swap",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "codepoints",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "length-offbyone",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2098,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "digest-case",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "F53F61E22A4FA0A2D2022D3B10C3F22A23265E8A5D7FA0A47616D72FAA69350C",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "self-rehash-whitespace",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2098,
+        "digest": "854dc3712d4c21456f1140712e6ef701ef0a3eedb07aa1f41fd6850c0b7d861d",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"} "
+      }
+    },
+    {
+      "id": "self-rehash-revision",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "309d8bc3da6c4190845d3ac7f4301b2d370cdc648325da7af88effb4847b62df",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R315\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "algorithm-swap",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "SHA256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}"
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "source_revision": "R315",
+        "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+        "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+        "algorithm": "sha256",
+        "length_unit": "utf8-bytes",
+        "length": 2097,
+        "digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+        "raw": "{\"algorithm\":\"sha256\",\"field_count\":5,\"fields\":[{\"context\":{\"end\":61,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"repository\",\"length\":31,\"payload_offset\":30,\"prefix_offset\":26,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d5639704fe95a91bd814be24fa4b06948c862856718e6203f2a40fdeffd9e91\"},\"context_digest\":\"373bd2dfedded485764c0658138a2a39c61f650117f91c6548140ceef7967bd9\"},{\"context\":{\"end\":105,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"commit\",\"length\":40,\"payload_offset\":65,\"prefix_offset\":61,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"3d14b837e643426ca28bc28fe3f4d8472bae97dec32b72c968e5c604d7a86775\"},\"context_digest\":\"31e987d860e9b90c9fbd3f82af213cdd52019fa5b363b28996a0af75404d3232\"},{\"context\":{\"end\":189,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"path\",\"length\":80,\"payload_offset\":109,\"prefix_offset\":105,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"844861557b417448734c4ac3d368e5d68c03f9b90fd2499cd0d6c6b01d2db182\"},\"context_digest\":\"20771271bca6fee0379df8d4e10d23fbd44b93d365ffe4ecb9af1b4613c0f2e6\"},{\"context\":{\"end\":233,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"blob\",\"length\":40,\"payload_offset\":193,\"prefix_offset\":189,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"1dca1f23c61b770079b0261fe32fbc5df99869d1d2b49aa5db2adcd52e7a7b49\"},\"context_digest\":\"7fd8fbe4f35706e573813476d9fce34db4f2f83b51750e38aef4e376625f3dbc\"},{\"context\":{\"end\":301,\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"label\":\"group_witness\",\"length\":64,\"payload_offset\":237,\"prefix_offset\":233,\"scope\":\"synthetic-field-v1\",\"segment_digest\":\"ade306ebabc393f833df97363ed82358b55a40928ab948dc5d93ebf84df58289\"},\"context_digest\":\"e4ebb37f275589dea2f881027da139da6ddd511a4d4002319a23c0695f528d40\"}],\"frame_digest\":\"598d81c349a0f83161417d6b030ac3fda8963c1b90405b1ebea148327c20c2ab\",\"revision\":\"R314\",\"scope\":\"synthetic-field-context-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "actual": true
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "manifest_bytes": 2097,
+    "decisions": {
+      "exact": "synthetic-match",
+      "revision-swap": "held",
+      "blob-swap": "held",
+      "path-alias": "held",
+      "length-type": "held",
+      "unit-swap": "held",
+      "length-offbyone": "held",
+      "digest-case": "held",
+      "self-rehash-whitespace": "held",
+      "self-rehash-revision": "held",
+      "algorithm-swap": "held",
+      "extra-field": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
