@@ -1,0 +1,328 @@
+{
+  "scope": "Synthetic independently derived collision group witness and transform scope",
+  "prior_path": "research/architecture/aisu_review_city_game_transform_revision_collision_fixture.json",
+  "prior_blob": "eff3a3931c189115ed409a35f4e8d0824a99311b",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+      }
+    },
+    {
+      "id": "dedup-self-rehash",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "74c5c586b8ee0165b098504f77ef5c63a432b842638f888553a41926e9a7b01c"
+      }
+    },
+    {
+      "id": "duplicate-self-rehash",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "523d19965ae52d9e16cd620a40abf9cac2c797a337eeb72e26515ea58c9da0d3"
+      }
+    },
+    {
+      "id": "reordered",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "cf8e9694b04ee0e16f04d152797143a2832cb7c739678356613bb706ec200415"
+      }
+    },
+    {
+      "id": "scope-swap",
+      "receipt": {
+        "group": {
+          "scope": "actual",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "06836b0c4868c9749e2ad4e2420d12323b8be2b58937b82f83916bc69ab62030"
+      }
+    },
+    {
+      "id": "revision-swap",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R310",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "e9555743a556a14285b9aba98b7257ad2a747ea31ae6b6df151151999e589d05"
+      }
+    },
+    {
+      "id": "transform-swap",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFD",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "389cf1e9d806dbf4bf61423c32680f8523d0318f855d6d9fe7f30ef6a4600b99"
+      }
+    },
+    {
+      "id": "transform-revision",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v2",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "8943c1314f05f64fc066003262e6d1feaf4f19226f899c6f9cd73f12b06791e0"
+      }
+    },
+    {
+      "id": "reference-alias",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "composed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "d9e8f5621ae5b7c9ff72a40efc21661a2f25979ea79553fac941bfd8d7135800"
+      }
+    },
+    {
+      "id": "digest-swap",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c"
+        },
+        "witness": "eb3eb883c7d3adae5ac875f3f7d2e739d14d4de95e40048d34d30a1ce65919ce"
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+          "actual": true
+        },
+        "witness": "a599f5ede95de39cf9e82b0c2efd492db2f7818d2198722e55a203d2c178dbfc"
+      }
+    },
+    {
+      "id": "wrong-witness",
+      "receipt": {
+        "group": {
+          "scope": "synthetic-collision-group",
+          "source_revision": "R309",
+          "transform": "NFC",
+          "transform_revision": "synthetic-nfc-v1",
+          "members": [
+            {
+              "reference_id": "composed",
+              "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            },
+            {
+              "reference_id": "decomposed",
+              "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+              "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+            }
+          ],
+          "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+        },
+        "witness": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "group_member_count": 2,
+    "projected_distinct": 1,
+    "decisions": {
+      "exact": "synthetic-match",
+      "dedup-self-rehash": "held",
+      "duplicate-self-rehash": "held",
+      "reordered": "held",
+      "scope-swap": "held",
+      "revision-swap": "held",
+      "transform-swap": "held",
+      "transform-revision": "held",
+      "reference-alias": "held",
+      "digest-swap": "held",
+      "extra-field": "held",
+      "wrong-witness": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

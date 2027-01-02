@@ -2084,3 +2084,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R309 independent transform revision and collision multiplicity
 [Fixture](aisu_review_city_game_transform_revision_collision_fixture.json) NFC projection produces one distinct projected digest from two distinct raw evidence receipts. Three matching/nine held expected; independent transform revision, raw multiplicity, exact ordered or independently disclosed multiset policy preserved. Deduplication by projection loses evidence and is held. No actual authority. Next: collision group identity witness and transform scope.
+
+### R310 independent collision group identity witness
+[Fixture](aisu_review_city_game_collision_group_witness_fixture.json) exact independent prior group includes two distinct raw members, one projected digest, transform revision and source scope. One exact/eleven held expected, candidate self-rehash cannot authorize a dropped/replaced member or transform/scope/revision mutation. No actual authority. Next: group witness framing/version and source repository identity.
