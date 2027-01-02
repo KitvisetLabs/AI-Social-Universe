@@ -2027,3 +2027,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R290 independent metadata tuple frame and evidence class
 - [Fixture](aisu_review_independent_metadata_tuple_frame_evidence_class_fixture.json); typed7/10 exact context3/10 pin6/10 match3/10 strict1/10. Synthetic receipt relabeling as real is held even with candidate rehash; relevant to new city/game research, never a city forecast. See root README grand strategy. Next independent population/evidence scope declaration.
+
+### R291 independent city/game population and evidence scope
+- [Fixture](aisu_review_independent_city_game_population_evidence_scope_fixture.json); typed7/10 exact context3/10 pin6/10 match3/10 strict1/10. Toy population, scope, counts and class independently held, no forecast. See owner grand strategy in root README. Next independent population denominator and missing data.

@@ -1696,3 +1696,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_metadata_tuple_frame_evidence_class.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_metadata_tuple_frame_evidence_class.py' -v
+
+      - name: Check aisu review independent city game population evidence scope
+        run: |
+          python scripts/analyze_aisu_review_independent_city_game_population_evidence_scope.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_independent_city_game_population_evidence_scope.py' -v
