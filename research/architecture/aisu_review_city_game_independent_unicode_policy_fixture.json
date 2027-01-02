@@ -1,0 +1,211 @@
+{
+  "scope": "Synthetic independent Unicode normalization projection policy; immutable raw evidence separate",
+  "prior_path": "research/architecture/aisu_review_city_game_nonascii_byte_codepoint_fixture.json",
+  "prior_blob": "31aff92ab1aad1d313d57337bd026ebe555846b4",
+  "cases": [
+    {
+      "id": "raw-composed",
+      "receipt": {
+        "reference_id": "composed",
+        "policy": "raw",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "raw-decomposed",
+      "receipt": {
+        "reference_id": "decomposed",
+        "policy": "raw",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c"
+      }
+    },
+    {
+      "id": "nfc-decomposed",
+      "receipt": {
+        "reference_id": "decomposed",
+        "policy": "NFC",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "nfd-composed",
+      "receipt": {
+        "reference_id": "composed",
+        "policy": "NFD",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c"
+      }
+    },
+    {
+      "id": "self-policy",
+      "receipt": {
+        "reference_id": "composed",
+        "policy": "NFC",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "normalized-raw",
+      "receipt": {
+        "reference_id": "decomposed",
+        "policy": "NFC",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "projection-alias",
+      "receipt": {
+        "reference_id": "decomposed",
+        "policy": "raw",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "wrong-projected-digest",
+      "receipt": {
+        "reference_id": "composed",
+        "policy": "NFD",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "reference-swap",
+      "receipt": {
+        "reference_id": "decomposed",
+        "policy": "raw",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c"
+      }
+    },
+    {
+      "id": "unknown-policy",
+      "receipt": {
+        "reference_id": "composed",
+        "policy": "NFKC",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "typed-policy",
+      "receipt": {
+        "reference_id": "composed",
+        "policy": 1,
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "raw_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "missing-raw",
+      "receipt": {
+        "reference_id": "decomposed",
+        "policy": "NFC",
+        "raw_digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c",
+        "projected": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "projected_digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    }
+  ],
+  "bindings": {
+    "raw-composed": [
+      "composed",
+      "raw"
+    ],
+    "raw-decomposed": [
+      "decomposed",
+      "raw"
+    ],
+    "nfc-decomposed": [
+      "decomposed",
+      "NFC"
+    ],
+    "nfd-composed": [
+      "composed",
+      "NFD"
+    ],
+    "self-policy": [
+      "composed",
+      "raw"
+    ],
+    "normalized-raw": [
+      "decomposed",
+      "NFC"
+    ],
+    "projection-alias": [
+      "decomposed",
+      "raw"
+    ],
+    "wrong-projected-digest": [
+      "composed",
+      "NFD"
+    ],
+    "reference-swap": [
+      "composed",
+      "raw"
+    ],
+    "unknown-policy": [
+      "composed",
+      "raw"
+    ],
+    "typed-policy": [
+      "composed",
+      "raw"
+    ],
+    "missing-raw": [
+      "decomposed",
+      "NFC"
+    ]
+  },
+  "expected": {
+    "cases": 12,
+    "matched": 4,
+    "held": 8,
+    "decisions": {
+      "raw-composed": "synthetic-match",
+      "raw-decomposed": "synthetic-match",
+      "nfc-decomposed": "synthetic-match",
+      "nfd-composed": "synthetic-match",
+      "self-policy": "held",
+      "normalized-raw": "held",
+      "projection-alias": "held",
+      "wrong-projected-digest": "held",
+      "reference-swap": "held",
+      "unknown-policy": "held",
+      "typed-policy": "held",
+      "missing-raw": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

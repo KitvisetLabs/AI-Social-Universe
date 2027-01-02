@@ -2078,3 +2078,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R307 non-ASCII raw envelope byte/codepoint distinction
 [Fixture](aisu_review_city_game_nonascii_byte_codepoint_fixture.json) independent label references: Thai525/513 bytes/codepoints, composed512/511, decomposed513/512, astral511/508. Four matched/eight held expected including codepoint-as-byte, UTF16 units, normalization and self-hash, escaped spelling, label/source swaps. No actual authority or forecast. Next: independently declared Unicode normalization policy.
+
+### R308 independently declared Unicode normalization projection
+[Fixture](aisu_review_city_game_independent_unicode_policy_fixture.json) exact immutable raw and independent raw/NFC/NFD projected evidence kept separate. Four matched/eight held expected; normalization projection may match another source spelling but never substitute raw receipt; candidate policy swap and unknown mode held. No actual authority. Next: declared normalization transform/version and raw collision multiplicity.
