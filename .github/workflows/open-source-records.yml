@@ -1831,3 +1831,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_source_receipt_relation.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_source_receipt_relation.py' -v
+
+      - name: Check aisu review city game direction multiplicity
+        run: |
+          python scripts/analyze_aisu_review_city_game_direction_multiplicity.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_direction_multiplicity.py' -v

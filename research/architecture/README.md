@@ -2108,3 +2108,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R317 independent predecessor-to-subject source relation
 [Fixture](aisu_review_city_game_source_receipt_relation_fixture.json) binds exact independently pinned R316 repository/commit/path/blob predecessor and its R315 subject manifest digest/length/revision/path/blob. Both referenced artifacts exact; 1/11 expected holds self relation, predecessor/subject substitution, aliases and candidate self-hash. No actual authority. Next: independent relation direction and graph multiplicity.
+
+### R318 independent directional relation and graph multiplicity
+[Fixture](aisu_review_city_game_direction_multiplicity_fixture.json) independently pins prior relation as two distinct evidence nodes and one directed predecessor→subject edge; one matching/eleven held expected (reverse, self-loop, duplicate, bidirectional, omission, node or witness mismatch). Candidate self-rehash never substitutes direction. No actual authority. Next: graph edge context and independent relation type.
