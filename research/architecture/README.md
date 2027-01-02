@@ -2138,3 +2138,5 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R327 independent migration edge witness chain
 [Fixture](aisu_review_city_game_edge_witness_chain_fixture.json) exact prior v1→v2 declaration plus independent v2→v3 hypothetical edge, predecessor witness, source, ordinal and chain order. One matching/eleven held expected; duplicate/skip/self-loop/predecessor mismatch/unsupported compatibility held. Compatibility and execution remain null, no actual authority. Next: edge-specific endpoint/source context and independent chain schema.
+
+- R328 [Independent migration edge context chain](aisu_review_city_game_independent_edge_context_chain_fixture.json): exact R327 witness scope plus schema, encoding, endpoint, ordinal, source and predecessor; one expected match/11 holds. Documentary only.
