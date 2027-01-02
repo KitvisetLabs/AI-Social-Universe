@@ -2036,3 +2036,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R293 city/game exact group-specific missing-data bounds
 - [Fixture](aisu_review_city_game_group_specific_missing_data_fairness_fixture.json); complete pooled5/7 but group-equal163/240; denominator swap same pooled but mean173/240 and gap2/3 rather than3/10. First group missing gives 3 completions, gap[3/10,4/5]; all missing 360 completions, all bounds[0,1]. Known zero distinct from missing. Synthetic only, no actual population/forecast; owner grand strategy root README. Next robust common decision across feasible completions.
+
+### R294 city/game robust common decision across feasible completions
+- [Fixture](aisu_review_city_game_robust_common_decision_fixture.json); toy one-unit opportunity, fixed action max-min vs completion-informed upper. Known baseline both2/3; unknown first two counts with total2 yields three supports, common robust0 vs adaptive1/3; total3 gives robust1/3 vs adaptive1/2. Unknown total both0; impossible/Boolean total held. No actual decisions/population/forecast, owner strategy root README. Next partial information partition and uncertainty-safe comparison.

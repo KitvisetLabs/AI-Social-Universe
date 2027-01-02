@@ -1711,3 +1711,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_group_specific_missing_data_fairness.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_group_specific_missing_data_fairness.py' -v
+
+      - name: Check aisu review city game robust common decision
+        run: |
+          python scripts/analyze_aisu_review_city_game_robust_common_decision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_robust_common_decision.py' -v
