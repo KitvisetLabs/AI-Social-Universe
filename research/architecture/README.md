@@ -2090,3 +2090,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R311 independently sourced group witness frame
 [Fixture](aisu_review_city_game_group_witness_frame_source_fixture.json) exact canonical frame version/encoding plus prior repository, commit, path and blob and group witness. One matching/eleven held expected; candidate self-hash cannot substitute exact source identity or framing. No actual authority. Next: independent byte framing domain and tuple boundaries.
+
+### R312 independent binary domain/tuple frame
+[Fixture](aisu_review_city_game_framing_domain_tuple_fixture.json) five exact independently pinned source/witness fields, domain separator and four-byte big-endian length prefixes, 301 bytes. One matching/eleven held expected; concatenation, reordered/split boundaries, prefix change, domain/version/length mismatch held even with candidate self-hash. No actual authority. Next: independently pinned frame field offsets.

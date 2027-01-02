@@ -1801,3 +1801,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_group_witness_frame_source.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_group_witness_frame_source.py' -v
+
+      - name: Check aisu review city game framing domain tuple
+        run: |
+          python scripts/analyze_aisu_review_city_game_framing_domain_tuple.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_framing_domain_tuple.py' -v
