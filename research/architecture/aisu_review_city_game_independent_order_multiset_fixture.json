@@ -1,0 +1,421 @@
+{
+  "scope": "Synthetic independently declared ordered vs exact multiset association; no actual rights.",
+  "prior_path": "research/architecture/aisu_review_city_game_association_revision_multiplicity_fixture.json",
+  "prior_blob": "c6adf2f42fa5dd446d19b1a3434bb985a4321fd6",
+  "cases": [
+    {
+      "id": "ordered-exact",
+      "revision": "R303",
+      "policy": "ordered",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "multiset-exact",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "ordered-reorder",
+      "revision": "R303",
+      "policy": "ordered",
+      "rows": [
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "multiset-reorder",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "ordered-duplicate",
+      "revision": "R303",
+      "policy": "ordered",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "multiset-duplicate",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "multiset-replace",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "self-policy-swap",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        }
+      ]
+    },
+    {
+      "id": "unknown-policy",
+      "revision": "R303",
+      "policy": "set",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "typed-revision",
+      "revision": 303,
+      "policy": "ordered",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "multiset-extra-field",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one",
+          "actual": true
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        },
+        {
+          "case_id": "known-exclude-adverse",
+          "reference_id": "known-exclude-adverse"
+        }
+      ]
+    },
+    {
+      "id": "multiset-omit",
+      "revision": "R303",
+      "policy": "multiset",
+      "rows": [
+        {
+          "case_id": "count-one",
+          "reference_id": "count-one"
+        },
+        {
+          "case_id": "count-range",
+          "reference_id": "count-range"
+        },
+        {
+          "case_id": "identity-required",
+          "reference_id": "identity-required"
+        },
+        {
+          "case_id": "identity-excluded",
+          "reference_id": "identity-excluded"
+        },
+        {
+          "case_id": "known-plus-range",
+          "reference_id": "known-plus-range"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "ordered-exact": "ordered",
+    "multiset-exact": "multiset",
+    "ordered-reorder": "ordered",
+    "multiset-reorder": "multiset",
+    "ordered-duplicate": "ordered",
+    "multiset-duplicate": "multiset",
+    "multiset-replace": "multiset",
+    "self-policy-swap": "ordered",
+    "unknown-policy": "ordered",
+    "typed-revision": "ordered",
+    "multiset-extra-field": "multiset",
+    "multiset-omit": "multiset"
+  },
+  "expected": {
+    "cases": 12,
+    "matched": 3,
+    "held": 9,
+    "decisions": {
+      "ordered-exact": "synthetic-match",
+      "multiset-exact": "synthetic-match",
+      "ordered-reorder": "held",
+      "multiset-reorder": "synthetic-match",
+      "ordered-duplicate": "held",
+      "multiset-duplicate": "held",
+      "multiset-replace": "held",
+      "self-policy-swap": "held",
+      "unknown-policy": "held",
+      "typed-revision": "held",
+      "multiset-extra-field": "held",
+      "multiset-omit": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

@@ -2066,3 +2066,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R303 association revision and multiplicity
 [Fixture](aisu_review_city_game_association_revision_multiplicity_fixture.json) compares entire ordered batch of six independent prior case-to-reference entries at exact R302. One exact and nine held (duplicate/omission/reorder/relabel/revision/type/field changes); individual valid row not enough for batch completeness. No actual authority or forecast. Next: explicitly distinguish batch order and multiset policy.
+
+### R304 independently declared order vs multiset
+[Fixture](aisu_review_city_game_independent_order_multiset_fixture.json) three matched and nine held: order-sensitive exact row order only, multiset allows permutation but not duplicate/replacement/omission or candidate policy change. No actual rights or authority. Next: independent serialization of policy and batch scope.

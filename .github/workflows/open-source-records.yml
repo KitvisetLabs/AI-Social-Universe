@@ -1761,3 +1761,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_association_revision_multiplicity.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_association_revision_multiplicity.py' -v
+
+      - name: Check aisu review city game independent order multiset
+        run: |
+          python scripts/analyze_aisu_review_city_game_independent_order_multiset.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_independent_order_multiset.py' -v
