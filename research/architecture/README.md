@@ -2093,3 +2093,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R312 independent binary domain/tuple frame
 [Fixture](aisu_review_city_game_framing_domain_tuple_fixture.json) five exact independently pinned source/witness fields, domain separator and four-byte big-endian length prefixes, 301 bytes. One matching/eleven held expected; concatenation, reordered/split boundaries, prefix change, domain/version/length mismatch held even with candidate self-hash. No actual authority. Next: independently pinned frame field offsets.
+
+### R313 independently parsed field offsets
+[Fixture](aisu_review_city_game_frame_field_offsets_fixture.json) parse the prior independent 301-byte frame's five fields from BE32 boundaries, exact offsets, label order, UTF8 and no trailing bytes. One matching/eleven held expected (misreported offset, overlap, label/order, truncation or self-rehash). No actual authority. Next: independent per-field digest and framing context.
