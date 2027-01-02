@@ -2150,3 +2150,5 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 - R332 [Typed raw body frame boundary](aisu_review_city_game_independent_typed_scope_frame_boundary_fixture.json): 18-byte header, 680-byte body, exact 698-byte frame; offset and length typed, independent source pin; one expected match, eleven held.
 
 - R333 [Independent strict frame parser boundaries](aisu_review_city_game_independent_frame_parser_boundaries_fixture.json): ASCII length digits, exact delimiter, no leading zeros/trailing bytes, pinned frame and source policy. One expected match, eleven held.
+
+- R334 [Independent parser body length maximum](aisu_review_city_game_independent_parser_length_limit_fixture.json): max 680 octets and 3 digits, a structurally valid 679-byte frame is still not the independent witness. One expected match, eleven held.
