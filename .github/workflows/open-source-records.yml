@@ -1866,3 +1866,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_schema_revision_serialization.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_schema_revision_serialization.py' -v
+
+      - name: Check aisu review city game schema raw digest version
+        run: |
+          python scripts/analyze_aisu_review_city_game_schema_raw_digest_version.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_schema_raw_digest_version.py' -v

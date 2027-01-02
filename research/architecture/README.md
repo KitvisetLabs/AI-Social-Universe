@@ -2129,3 +2129,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R324 independent schema revision/declaration serialization
 [Fixture](aisu_review_city_game_schema_revision_serialization_fixture.json) exact canonical UTF8 declaration independently binds R323 revision/source blob/context digest and schema policy, including nested field types. One matching/eleven held expected, duplicate declaration or nested key, serialization alias, policy and self-hash mutations held. No actual authority. Next: schema declaration raw digest and version receipt type.
+
+### R325 independent raw schema digest and version receipt
+[Fixture](aisu_review_city_game_schema_raw_digest_version_fixture.json) 511 UTF8 canonical schema-declaration bytes independently pinned with version/revision/path/blob/algorithm/encoding/length/digest; one matching/eleven held expected, typed aliases and candidate self-hash cannot replace source. No actual authority. Next: raw schema version and independent migration edge evidence.
