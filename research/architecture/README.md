@@ -2144,3 +2144,5 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 - R329 [Independent edge source scope](aisu_review_city_game_independent_edge_source_scope_fixture.json): binds series source path, revision, blob, endpoint and context digest; one expected match, 11 held, no actual migration.
 
 - R330 [Independent typed edge scope](aisu_review_city_game_independent_typed_edge_scope_fixture.json): exact false, null, missing and numeric type distinctions for independently declared documentary scope; one expected match, eleven held.
+
+- R331 [Typed scope raw serialization](aisu_review_city_game_independent_typed_scope_raw_serialization_fixture.json): raw bytes and typed declarations pinned; altered formatting and self-recomputed hash do not match the declared independent source. One expected match, eleven held.

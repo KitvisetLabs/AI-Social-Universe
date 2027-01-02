@@ -1,0 +1,223 @@
+{
+  "scope": "Independently pinned raw typed documentary scope serialization, synthetic only",
+  "prior_path": "research/architecture/aisu_review_city_game_independent_typed_edge_scope_fixture.json",
+  "prior_blob": "80abeab16bd2de59151f169f740518c936cca095",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 680,
+          "digest_algorithm": "sha256",
+          "body_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "space",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 681,
+          "digest_algorithm": "sha256",
+          "body_digest": "26d7cf9724bb17ac9c42a934651dbde1a8f66ed3b31926ae3ce5fb7621e5b4f4",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]} "
+      }
+    },
+    {
+      "id": "newline",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 681,
+          "digest_algorithm": "sha256",
+          "body_digest": "a0245db87f3266fbda6e9bb56c6d9fe7cea122b3f02a499d4d586c0a6cf86af6",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}\n"
+      }
+    },
+    {
+      "id": "pretty",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 881,
+          "digest_algorithm": "sha256",
+          "body_digest": "8ac72e9704062a869c78b9c8f49320d6f3f10754b0fa7d2281834866ead7aa68",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\n  \"schema\": \"synthetic-typed-edge-scope-v1\",\n  \"scope\": {\n    \"name\": \"documentary-only\",\n    \"operative\": false,\n    \"compatibility\": null,\n    \"execution\": null\n  },\n  \"source_scope_digest\": \"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\n  \"source_count\": 2,\n  \"sources\": [\n    {\n      \"ordinal\": 0,\n      \"scope\": \"documentary-only\",\n      \"source_digest\": \"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\n      \"endpoint\": [\n        \"synthetic-schema-receipt-v1\",\n        \"synthetic-schema-receipt-v2\"\n      ],\n      \"verified\": false\n    },\n    {\n      \"ordinal\": 1,\n      \"scope\": \"documentary-only\",\n      \"source_digest\": \"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\n      \"endpoint\": [\n        \"synthetic-schema-receipt-v2\",\n        \"synthetic-schema-receipt-v3\"\n      ],\n      \"verified\": false\n    }\n  ]\n}"
+      }
+    },
+    {
+      "id": "order",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 680,
+          "digest_algorithm": "sha256",
+          "body_digest": "c5ce2d1c7053f2f4499445f3aa47cff305a8a39e857594f340eafb5561df6df8",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"name\":\"documentary-only\",\"operative\":false,\"compatibility\":null,\"execution\":null},\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"source_count\":2,\"sources\":[{\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"verified\":false},{\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "bool-number",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 676,
+          "digest_algorithm": "sha256",
+          "body_digest": "5f30696a544657be75f1ef96bcff3a9b2e63737a7c5705f470b85d388e53e966",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":0},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "null-false",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 681,
+          "digest_algorithm": "sha256",
+          "body_digest": "b022934ea8043efac0c782eaf5cae7adf5d503d2ec42be7e8b1cb6ff096c5983",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":false,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "length-type",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": "680",
+          "digest_algorithm": "sha256",
+          "body_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "unit",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "characters",
+          "byte_length": 680,
+          "digest_algorithm": "sha256",
+          "body_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "encoding",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "UTF-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 680,
+          "digest_algorithm": "sha256",
+          "body_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "schema",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v2",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 680,
+          "digest_algorithm": "sha256",
+          "body_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b",
+          "source_scope_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    },
+    {
+      "id": "source",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-raw-v1",
+          "encoding": "utf-8",
+          "serialization": "sorted-json-no-whitespace",
+          "length_unit": "octets",
+          "byte_length": 680,
+          "digest_algorithm": "sha256",
+          "body_digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b",
+          "source_scope_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "raw": "{\"schema\":\"synthetic-typed-edge-scope-v1\",\"scope\":{\"compatibility\":null,\"execution\":null,\"name\":\"documentary-only\",\"operative\":false},\"source_count\":2,\"source_scope_digest\":\"9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08\",\"sources\":[{\"endpoint\":[\"synthetic-schema-receipt-v1\",\"synthetic-schema-receipt-v2\"],\"ordinal\":0,\"scope\":\"documentary-only\",\"source_digest\":\"0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab\",\"verified\":false},{\"endpoint\":[\"synthetic-schema-receipt-v2\",\"synthetic-schema-receipt-v3\"],\"ordinal\":1,\"scope\":\"documentary-only\",\"source_digest\":\"5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c\",\"verified\":false}]}"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "compatibility": null,
+    "decisions": {
+      "exact": "synthetic-match",
+      "space": "held",
+      "newline": "held",
+      "pretty": "held",
+      "order": "held",
+      "bool-number": "held",
+      "null-false": "held",
+      "length-type": "held",
+      "unit": "held",
+      "encoding": "held",
+      "schema": "held",
+      "source": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_decision": null,
+  "actual_city_forecast": null,
+  "actual_population": null
+}
