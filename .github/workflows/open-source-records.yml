@@ -1746,3 +1746,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_count_identity_disclosure_refinement.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_count_identity_disclosure_refinement.py' -v
+
+      - name: Check aisu review city game identity evidence receipt
+        run: |
+          python scripts/analyze_aisu_review_city_game_identity_evidence_receipt.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_identity_evidence_receipt.py' -v

@@ -2057,3 +2057,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R300 city/game count and identity disclosure refinement
 - [Fixture](aisu_review_city_game_count_identity_disclosure_refinement_fixture.json); exact one hidden identity gives identified optimum1/3 but common0; count range1–2 widens identified[0,1/3] without improving common0. Requiring/excluding one exact candidate raises common1/3; known-plus-range excluding adverse candidate raises common1/4. Six toy/four held. No actual decision/forecast/population; owner grand strategy root README. Next partial identity evidence receipt and uncertain candidate universe.
+
+### R301 independent identity evidence
+[Fixture](aisu_review_city_game_identity_evidence_receipt_fixture.json) binds candidate universe and count/identity disclosure to the prior immutable synthetic reference. Six matching and six held receipts; omitted adverse candidate, fee rewrite, self-relabel, order, revision and scope mismatch are held. No actual decision, rights or forecast. Next: independent reference ID association.
