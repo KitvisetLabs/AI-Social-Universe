@@ -2,6 +2,11 @@
 
 **Status:** Proposed product and business architecture.
 
+> [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> ออกแบบการเปิดเผยแหล่งที่มา เงื่อนไขตรวจรับและการจ่ายส่วนแบ่งแก่ผู้ผลิตท้องถิ่น โดยไม่ประกาศขายวัสดุที่ยังเป็นแนวคิด  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
 ## 1. Principles
 
 - Each host independently chooses which services to offer, prices and terms.
