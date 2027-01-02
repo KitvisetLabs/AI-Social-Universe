@@ -2042,3 +2042,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R295 city/game partial-information partition
 - [Fixture](aisu_review_city_game_partial_information_partition_fixture.json); three-support toy, no info robust0, first-zero and first-full two-cell partitions1/3 (full revelation upper1/3), middle-isolated two-cell partition0. Same cell count does not identify information value. Four malformed partitions held. No actual population/decision/forecast; owner strategy root README. Next partition cost thresholds and common policies under uncertain signals.
+
+### R296 city/game partition cost and model uncertainty
+- [Fixture](aisu_review_city_game_partition_cost_uncertain_signal_fixture.json); reliable/compatible two-cell model robust1/3, hypothetical fee1/6 net1/6, tie at1/3, over threshold hold optional static. Unknown label reversal robust0 despite equally informative model alone. Seven toy cases/three held. Hypothetical cost in objective units, not real money, population or forecast; owner grand strategy root README. Next interval costs and coupled uncertainty.
