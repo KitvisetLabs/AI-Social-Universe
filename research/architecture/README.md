@@ -2099,3 +2099,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R314 independent per-field content digest and context
 [Fixture](aisu_review_city_game_field_digest_context_fixture.json) five field digests computed from independently pinned exact frame byte slices; context digest additionally binds frame, label, offsets, length and scope. One matching/eleven held expected, self-rehash substitution or label/context/multiplicity changes held. No actual authority. Next: context algorithm/serialization declaration boundaries.
+
+### R315 independent context algorithm/serialization manifest
+[Fixture](aisu_review_city_game_context_algorithm_serialization_fixture.json) five field receipts in exact canonical manifest independently pin SHA256, UTF8 encoding, schema, scope and revision. One matching/eleven held expected; candidate self-hash cannot authorize algorithm/serialization alias, whitespace, duplicate field, count type, revision, permutation or digest rewrites. No actual authority. Next: exact manifest digest length and independent revision evidence.
