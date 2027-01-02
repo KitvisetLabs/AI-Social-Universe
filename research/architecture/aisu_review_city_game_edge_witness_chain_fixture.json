@@ -1,0 +1,596 @@
+{
+  "scope": "Synthetic independently declared two-edge schema migration chain; compatibility and execution unverified",
+  "prior_path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+  "prior_blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "1febcfeb059b7f4f449c9e784cf7f17c323b4f963181622f6193046aff43a271",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "f948dda56238cb2a0194332ac9a8e50607a9845964c889ba3f434c877c8a063b"
+      }
+    },
+    {
+      "id": "reverse-order",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "1febcfeb059b7f4f449c9e784cf7f17c323b4f963181622f6193046aff43a271",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            }
+          ]
+        },
+        "digest": "91833a56f7a1dbd038e02ba7168221ae59a55495619ffe67b0c13c287b118c27"
+      }
+    },
+    {
+      "id": "duplicate-edge",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            }
+          ]
+        },
+        "digest": "152d4762825ea3feb6ae0b3e1d70c73043955198c300cc02c9e17a9d995a49ec"
+      }
+    },
+    {
+      "id": "omission",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            }
+          ]
+        },
+        "digest": "cc9af521e4fb975cca09c00547574fdea10c3a36c5e5555010fcc1db4fe91b69"
+      }
+    },
+    {
+      "id": "predecessor-witness",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "1febcfeb059b7f4f449c9e784cf7f17c323b4f963181622f6193046aff43a271",
+              "predecessor_witness": "0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        "digest": "cc9e68293c4df86fde9755365963b7dd8af26f9c6d0f741b6dce27595ae1fb7b"
+      }
+    },
+    {
+      "id": "skip-version",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v4",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "35834115cdf667baab271c30fe6ac86fb14f68633c8a7f063082bcac61364e92",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "0f899ddb3b6d80e15b9b182b18ca1ed8282435c5c88ca4e50b557ab084cb57ea"
+      }
+    },
+    {
+      "id": "self-loop",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "563e7ea3ac9112ebf8531e259c1df471c8517fa0f6185b7a67cca4f3bfc8c409",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "d6fe825c2b4628e0bae0372ce87f7c54659d69fcd56e5b4d7aab4f1da73c169c"
+      }
+    },
+    {
+      "id": "compatibility",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": true,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "a7b9c2889b230dbd607a9968e17a1bc6de7a1d0949db99fce5488549a9748437",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "6904a4e443f0773867187a8481523940affd6f94084e4d865551ec941c4e065b"
+      }
+    },
+    {
+      "id": "ordinal-type",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": true
+              },
+              "witness": "07a6c1f95315ce7f6bb83c2296ffc40c96647a0d10ae2ea198a86daf67f86e1a",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "1d527c26ff3352ead72936450cc36cfc70202df7ccaf1063515b8f4fb085c820"
+      }
+    },
+    {
+      "id": "source-swap",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "f8bc9a6ee8b9c1bdf14d1c30be0a07bda83a747d98cb7f56e9a9d0008c34891b",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "6f1b791d75ef16f506a73b3d6bb724849297990298b3b0b36f999796f715f326"
+      }
+    },
+    {
+      "id": "extra-edge",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v1",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "1febcfeb059b7f4f449c9e784cf7f17c323b4f963181622f6193046aff43a271",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "1febcfeb059b7f4f449c9e784cf7f17c323b4f963181622f6193046aff43a271",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "634c847d7a0d7d136f9adc5ff4e47a64c80e17cd3322e7ab6718bae46ce6236b"
+      }
+    },
+    {
+      "id": "schema-swap",
+      "receipt": {
+        "chain": {
+          "chain_schema": "synthetic-migration-chain-v2",
+          "edges": [
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v1",
+                "to": "synthetic-schema-receipt-v2",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R325",
+                  "path": "research/architecture/aisu_review_city_game_schema_raw_digest_version_fixture.json",
+                  "blob": "8537554d1ee6001a8637209eae0327931676b2c4",
+                  "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+                },
+                "ordinal": 0
+              },
+              "witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b",
+              "predecessor_witness": null
+            },
+            {
+              "edge": {
+                "kind": "synthetic-schema-migration-declaration",
+                "from": "synthetic-schema-receipt-v2",
+                "to": "synthetic-schema-receipt-v3",
+                "status": "declaration-only-not-tested",
+                "compatibility": null,
+                "source": {
+                  "revision": "R326",
+                  "path": "research/architecture/aisu_review_city_game_independent_schema_migration_edge_fixture.json",
+                  "blob": "c9f8e114d9df153efd121bbe252f27fbec186e1a",
+                  "digest": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+                },
+                "ordinal": 1
+              },
+              "witness": "1febcfeb059b7f4f449c9e784cf7f17c323b4f963181622f6193046aff43a271",
+              "predecessor_witness": "4fce5b090c457e69ccc8c6203e9bb78710244af45b9eac5b40fe0270da0ada5b"
+            }
+          ]
+        },
+        "digest": "6465ac12c9ac0985d40a3fca9ab2f3d07ab8950750941f656f5aa49f94245848"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "edge_count": 2,
+    "compatibility": null,
+    "decisions": {
+      "exact": "synthetic-match",
+      "reverse-order": "held",
+      "duplicate-edge": "held",
+      "omission": "held",
+      "predecessor-witness": "held",
+      "skip-version": "held",
+      "self-loop": "held",
+      "compatibility": "held",
+      "ordinal-type": "held",
+      "source-swap": "held",
+      "extra-edge": "held",
+      "schema-swap": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
