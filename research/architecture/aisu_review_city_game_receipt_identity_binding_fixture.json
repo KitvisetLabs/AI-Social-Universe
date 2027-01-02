@@ -1,0 +1,818 @@
+{
+  "scope": "Synthetic independent identity association: case ID and prior reference cannot be reassigned by candidate",
+  "prior_path": "research/architecture/aisu_review_city_game_identity_evidence_receipt_fixture.json",
+  "prior_blob": "f8ffcebf24ac6573762e1c987ea6e61281a7b1b6",
+  "receipt_cases": [
+    {
+      "id": "count-one",
+      "reference_id": "count-one",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-one",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "count-one"
+    },
+    {
+      "id": "count-range",
+      "reference_id": "count-range",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-range",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            2
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "count-range"
+    },
+    {
+      "id": "identity-required",
+      "reference_id": "identity-required",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "identity-required",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [
+            "D"
+          ],
+          "excluded": []
+        }
+      },
+      "case_scope": "identity-required"
+    },
+    {
+      "id": "identity-excluded",
+      "reference_id": "identity-excluded",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "identity-excluded",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": [
+            "D"
+          ]
+        }
+      },
+      "case_scope": "identity-excluded"
+    },
+    {
+      "id": "known-plus-range",
+      "reference_id": "known-plus-range",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "known-plus-range",
+          "known": [
+            "B"
+          ],
+          "candidates": [
+            "A",
+            "C"
+          ],
+          "range": [
+            0,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "known-plus-range"
+    },
+    {
+      "id": "known-exclude-adverse",
+      "reference_id": "known-exclude-adverse",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "known-exclude-adverse",
+          "known": [
+            "B"
+          ],
+          "candidates": [
+            "A",
+            "C"
+          ],
+          "range": [
+            0,
+            1
+          ],
+          "required": [],
+          "excluded": [
+            "C"
+          ]
+        }
+      },
+      "case_scope": "known-exclude-adverse"
+    },
+    {
+      "id": "unknown-case",
+      "reference_id": "count-one",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-one",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "not-known"
+    },
+    {
+      "id": "paired-relabel",
+      "reference_id": "identity-required",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "identity-required",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [
+            "D"
+          ],
+          "excluded": []
+        }
+      },
+      "case_scope": "count-one"
+    },
+    {
+      "id": "scope-swap",
+      "reference_id": "count-one",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-one",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "identity-required"
+    },
+    {
+      "id": "typed-case",
+      "reference_id": "count-one",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-one",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": 1
+    },
+    {
+      "id": "null-reference",
+      "reference_id": null,
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R300",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-one",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "count-one"
+    },
+    {
+      "id": "revision-rewrite",
+      "reference_id": "count-one",
+      "receipt": {
+        "scope": "synthetic",
+        "source": "R300-independent-fixture",
+        "revision": "R302",
+        "universe": [
+          {
+            "id": "A",
+            "model": "first-zero",
+            "fees": [
+              "1/4",
+              "0"
+            ]
+          },
+          {
+            "id": "B",
+            "model": "first-full",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "C",
+            "model": "first-zero-reversed",
+            "fees": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "id": "D",
+            "model": "first-zero",
+            "fees": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "disclosure": {
+          "id": "count-one",
+          "known": [],
+          "candidates": [
+            "C",
+            "D"
+          ],
+          "range": [
+            1,
+            1
+          ],
+          "required": [],
+          "excluded": []
+        }
+      },
+      "case_scope": "count-one"
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "valid_synthetic": 6,
+    "held": 6,
+    "decisions": {
+      "count-one": {
+        "status": "synthetic-only",
+        "completions": 2,
+        "identified": [
+          "1/3",
+          "1/3"
+        ],
+        "common_robust": "0",
+        "min_optima_gap": "1/3"
+      },
+      "count-range": {
+        "status": "synthetic-only",
+        "completions": 3,
+        "identified": [
+          "0",
+          "1/3"
+        ],
+        "common_robust": "0",
+        "min_optima_gap": "0"
+      },
+      "identity-required": {
+        "status": "synthetic-only",
+        "completions": 1,
+        "identified": [
+          "1/3",
+          "1/3"
+        ],
+        "common_robust": "1/3",
+        "min_optima_gap": "0"
+      },
+      "identity-excluded": {
+        "status": "synthetic-only",
+        "completions": 1,
+        "identified": [
+          "1/3",
+          "1/3"
+        ],
+        "common_robust": "1/3",
+        "min_optima_gap": "0"
+      },
+      "known-plus-range": {
+        "status": "synthetic-only",
+        "completions": 3,
+        "identified": [
+          "0",
+          "1/3"
+        ],
+        "common_robust": "0",
+        "min_optima_gap": "0"
+      },
+      "known-exclude-adverse": {
+        "status": "synthetic-only",
+        "completions": 2,
+        "identified": [
+          "1/4",
+          "1/3"
+        ],
+        "common_robust": "1/4",
+        "min_optima_gap": "0"
+      },
+      "unknown-case": {
+        "status": "held-binding"
+      },
+      "paired-relabel": {
+        "status": "held-binding"
+      },
+      "scope-swap": {
+        "status": "held-binding"
+      },
+      "typed-case": {
+        "status": "held-binding"
+      },
+      "null-reference": {
+        "status": "held-binding"
+      },
+      "revision-rewrite": {
+        "status": "held-binding"
+      }
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null,
+  "test_case_bindings": {
+    "count-one": "count-one",
+    "count-range": "count-range",
+    "identity-required": "identity-required",
+    "identity-excluded": "identity-excluded",
+    "known-plus-range": "known-plus-range",
+    "known-exclude-adverse": "known-exclude-adverse",
+    "unknown-case": "count-one",
+    "paired-relabel": "count-one",
+    "scope-swap": "count-one",
+    "typed-case": "count-one",
+    "null-reference": "count-one",
+    "revision-rewrite": "count-one"
+  }
+}

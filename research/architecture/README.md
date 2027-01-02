@@ -2060,3 +2060,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R301 independent identity evidence
 [Fixture](aisu_review_city_game_identity_evidence_receipt_fixture.json) binds candidate universe and count/identity disclosure to the prior immutable synthetic reference. Six matching and six held receipts; omitted adverse candidate, fee rewrite, self-relabel, order, revision and scope mismatch are held. No actual decision, rights or forecast. Next: independent reference ID association.
+
+### R302 independent receipt identity association
+[Fixture](aisu_review_city_game_receipt_identity_binding_fixture.json) pins independent case-to-reference association in comparator, not candidate. Six matched cases and six held; swapping reference ID and receipt together cannot reverse a prior count-one common robust 0 into specific completion 1/3. No actual authority or forecast. Next: independent association revision and multiplicity.
