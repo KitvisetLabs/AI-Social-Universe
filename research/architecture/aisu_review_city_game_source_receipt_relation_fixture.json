@@ -1,0 +1,307 @@
+{
+  "scope": "Synthetic independently pinned predecessor-to-subject source receipt relation",
+  "prior_path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+  "prior_blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+      }
+    },
+    {
+      "id": "predecessor-repo",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "10d05ea2a478f9bf5cd08e3f0d2345a6310030070c4fa79ba9d0343af8b24662"
+      }
+    },
+    {
+      "id": "predecessor-commit",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "0000000000000000000000000000000000000000",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "9ecb0083c959cb5b780ab0d649cb4b4400f41d251ecb3b454cd5765eafa2acc6"
+      }
+    },
+    {
+      "id": "predecessor-path",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "./research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "ff8e24628cd335b88d5e42ed4a1512bf0ef8320fe28e64838ee6fe3c87b1653e"
+      }
+    },
+    {
+      "id": "predecessor-blob",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "41b48b0a9bb363d262c9382123c1327e3fbda25c523072088f3a2711a2ce97de"
+      }
+    },
+    {
+      "id": "subject-blob",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "3d68b9b5b77c694fe38f7f8043ac6567e2a71753f9921679277b94eec1235e6e"
+      }
+    },
+    {
+      "id": "subject-revision",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R316",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "32f4fabad441e75f368e91a1d8272c41f0e93ccd2ad7097264e20e7cba0f77fd"
+      }
+    },
+    {
+      "id": "subject-length-type",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": "2097"
+          }
+        },
+        "witness": "fe9c75436ad27d9e49b402ea4893e94c11744299d30e77c74b34d25b0535317f"
+      }
+    },
+    {
+      "id": "subject-digest",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "1ac0d5472142b42df856d957b74bdf1317825b3adbc0322159721e7bf0b3e84b"
+      }
+    },
+    {
+      "id": "relation-kind",
+      "receipt": {
+        "relation": {
+          "kind": "actual",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "5eb923d15e7ab457fffcc3074a4dc4d33129979579f5c33370dd1dacf58ff403"
+      }
+    },
+    {
+      "id": "self-relation",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097
+          }
+        },
+        "witness": "7092b1ad16fd434482ac99fe1dc2283f85f41d20ccb313a75d54c44cd865944c"
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "relation": {
+          "kind": "synthetic-receipt-relation",
+          "revision": "R316",
+          "predecessor": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+            "path": "research/architecture/aisu_review_city_game_manifest_digest_length_revision_fixture.json",
+            "blob": "49a324d1dc1e3dcd6129c8488f62afc1cc6306de"
+          },
+          "subject": {
+            "source_revision": "R315",
+            "source_path": "research/architecture/aisu_review_city_game_context_algorithm_serialization_fixture.json",
+            "source_blob": "5f5c25781f851f3a705889ab0f64b00d084eeaae",
+            "manifest_digest": "f53f61e22a4fa0a2d2022d3b10c3f22a23265e8a5d7fa0a47616d72faa69350c",
+            "manifest_length": 2097,
+            "actual": true
+          }
+        },
+        "witness": "7367fb83662d3ab708fde9eecdbc3d8201ed15f7d19080886dbd0c48cadd4d80"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "decisions": {
+      "exact": "synthetic-match",
+      "predecessor-repo": "held",
+      "predecessor-commit": "held",
+      "predecessor-path": "held",
+      "predecessor-blob": "held",
+      "subject-blob": "held",
+      "subject-revision": "held",
+      "subject-length-type": "held",
+      "subject-digest": "held",
+      "relation-kind": "held",
+      "self-relation": "held",
+      "extra-field": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

@@ -1826,3 +1826,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_manifest_digest_length_revision.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_manifest_digest_length_revision.py' -v
+
+      - name: Check aisu review city game source receipt relation
+        run: |
+          python scripts/analyze_aisu_review_city_game_source_receipt_relation.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_source_receipt_relation.py' -v

@@ -2105,3 +2105,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R316 independent manifest digest, byte length and revision
 [Fixture](aisu_review_city_game_manifest_digest_length_revision_fixture.json) prior canonical receipt independently pins 2097 UTF8 bytes, SHA256, revision, path and blob. One matching/eleven held expected; self-hash cannot replace independently pinned revision or scope. No actual authority. Next: independent manifest source receipt relation and raw/parsed comparator.
+
+### R317 independent predecessor-to-subject source relation
+[Fixture](aisu_review_city_game_source_receipt_relation_fixture.json) binds exact independently pinned R316 repository/commit/path/blob predecessor and its R315 subject manifest digest/length/revision/path/blob. Both referenced artifacts exact; 1/11 expected holds self relation, predecessor/subject substitution, aliases and candidate self-hash. No actual authority. Next: independent relation direction and graph multiplicity.
