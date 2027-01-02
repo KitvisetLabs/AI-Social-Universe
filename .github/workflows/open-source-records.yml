@@ -1701,3 +1701,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_independent_city_game_population_evidence_scope.py
           python -m unittest discover -s scripts -p 'test_aisu_review_independent_city_game_population_evidence_scope.py' -v
+
+      - name: Check aisu review city game population denominator missing data
+        run: |
+          python scripts/analyze_aisu_review_city_game_population_denominator_missing_data.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_population_denominator_missing_data.py' -v
