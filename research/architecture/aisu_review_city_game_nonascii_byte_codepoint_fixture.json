@@ -1,0 +1,194 @@
+{
+  "scope": "Synthetic independently declared UTF8 bytes vs Unicode codepoints and no inferred normalization",
+  "prior_path": "research/architecture/aisu_review_city_game_raw_envelope_hash_length_fixture.json",
+  "prior_blob": "9c8fbf77522f7c7a68da11ff747e058171a63791",
+  "cases": [
+    {
+      "id": "thai",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "thai",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|เอกสาร",
+        "byte_length": 525,
+        "codepoints": 513,
+        "digest": "54af36d5640ffb5aeb88492009a2c1ead80876b69e921f91139748d6e135be28"
+      }
+    },
+    {
+      "id": "composed",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "composed",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "byte_length": 512,
+        "codepoints": 511,
+        "digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "decomposed",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "decomposed",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "byte_length": 513,
+        "codepoints": 512,
+        "digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c"
+      }
+    },
+    {
+      "id": "astral",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "astral",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|🧪",
+        "byte_length": 511,
+        "codepoints": 508,
+        "digest": "af243a1a434204b2ba1ae70dd3812191b2ab37d9f5a32bfe8420d5681ba29ba6"
+      }
+    },
+    {
+      "id": "codepoint-as-bytes",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "thai",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|เอกสาร",
+        "byte_length": 513,
+        "codepoints": 513,
+        "digest": "54af36d5640ffb5aeb88492009a2c1ead80876b69e921f91139748d6e135be28"
+      }
+    },
+    {
+      "id": "utf16-units",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "astral",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|🧪",
+        "byte_length": 511,
+        "codepoints": 509,
+        "digest": "af243a1a434204b2ba1ae70dd3812191b2ab37d9f5a32bfe8420d5681ba29ba6"
+      }
+    },
+    {
+      "id": "normalize-composition",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "decomposed",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "byte_length": 512,
+        "codepoints": 511,
+        "digest": "a8a46ad8b8ad963d9d3a45a8e3999a7fcc0b6bc2cb4b317addc9a5312aeb312a"
+      }
+    },
+    {
+      "id": "escape-text",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "thai",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|\\u0e40\\u0e2d\\u0e01\\u0e2a\\u0e32\\u0e23",
+        "byte_length": 543,
+        "codepoints": 543,
+        "digest": "48078f4c5b97d97cafa5c50a91876d284ea54509ac7068f20a9794df2f4fbbdb"
+      }
+    },
+    {
+      "id": "label-swap",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "decomposed",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|café",
+        "byte_length": 513,
+        "codepoints": 512,
+        "digest": "698135812205e9a0d997ecabb69a789c49ab99c642ca11b8df1c47421e2da04c"
+      }
+    },
+    {
+      "id": "wrong-encoding",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf16",
+        "label_id": "thai",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|เอกสาร",
+        "byte_length": 525,
+        "codepoints": 513,
+        "digest": "54af36d5640ffb5aeb88492009a2c1ead80876b69e921f91139748d6e135be28"
+      }
+    },
+    {
+      "id": "bad-digest",
+      "receipt": {
+        "source": "ordered-exact",
+        "encoding": "utf8",
+        "label_id": "astral",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|🧪",
+        "byte_length": 511,
+        "codepoints": 508,
+        "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "id": "wrong-source",
+      "receipt": {
+        "source": "multiset-exact",
+        "encoding": "utf8",
+        "label_id": "thai",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}|เอกสาร",
+        "byte_length": 525,
+        "codepoints": 513,
+        "digest": "54af36d5640ffb5aeb88492009a2c1ead80876b69e921f91139748d6e135be28"
+      }
+    }
+  ],
+  "binding": {
+    "thai": "thai",
+    "composed": "composed",
+    "decomposed": "decomposed",
+    "astral": "astral",
+    "codepoint-as-bytes": "thai",
+    "utf16-units": "astral",
+    "normalize-composition": "decomposed",
+    "escape-text": "thai",
+    "label-swap": "composed",
+    "wrong-encoding": "thai",
+    "bad-digest": "astral",
+    "wrong-source": "thai"
+  },
+  "labels": {
+    "thai": "เอกสาร",
+    "composed": "café",
+    "decomposed": "café",
+    "astral": "🧪"
+  },
+  "expected": {
+    "cases": 12,
+    "matched": 4,
+    "held": 8,
+    "decisions": {
+      "thai": "synthetic-match",
+      "composed": "synthetic-match",
+      "decomposed": "synthetic-match",
+      "astral": "synthetic-match",
+      "codepoint-as-bytes": "held",
+      "utf16-units": "held",
+      "normalize-composition": "held",
+      "escape-text": "held",
+      "label-swap": "held",
+      "wrong-encoding": "held",
+      "bad-digest": "held",
+      "wrong-source": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

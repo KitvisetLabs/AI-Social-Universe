@@ -2075,3 +2075,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R306 independently referenced raw envelope hash and length
 [Fixture](aisu_review_city_game_raw_envelope_hash_length_fixture.json) independently pins matching prior raw bytes. Three canonical source receipts: ordered506 bytes; multiset exact/permutation507 bytes each, distinct SHA256 for the latter. Nine held including candidate self-rehash, wrong length/type/encoding/algorithm, reference swap. No actual authority. Next: non-ASCII byte versus code-point scope.
+
+### R307 non-ASCII raw envelope byte/codepoint distinction
+[Fixture](aisu_review_city_game_nonascii_byte_codepoint_fixture.json) independent label references: Thai525/513 bytes/codepoints, composed512/511, decomposed513/512, astral511/508. Four matched/eight held expected including codepoint-as-byte, UTF16 units, normalization and self-hash, escaped spelling, label/source swaps. No actual authority or forecast. Next: independently declared Unicode normalization policy.

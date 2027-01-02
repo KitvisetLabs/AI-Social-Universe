@@ -1776,3 +1776,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_raw_envelope_hash_length.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_raw_envelope_hash_length.py' -v
+
+      - name: Check aisu review city game nonascii byte codepoint
+        run: |
+          python scripts/analyze_aisu_review_city_game_nonascii_byte_codepoint.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_nonascii_byte_codepoint.py' -v
