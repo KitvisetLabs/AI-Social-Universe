@@ -1,0 +1,249 @@
+{
+  "scope": "Synthetic group witness canonical framing and exact source identity, no repository authorization",
+  "prior_path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+  "prior_blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197",
+  "source_repository": "KitvisetLabs/AI-Social-Universe",
+  "source_commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 413,
+        "frame_digest": "29ec557c301ac7f9c00978aa716b9f66c6998e69c9c28ea78fd189446419d404"
+      }
+    },
+    {
+      "id": "repo-case-alias",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "kitvisetlabs/ai-social-universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 413,
+        "frame_digest": "1453c32a29f8cabe3859fb04a5f61d178115e644be1788f45f5bbe4ff498ddea"
+      }
+    },
+    {
+      "id": "other-repo",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 422,
+        "frame_digest": "d80e33a771c54fcf66726f46342fd87b70dce64631610031cba1c6a8ab3572f6"
+      }
+    },
+    {
+      "id": "commit-swap",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "0000000000000000000000000000000000000000",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 413,
+        "frame_digest": "384b4f7575ffc7fb3ed5f5a64a13136dff22da26595ce4334f83899f8a32d753"
+      }
+    },
+    {
+      "id": "path-alias",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "./research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 415,
+        "frame_digest": "e2bcc40f78ceaf9c1df5c90a0e261b6bd9871ef6df6f84a06cccc6917da8cc81"
+      }
+    },
+    {
+      "id": "blob-swap",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "0000000000000000000000000000000000000000"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 413,
+        "frame_digest": "3993d414cf4203f0ee53daa84cccb0d918403116d8be700a4ea32cce4042ec0e"
+      }
+    },
+    {
+      "id": "version-swap",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v2",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 413,
+        "frame_digest": "9d2eb528c72757266734924de03a8c7b7f0b4748e8789d250160cbaa89277c95"
+      }
+    },
+    {
+      "id": "typed-version",
+      "receipt": {
+        "frame": {
+          "frame_version": 1,
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 388,
+        "frame_digest": "08205b793a294ed63e692dd7f628f523c5def79dd6bb7e6cc5307a0077386b6c"
+      }
+    },
+    {
+      "id": "encoding-swap",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "json",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 395,
+        "frame_digest": "d84bcb50f955d26d6062645acdd68335ba9314374db8a32d689a1e6db192d916"
+      }
+    },
+    {
+      "id": "witness-swap",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "length_bytes": 413,
+        "frame_digest": "a4aebd0e6ae6f35e636daa207db55ceba3926f2adc7c9be7dbf9ea45163a3cef"
+      }
+    },
+    {
+      "id": "extra-source-field",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197",
+            "actual": true
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 427,
+        "frame_digest": "6bd1ec844a6d1536b8d8011f9b3a98fa630f65179439579c81328ca2b83051d2"
+      }
+    },
+    {
+      "id": "byte-length",
+      "receipt": {
+        "frame": {
+          "frame_version": "synthetic-group-frame-v1",
+          "encoding": "utf8-json-canonical-v1",
+          "source": {
+            "repository": "KitvisetLabs/AI-Social-Universe",
+            "commit": "e95b53ab5222ddc02d50ab7bdc1df4698d453d40",
+            "path": "research/architecture/aisu_review_city_game_collision_group_witness_fixture.json",
+            "blob": "59323cc5d89c2a0319b62ada8bdf6e485d0a1197"
+          },
+          "group_witness": "57c0d8bc2ce0095251f2ad32585dfd3614176a5a87cbe78fc2e6a73e4c45bd34"
+        },
+        "length_bytes": 414,
+        "frame_digest": "29ec557c301ac7f9c00978aa716b9f66c6998e69c9c28ea78fd189446419d404"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "decisions": {
+      "exact": "synthetic-match",
+      "repo-case-alias": "held",
+      "other-repo": "held",
+      "commit-swap": "held",
+      "path-alias": "held",
+      "blob-swap": "held",
+      "version-swap": "held",
+      "typed-version": "held",
+      "encoding-swap": "held",
+      "witness-swap": "held",
+      "extra-source-field": "held",
+      "byte-length": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

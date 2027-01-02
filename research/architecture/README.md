@@ -2087,3 +2087,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R310 independent collision group identity witness
 [Fixture](aisu_review_city_game_collision_group_witness_fixture.json) exact independent prior group includes two distinct raw members, one projected digest, transform revision and source scope. One exact/eleven held expected, candidate self-rehash cannot authorize a dropped/replaced member or transform/scope/revision mutation. No actual authority. Next: group witness framing/version and source repository identity.
+
+### R311 independently sourced group witness frame
+[Fixture](aisu_review_city_game_group_witness_frame_source_fixture.json) exact canonical frame version/encoding plus prior repository, commit, path and blob and group witness. One matching/eleven held expected; candidate self-hash cannot substitute exact source identity or framing. No actual authority. Next: independent byte framing domain and tuple boundaries.
