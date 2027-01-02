@@ -2045,3 +2045,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R296 city/game partition cost and model uncertainty
 - [Fixture](aisu_review_city_game_partition_cost_uncertain_signal_fixture.json); reliable/compatible two-cell model robust1/3, hypothetical fee1/6 net1/6, tie at1/3, over threshold hold optional static. Unknown label reversal robust0 despite equally informative model alone. Seven toy cases/three held. Hypothetical cost in objective units, not real money, population or forecast; owner grand strategy root README. Next interval costs and coupled uncertainty.
+
+### R297 city/game coupled signal/fee interval uncertainty
+- [Fixture](aisu_review_city_game_coupled_signal_fee_interval_fixture.json); toy favorable coupling robust1/4 vs independent rectangle1/12 (gap1/6), adverse coupling both1/12; lower-fee bound1/3 not guarantee. Reversed signal uncertain robust0 vs rectangular -1/6; optional static0. Six toy/four invalid held. No actual decision/forecast/population. Owner grand strategy root README. Next interval support incompleteness and independently declared uncertainty set.
