@@ -2123,3 +2123,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R322 independent context digest source envelope and encoding
 [Fixture](aisu_review_city_game_context_digest_source_encoding_fixture.json) extracts exact471-byte context segment independently from pinned prior frame and source field/revision/blob/digest, canonical UTF8 JSON and typed ordinal. One matching/eleven held expected, self-hash whitespace/duplicates/Boolean aliases held. No authority. Next: independently declared source-context schema and typed field policy.
+
+### R323 independent context schema and exact field types
+[Fixture](aisu_review_city_game_independent_context_schema_type_fixture.json) independent seven-field and two-field endpoint typed schema, exact raw/canonical receipt, rejects extra/missing/duplicate keys, Boolean/string ordinal alias and candidate-selected policy. One matching/eleven held expected. No actual authority. Next: independent schema revision and declaration serialization.
