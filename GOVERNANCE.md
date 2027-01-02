@@ -1,5 +1,8 @@
 # Governance and Decision-Making
 
+> **หลักสำคัญด้านบารมีและการไม่เบียดเบียน** เมื่อผู้ใช้วิจารณ์ผู้ดูแล ใครรับอุทธรณ์โดยไม่ให้ผู้ถูกวิจารณ์ตัดสินเรื่องของตนเอง [ดูแนวปฏิบัติและบันทึกประกอบงานวิจัย](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
+
 ## 1. Purpose
 
 This document defines how AI Social Universe is maintained while remaining open to contributions from independent developers, organizations and AI-assisted teams.
