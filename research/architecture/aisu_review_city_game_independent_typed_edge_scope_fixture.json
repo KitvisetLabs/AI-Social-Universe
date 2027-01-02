@@ -1,0 +1,499 @@
+{
+  "scope": "Independently pinned typed documentary scope with explicit null and false distinctions; synthetic only",
+  "prior_path": "research/architecture/aisu_review_city_game_independent_edge_source_scope_fixture.json",
+  "prior_blob": "1f38fe64ed19a6802548b0df9e4593a0e8426430",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "2b9d8d1038393caa3f65b46e4ba467e37d03a311bfc35c6f6e8bfaaa57a06c2b"
+      }
+    },
+    {
+      "id": "schema",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v2",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "444866a48f4c8c339cb669e7860860b700f12a065d90467c1771804c428735e9"
+      }
+    },
+    {
+      "id": "operative-zero",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": 0,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "5f30696a544657be75f1ef96bcff3a9b2e63737a7c5705f470b85d388e53e966"
+      }
+    },
+    {
+      "id": "compatibility-missing",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "6059e7913e3c315e88f5f7c7bfddda9832953684d9fdfd28ff6d014cf625bbf5"
+      }
+    },
+    {
+      "id": "execution-false",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": false
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "b022934ea8043efac0c782eaf5cae7adf5d503d2ec42be7e8b1cb6ff096c5983"
+      }
+    },
+    {
+      "id": "count-str",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": "2",
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "58516c4f3c47f49c66b91ce0f16ed7d3ec711dad626a1391e92e4dcbafca870a"
+      }
+    },
+    {
+      "id": "ordinal-bool",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": false,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "26a8f7467689b2d8f598ec17b04dd05c14ef11869d3eba01c7fdd8d651e587e3"
+      }
+    },
+    {
+      "id": "verified-zero",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": 0
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "971554aec8b865a448acba775a17a2f53110d2967316583a0d1553c52a9327a9"
+      }
+    },
+    {
+      "id": "source-scope",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "operative",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "173c27a017162b6c15615555aa42668191670b51ccf46d8cfdbeeedc54ad740b"
+      }
+    },
+    {
+      "id": "source-digest",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "b8630d7eccb01e0f79bb5927690f7afc9ac4644758ff5a61e090d2684dba75df"
+      }
+    },
+    {
+      "id": "scope-extra",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null,
+            "permission": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "654f81d7bd478c074594c6abeca9cac34d95e2edead96f7038a79c21ff46334e"
+      }
+    },
+    {
+      "id": "source-order",
+      "receipt": {
+        "declaration": {
+          "schema": "synthetic-typed-edge-scope-v1",
+          "scope": {
+            "name": "documentary-only",
+            "operative": false,
+            "compatibility": null,
+            "execution": null
+          },
+          "source_scope_digest": "9808212105e28caaee53c5df6092a7386533a2324102d2c7d5a1954f74ef2c08",
+          "source_count": 2,
+          "sources": [
+            {
+              "ordinal": 1,
+              "scope": "documentary-only",
+              "source_digest": "5f97139f095ab567c525c105efe09373275e5ac559b99bf58704681a9610944c",
+              "endpoint": [
+                "synthetic-schema-receipt-v2",
+                "synthetic-schema-receipt-v3"
+              ],
+              "verified": false
+            },
+            {
+              "ordinal": 0,
+              "scope": "documentary-only",
+              "source_digest": "0243c6e8fcd640366ec3399a38424c47eb35844f84ecfcc4b2a2d828747fc4ab",
+              "endpoint": [
+                "synthetic-schema-receipt-v1",
+                "synthetic-schema-receipt-v2"
+              ],
+              "verified": false
+            }
+          ]
+        },
+        "digest": "edefa151e3e32e56165b152033053486eee7999eda144696bf219ee75bb6ea08"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "compatibility": null,
+    "decisions": {
+      "exact": "synthetic-match",
+      "schema": "held",
+      "operative-zero": "held",
+      "compatibility-missing": "held",
+      "execution-false": "held",
+      "count-str": "held",
+      "ordinal-bool": "held",
+      "verified-zero": "held",
+      "source-scope": "held",
+      "source-digest": "held",
+      "scope-extra": "held",
+      "source-order": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_decision": null,
+  "actual_city_forecast": null,
+  "actual_population": null
+}
