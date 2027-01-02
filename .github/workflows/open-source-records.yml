@@ -1841,3 +1841,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_typed_edge_context.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_typed_edge_context.py' -v
+
+      - name: Check aisu review city game relation context frame revision
+        run: |
+          python scripts/analyze_aisu_review_city_game_relation_context_frame_revision.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_relation_context_frame_revision.py' -v

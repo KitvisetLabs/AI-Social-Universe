@@ -2114,3 +2114,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R319 independent typed graph edge context
 [Fixture](aisu_review_city_game_typed_edge_context_fixture.json) binds exact prior graph digest, typed ordinal0, directed relation type, endpoint evidence digests and witness. One matching/eleven held expected, raw boolean/string aliases, endpoint direction and context substitution held. No actual authority. Next: independent relation context framing and source receipt revision.
+
+### R320 independent typed relation context frame/source revision
+[Fixture](aisu_review_city_game_relation_context_frame_revision_fixture.json) seven length-prefixed fields independently bind exact R319 revision/repository/commit/path/blob plus canonical typed context and digest. 779-byte frame, one matching/eleven held expected; source/revision/type/domain/context/order/length rewrites held even self-hashed. No actual authority. Next: exact field offsets and independent context segment digest.
