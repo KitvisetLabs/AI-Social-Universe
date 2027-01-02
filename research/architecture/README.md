@@ -2033,3 +2033,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R292 city/game independent population denominator and missing data
 - [Fixture](aisu_review_city_game_population_denominator_missing_data_fixture.json); fictional complete rate5/7, missing-first [9/14,11/14], missing-all [0,1]; same pooled ratio with swapped denominators held. typed7/10 valid5/10 strict1/10. No actual population or city forecast; owner grand strategy root README. Next group-specific missing-data bounds and fairness.
+
+### R293 city/game exact group-specific missing-data bounds
+- [Fixture](aisu_review_city_game_group_specific_missing_data_fairness_fixture.json); complete pooled5/7 but group-equal163/240; denominator swap same pooled but mean173/240 and gap2/3 rather than3/10. First group missing gives 3 completions, gap[3/10,4/5]; all missing 360 completions, all bounds[0,1]. Known zero distinct from missing. Synthetic only, no actual population/forecast; owner grand strategy root README. Next robust common decision across feasible completions.
