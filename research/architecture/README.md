@@ -2048,3 +2048,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R297 city/game coupled signal/fee interval uncertainty
 - [Fixture](aisu_review_city_game_coupled_signal_fee_interval_fixture.json); toy favorable coupling robust1/4 vs independent rectangle1/12 (gap1/6), adverse coupling both1/12; lower-fee bound1/3 not guarantee. Reversed signal uncertain robust0 vs rectangular -1/6; optional static0. Six toy/four invalid held. No actual decision/forecast/population. Owner grand strategy root README. Next interval support incompleteness and independently declared uncertainty set.
+
+### R298 city/game independently declared interval support completeness
+- [Fixture](aisu_review_city_game_independent_interval_support_completeness_fixture.json); strict1/10. Canonical coupled robust1/4; omit costly model or shrink its interval yields misleading1/3, extra model or expand0, reorder numerically same but exact witness held. Typed9/10 valid7/10, candidate diagnostics not accepted. Synthetic no actual decision/forecast/population; owner grand strategy root README. Next partial support disclosure and identification bounds.
