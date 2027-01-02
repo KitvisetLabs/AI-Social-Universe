@@ -2072,3 +2072,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R305 policy and batch serialization
 [Fixture](aisu_review_city_game_policy_batch_serialization_fixture.json) requires canonical raw JSON with independently declared scope/revision/format/policy, rejects duplicate keys even when projected values match. Three matches and nine held expected; multiset reorder valid only under independent multiset policy. No actual authority. Next: raw envelope hash and byte length.
+
+### R306 independently referenced raw envelope hash and length
+[Fixture](aisu_review_city_game_raw_envelope_hash_length_fixture.json) independently pins matching prior raw bytes. Three canonical source receipts: ordered506 bytes; multiset exact/permutation507 bytes each, distinct SHA256 for the latter. Nine held including candidate self-rehash, wrong length/type/encoding/algorithm, reference swap. No actual authority. Next: non-ASCII byte versus code-point scope.

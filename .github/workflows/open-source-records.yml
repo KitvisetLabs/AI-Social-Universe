@@ -1771,3 +1771,8 @@ jobs:
         run: |
           python scripts/analyze_aisu_review_city_game_policy_batch_serialization.py
           python -m unittest discover -s scripts -p 'test_aisu_review_city_game_policy_batch_serialization.py' -v
+
+      - name: Check aisu review city game raw envelope hash length
+        run: |
+          python scripts/analyze_aisu_review_city_game_raw_envelope_hash_length.py
+          python -m unittest discover -s scripts -p 'test_aisu_review_city_game_raw_envelope_hash_length.py' -v

@@ -1,0 +1,177 @@
+{
+  "scope": "Synthetic independently pinned raw envelope SHA256 and byte length, no real authority",
+  "prior_path": "research/architecture/aisu_review_city_game_policy_batch_serialization_fixture.json",
+  "prior_blob": "13bac3c8fabe892ec88fed66458d56e9c64c2c04",
+  "cases": [
+    {
+      "id": "ordered-exact",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 506,
+        "digest": "a6a1ae44a49250e3f8265d0e4e88fd526ba2ed1822e15107749bef9f08c9e7c5"
+      }
+    },
+    {
+      "id": "multiset-exact",
+      "receipt": {
+        "reference_id": "multiset-exact",
+        "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 507,
+        "digest": "7fe9e64c79401159940ab86f93900dbdffff50e28fbde0eb436cbc1bb28b3eba"
+      }
+    },
+    {
+      "id": "multiset-permute",
+      "receipt": {
+        "reference_id": "multiset-permute",
+        "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 507,
+        "digest": "6e828578e0c1855a3d76dce504767f3b7b9f3c9302a681dcf1e6a670a44a61a8"
+      }
+    },
+    {
+      "id": "length-as-string",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": "506",
+        "digest": "a6a1ae44a49250e3f8265d0e4e88fd526ba2ed1822e15107749bef9f08c9e7c5"
+      }
+    },
+    {
+      "id": "wrong-length",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 507,
+        "digest": "a6a1ae44a49250e3f8265d0e4e88fd526ba2ed1822e15107749bef9f08c9e7c5"
+      }
+    },
+    {
+      "id": "wrong-algorithm",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "SHA256",
+        "encoding": "utf8",
+        "length_bytes": 506,
+        "digest": "a6a1ae44a49250e3f8265d0e4e88fd526ba2ed1822e15107749bef9f08c9e7c5"
+      }
+    },
+    {
+      "id": "wrong-encoding",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "ascii",
+        "length_bytes": 506,
+        "digest": "a6a1ae44a49250e3f8265d0e4e88fd526ba2ed1822e15107749bef9f08c9e7c5"
+      }
+    },
+    {
+      "id": "uppercase-digest",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 506,
+        "digest": "A6A1AE44A49250E3F8265D0E4E88FD526BA2ED1822E15107749BEF9F08C9E7C5"
+      }
+    },
+    {
+      "id": "self-hash-whitespace",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"} ",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 507,
+        "digest": "dde8128125264a0183654d20a980ce3642be070dc6e069e18342d79046ce5de5"
+      }
+    },
+    {
+      "id": "self-hash-scope",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"actual-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 503,
+        "digest": "bf2ea0046647fda1340a20e793a1b3023ba6ad8d6c7223a870f2c9cf218a7af2"
+      }
+    },
+    {
+      "id": "reference-swap",
+      "receipt": {
+        "reference_id": "multiset-exact",
+        "raw": "{\"policy\":\"multiset\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 507,
+        "digest": "7fe9e64c79401159940ab86f93900dbdffff50e28fbde0eb436cbc1bb28b3eba"
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "reference_id": "ordered-exact",
+        "raw": "{\"policy\":\"ordered\",\"revision\":\"R304\",\"rows\":[{\"case_id\":\"count-one\",\"reference_id\":\"count-one\"},{\"case_id\":\"count-range\",\"reference_id\":\"count-range\"},{\"case_id\":\"identity-required\",\"reference_id\":\"identity-required\"},{\"case_id\":\"identity-excluded\",\"reference_id\":\"identity-excluded\"},{\"case_id\":\"known-plus-range\",\"reference_id\":\"known-plus-range\"},{\"case_id\":\"known-exclude-adverse\",\"reference_id\":\"known-exclude-adverse\"}],\"scope\":\"synthetic-association-batch\",\"serialization\":\"utf8-json-canonical-v1\"}",
+        "algorithm": "sha256",
+        "encoding": "utf8",
+        "length_bytes": 506,
+        "digest": "a6a1ae44a49250e3f8265d0e4e88fd526ba2ed1822e15107749bef9f08c9e7c5",
+        "actual": true
+      }
+    }
+  ],
+  "policy": {
+    "ordered-exact": "ordered-exact",
+    "multiset-exact": "multiset-exact",
+    "multiset-permute": "multiset-permute",
+    "length-as-string": "ordered-exact",
+    "wrong-length": "ordered-exact",
+    "wrong-algorithm": "ordered-exact",
+    "wrong-encoding": "ordered-exact",
+    "uppercase-digest": "ordered-exact",
+    "self-hash-whitespace": "ordered-exact",
+    "self-hash-scope": "ordered-exact",
+    "reference-swap": "ordered-exact",
+    "extra-field": "ordered-exact"
+  },
+  "expected": {
+    "cases": 12,
+    "matched": 3,
+    "held": 9,
+    "decisions": {
+      "ordered-exact": "synthetic-match",
+      "multiset-exact": "synthetic-match",
+      "multiset-permute": "synthetic-match",
+      "length-as-string": "held",
+      "wrong-length": "held",
+      "wrong-algorithm": "held",
+      "wrong-encoding": "held",
+      "uppercase-digest": "held",
+      "self-hash-whitespace": "held",
+      "self-hash-scope": "held",
+      "reference-swap": "held",
+      "extra-field": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
