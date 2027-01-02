@@ -2132,3 +2132,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R325 independent raw schema digest and version receipt
 [Fixture](aisu_review_city_game_schema_raw_digest_version_fixture.json) 511 UTF8 canonical schema-declaration bytes independently pinned with version/revision/path/blob/algorithm/encoding/length/digest; one matching/eleven held expected, typed aliases and candidate self-hash cannot replace source. No actual authority. Next: raw schema version and independent migration edge evidence.
+
+### R326 independent declared schema migration edge
+[Fixture](aisu_review_city_game_independent_schema_migration_edge_fixture.json) prior exact R325 schema receipt and independently declared directed v1→v2 hypothetical migration edge. One matching/eleven held expected; reverse/skip/self-loop, typed ordinal/source mutations and unsupported compatibility/test status held. Compatibility remains null, no actual migration execution or authority. Next: independently pinned edge witness chain and declaration multiplicity.
