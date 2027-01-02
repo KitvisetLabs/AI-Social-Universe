@@ -1,0 +1,114 @@
+{
+  "scope": "Synthetic independent schema declaration revision and canonical serialization",
+  "prior_path": "research/architecture/aisu_review_city_game_independent_context_schema_type_fixture.json",
+  "prior_blob": "aba69bd3f2ec015748eea6515abe271bdb950766",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "a8c82cd304a28976d7f3f40dc36f532c08d96945bc9164d411084c4aad5d6bf9"
+      }
+    },
+    {
+      "id": "revision-swap",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R324\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "ad6e53281139bbdbebe849d72fca6fc69b83205e789a67b2ed82287dafa1a414"
+      }
+    },
+    {
+      "id": "serialization-alias",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"json\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "4d3abb22cada9d5b4ba2e384efc410674ce9c6dc07cbe770ec67e48e3fa0bdcf"
+      }
+    },
+    {
+      "id": "source-blob-swap",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"0000000000000000000000000000000000000000\"}",
+        "digest": "50aca5efde6237ef72617b0754476291916aa77c04b0c73d50ad0bbb50751024"
+      }
+    },
+    {
+      "id": "context-digest-swap",
+      "receipt": {
+        "raw": "{\"context_digest\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "ac4ac5892b1f06ea94414a961d31f974cd6ca264570de36a80620f513ad1c43b"
+      }
+    },
+    {
+      "id": "policy-id",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v2\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "33d39afb0c6832350641406a352f3ea6c0dedae924b1fc9b8e76a83a177a19fb"
+      }
+    },
+    {
+      "id": "type-alias",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"bool\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "68b4768d3ed699806bd9ff6a5f43cbc97a485399fe57638f90c99ff1e4508fba"
+      }
+    },
+    {
+      "id": "extra-policy-field",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"actual\":true,\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "ef2f1b8486ca5af010fe3b62cf5558a1761432f073fcac21c2774e836e8f17bf"
+      }
+    },
+    {
+      "id": "missing-policy-field",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "542cfaabc8eec143a498d7f6bb559d75c8204c4ffb06802eaa0fc170b405bf0d"
+      }
+    },
+    {
+      "id": "whitespace-selfhash",
+      "receipt": {
+        "raw": "{\n  \"declaration_revision\": \"R323\",\n  \"schema_serialization\": \"utf8-json-canonical-v1\",\n  \"source_blob\": \"aba69bd3f2ec015748eea6515abe271bdb950766\",\n  \"context_digest\": \"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\n  \"policy\": {\n    \"schema_id\": \"synthetic-edge-context-v1\",\n    \"field_types\": {\n      \"schema\": \"str\",\n      \"graph_digest\": \"str\",\n      \"ordinal\": \"int\",\n      \"relation_type\": \"str\",\n      \"from\": \"object\",\n      \"to\": \"object\",\n      \"witness\": \"str\"\n    },\n    \"endpoint_types\": {\n      \"id\": \"str\",\n      \"evidence_digest\": \"str\"\n    },\n    \"extra_fields\": \"reject\",\n    \"duplicate_keys\": \"reject\"\n  }\n}",
+        "digest": "8dbb614528e405a1fd40c12ebf3aa2d6c9f82e553a8b9b6126b2c27be8ef7b68"
+      }
+    },
+    {
+      "id": "duplicate-declaration",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R324\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "a0ff443628e7cef6c0c2a0acafeaa21c002de5d07b7eaedd506346bbf6414c57"
+      }
+    },
+    {
+      "id": "nested-duplicate",
+      "receipt": {
+        "raw": "{\"context_digest\":\"d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200\",\"declaration_revision\":\"R323\",\"policy\":{\"duplicate_keys\":\"reject\",\"endpoint_types\":{\"evidence_digest\":\"str\",\"id\":\"str\"},\"extra_fields\":\"reject\",\"field_types\":{\"from\":\"object\",\"graph_digest\":\"str\",\"ordinal\":\"bool\",\"ordinal\":\"int\",\"relation_type\":\"str\",\"schema\":\"str\",\"to\":\"object\",\"witness\":\"str\"},\"schema_id\":\"synthetic-edge-context-v1\"},\"schema_serialization\":\"utf8-json-canonical-v1\",\"source_blob\":\"aba69bd3f2ec015748eea6515abe271bdb950766\"}",
+        "digest": "3fdf4cddc572ed48f6ea55163a99bcc39ab5ef00977954f941bb35ea60ce5c6d"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "decisions": {
+      "exact": "synthetic-match",
+      "revision-swap": "held",
+      "serialization-alias": "held",
+      "source-blob-swap": "held",
+      "context-digest-swap": "held",
+      "policy-id": "held",
+      "type-alias": "held",
+      "extra-policy-field": "held",
+      "missing-policy-field": "held",
+      "whitespace-selfhash": "held",
+      "duplicate-declaration": "held",
+      "nested-duplicate": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}

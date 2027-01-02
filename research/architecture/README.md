@@ -2126,3 +2126,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R323 independent context schema and exact field types
 [Fixture](aisu_review_city_game_independent_context_schema_type_fixture.json) independent seven-field and two-field endpoint typed schema, exact raw/canonical receipt, rejects extra/missing/duplicate keys, Boolean/string ordinal alias and candidate-selected policy. One matching/eleven held expected. No actual authority. Next: independent schema revision and declaration serialization.
+
+### R324 independent schema revision/declaration serialization
+[Fixture](aisu_review_city_game_schema_revision_serialization_fixture.json) exact canonical UTF8 declaration independently binds R323 revision/source blob/context digest and schema policy, including nested field types. One matching/eleven held expected, duplicate declaration or nested key, serialization alias, policy and self-hash mutations held. No actual authority. Next: schema declaration raw digest and version receipt type.
