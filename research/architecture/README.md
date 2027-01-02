@@ -2024,3 +2024,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R289 independent raw metadata source tuple encoding
 - [Fixture](aisu_review_independent_frame_metadata_source_tuple_encoding_fixture.json); typed7/10 context exact4/10 naive equal5/10 independent pin6/10 witness match3/10 strict1/10. Boundary move preserves naive string, lexical escape holds raw evidence. Synthetic only; next independent metadata tuple framing declaration.
+
+### R290 independent metadata tuple frame and evidence class
+- [Fixture](aisu_review_independent_metadata_tuple_frame_evidence_class_fixture.json); typed7/10 exact context3/10 pin6/10 match3/10 strict1/10. Synthetic receipt relabeling as real is held even with candidate rehash; relevant to new city/game research, never a city forecast. See root README grand strategy. Next independent population/evidence scope declaration.
