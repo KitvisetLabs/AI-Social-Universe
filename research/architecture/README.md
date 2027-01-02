@@ -2111,3 +2111,6 @@ Pin R325 blob `92fef671c80173a6a993cb4bffbca316eae3f44b` transitively. Candidate
 
 ### R318 independent directional relation and graph multiplicity
 [Fixture](aisu_review_city_game_direction_multiplicity_fixture.json) independently pins prior relation as two distinct evidence nodes and one directed predecessor→subject edge; one matching/eleven held expected (reverse, self-loop, duplicate, bidirectional, omission, node or witness mismatch). Candidate self-rehash never substitutes direction. No actual authority. Next: graph edge context and independent relation type.
+
+### R319 independent typed graph edge context
+[Fixture](aisu_review_city_game_typed_edge_context_fixture.json) binds exact prior graph digest, typed ordinal0, directed relation type, endpoint evidence digests and witness. One matching/eleven held expected, raw boolean/string aliases, endpoint direction and context substitution held. No actual authority. Next: independent relation context framing and source receipt revision.

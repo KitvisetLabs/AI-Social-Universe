@@ -1,0 +1,283 @@
+{
+  "scope": "Synthetic independently typed relation edge context and source graph binding",
+  "prior_path": "research/architecture/aisu_review_city_game_direction_multiplicity_fixture.json",
+  "prior_blob": "459bdfc676cafbe05e84234e286ec62bf56a4ba4",
+  "cases": [
+    {
+      "id": "exact",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "d39c2a8e31fb0e0e69157302b246eba54e3482c0b74c70e449ddb7d424af6200"
+      }
+    },
+    {
+      "id": "ordinal-as-bool",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": false,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "2bbdfab07ff7233c546c05d4ae6a82ba56198180ee0fd713b75a78ef5d386b1c"
+      }
+    },
+    {
+      "id": "ordinal-as-string",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": "0",
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "b7395feb48157108a32cb16e68dbc0365ddfd6d7eaa382c54945685668644fcc"
+      }
+    },
+    {
+      "id": "ordinal-shift",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 1,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "c0eabd306cbe082cf24be5a3e44f2861c2e052acfc2e53401c28d4eebb39dffb"
+      }
+    },
+    {
+      "id": "relation-type-swap",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "undirected",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "e2db887f44573f35deb9617088b1b08ddbfab3ba4058ce399ba21406c7060c79"
+      }
+    },
+    {
+      "id": "edge-reverse",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "to": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "050c5165686c0b3a977650cfcc1d2e96581ad77a9feffc3a3d70ea0baf9dbc30"
+      }
+    },
+    {
+      "id": "endpoint-id-alias",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "Predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "c5e85b2e5d61e014a75b320e624694f2f107a678e7c06ac027e8ce0aa7498d89"
+      }
+    },
+    {
+      "id": "evidence-digest-swap",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "9a5f3cc43e383fad8aaf9238291279ae1ebb7a417c593a05a7de4691dac80cbc"
+      }
+    },
+    {
+      "id": "graph-digest-swap",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "609e5e5a94268f02bf35952389ea7ed2e91d3aaa3042bf1a182c10846cf6e673"
+      }
+    },
+    {
+      "id": "witness-swap",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "context_digest": "fd9504ffc1a95a547f96497754e969a3d05f873adfc4e325a9ac7244161d88a2"
+      }
+    },
+    {
+      "id": "schema-swap",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v2",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0"
+        },
+        "context_digest": "729e1a8de7515b02f49c62deb9370fbb1d154caceff2341e958409d7d9f363a1"
+      }
+    },
+    {
+      "id": "extra-field",
+      "receipt": {
+        "context": {
+          "schema": "synthetic-edge-context-v1",
+          "graph_digest": "b76f23db2d6bae53d10f8f73b434cd75d91b7110b1c54ee42745e220d680c774",
+          "ordinal": 0,
+          "relation_type": "directed-source-receipt",
+          "from": {
+            "id": "predecessor",
+            "evidence_digest": "4cd50c9d204057b55b7fc400c9eb5c43f4079b18fa438f2d23b7f94213c448de"
+          },
+          "to": {
+            "id": "subject",
+            "evidence_digest": "e99756acbbe6f2deab5da1f362358b1e8f7348280f47df3c140a792e55a15141"
+          },
+          "witness": "8af1b663b5c6077278df1d1159a431ba44d10bf4e93bfc27e4140413361206d0",
+          "actual": true
+        },
+        "context_digest": "ae527da755a0de93817c289b4de9e9580d55a3d451a64440041dfef58cefcca8"
+      }
+    }
+  ],
+  "expected": {
+    "cases": 12,
+    "matched": 1,
+    "held": 11,
+    "decisions": {
+      "exact": "synthetic-match",
+      "ordinal-as-bool": "held",
+      "ordinal-as-string": "held",
+      "ordinal-shift": "held",
+      "relation-type-swap": "held",
+      "edge-reverse": "held",
+      "endpoint-id-alias": "held",
+      "evidence-digest-swap": "held",
+      "graph-digest-swap": "held",
+      "witness-swap": "held",
+      "schema-swap": "held",
+      "extra-field": "held"
+    }
+  },
+  "actual_authority": null,
+  "actual_city_forecast": null,
+  "actual_decision": null,
+  "actual_population": null
+}
